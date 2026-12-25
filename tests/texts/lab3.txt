@@ -1,0 +1,10 @@
+on {3:pairs/news|f} professionally translated news sentences (FLORES-200) and {3:pairs/commands|f} voice commands
+have only {3:extra characters|%} more characters
+the ratio for gpt-oss runs from {3:single pair, middle 90%/0|f2} to {3:single pair, middle 90%/1|f2}
+gpt-oss adds {3:hidden tokens in a request|f} hidden tokens
+Polish request is therefore only {3:longer requests/commands|%} longer, for a news sentence {3:longer requests/news|%}, and for a text of 600 English tokens {3:longer requests/long text|%}
+Its own pair has {3:coursework pair/text/0|f} and {3:coursework pair/text/1|f} tokens (ratio {3:coursework pair/ratio of texts|f2}), but the API counts {3:coursework pair/request/0|f} and {3:coursework pair/request/1|f} (ratio {3:coursework pair/ratio of requests|f2}). Neither is close to {3:ratio/gpt-oss/news/value|f2}
+The prices, {3:price/coursework/0|f2} and {3:price/coursework/1|f2} USD for a million tokens
+gives {3:price/now/0|f2} and {3:price/now/1|f2} USD for the same model
+Input costs {3:price/input times higher|f1} times as much as in the script
+Both give the same number for all {3:texts counted the same by tiktoken/0|f} texts

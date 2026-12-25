@@ -1,0 +1,5 @@
+Asked again in the same way, {1:temperature 0/asked again/same text|f} replies of {1:temperature 0/problems|f} are identical, but only {1:temperature 0/asked one by one/same text|f} when the questions are asked one by one and {1:temperature 0/on the processor/same text|f} on the processor
+about {2:llama3.1 through Ollama/of that loading|f1} s of {2:llama3.1 through Ollama/seconds, model not loaded|f1} s on this computer
+which includes {3:hidden tokens in a request|f} hidden tokens
+the ratio was {3:coursework pair/ratio of requests|f2} instead of {3:coursework pair/ratio of texts|f2}. On {3:pairs/news|f} pairs it is {3:ratio/gpt-oss/news/value|f2}.
+Input costs {3:price/now/0|f2} USD instead of {3:price/coursework/0|f2} USD for a million tokens
