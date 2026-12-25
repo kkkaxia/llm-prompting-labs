@@ -33,12 +33,9 @@ class Price:
 
 PRICES_READ = date(2026, 12, 24)
 PRICES_SOURCE = "https://console.groq.com/docs/models"
-PRICES = {
-    "openai/gpt-oss-120b": Price(0.33, 0.71),
-    "openai/gpt-oss-20b": Price(0.17, 0.36),
-    "qwen/qwen3.8-27b": Price(0.80, 4.00),
-}
-COURSEWORK_PRICE = Price(0.15, 0.60)  # openai/gpt-oss-120b in the script from 2 December 2026
+PRICED = "openai/gpt-oss-120b"  # the cloud model from the coursework
+PRICE = Price(0.33, 0.71)
+COURSEWORK_PRICE = Price(0.15, 0.60)  # the same model in the script from 2 December 2026
 
 
 def load(name: str):

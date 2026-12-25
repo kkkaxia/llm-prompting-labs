@@ -3,7 +3,7 @@
 Temperature decides how freely a model draws the next piece of a word. The same questions are asked several times at every temperature, and each
 reply is compared with the known answer.
 
-![Four line charts for two models: the smaller one gives fewer right answers already at 0.7, the larger one only in long replies at 1.5](figure.png)
+![Four line charts for two models: the smaller one sorts fewer commands right already at 0.7, long solutions of both fail at 1.5](figure.png)
 
 ## What came out
 
@@ -21,8 +21,8 @@ Qwen2.5 0.5B, ten replies to 60 voice commands (a one-word answer) and 40 word p
 "Same" is the chance that two replies to one question give the same answer. The last column concerns eight open questions, such as a slogan for a
 cafe: how many of 100 words drawn from all replies are different.
 
-Compared with temperature 0, the 0.7 from the coursework loses 10 points on commands (95% interval 3 to 16) and 13 points on problems
-(1 to 26).
+Compared with temperature 0, the 0.7 from the coursework loses 10 points on commands (95% interval 4 to 16). On problems it loses
+13 points, but the interval runs from 0.5 to 25.0 and almost touches zero, so this loss is on the edge.
 
 ![Five grids of coloured squares, one square for a reply: rows are solid at temperature 0 and mixed at higher ones](replies.png)
 
@@ -33,7 +33,7 @@ Compared with temperature 0, the 0.7 from the coursework loses 10 points on comm
 
 ## Does it depend on the model?
 
-Yes. The same questions were asked four times at every temperature on Qwen2.5 1.5B:
+The same questions were asked four times at every temperature on Qwen2.5 1.5B:
 
 | Temperature | One word: same | right | not clear | Solution: same | right | not clear | Different words |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -43,10 +43,14 @@ Yes. The same questions were asked four times at every temperature on Qwen2.5 1.
 | 1 | 95% | 97% | 0% | 38% | 54% | 3% | 79 |
 | 1.5 | 92% | 94% | 2% | 0% | 3% | 87% | 98 |
 
-Going from 0 to 0.7 costs this model nothing that can be measured: both differences are within noise. Commands stay within noise even at 1.5.
-The long solutions fall apart there as in the smaller model, which costs 57 points (95% interval 42 to 71).
+Going from 0 to 0.7 costs this model nothing that can be measured: both differences are within noise. At 1.5 commands stay within noise, while
+the long solutions fall apart and lose 57 points (95% interval 42 to 71).
 
-So the everyday temperature of 0.7 costs right answers only in the smaller model, and 1.5 spoils long replies in both.
+Two results side by side do not yet show that the models differ, so the losses were subtracted question by question:
+
+- **Commands: yes.** At 0.7 the smaller model loses 10 points more than the larger one (95% interval 4 to 17), at 1.5 it loses 30 more (20 to 40).
+- **Word problems: not shown.** At 0.7 the smaller model loses 13 points more, but the interval runs from 4 points less to 30 points more. This is
+  within noise, with only 40 problems.
 
 ## Is temperature 0 always the same?
 
@@ -69,8 +73,8 @@ change places, and the rest of the reply goes another way. The number of right a
 ## How it was checked
 
 The first token of a reply can be computed exactly. The model gives a score to every token, and the chance that two draws agree is the sum of
-squared probabilities. For 28 questions and four temperatures this was compared with 200 drawn tokens. The average difference is
-0.004 and the largest 0.08.
+squared probabilities. For 28 questions and four temperatures this was compared with 200 drawn tokens. The two differ by 0.017 on
+average and by 0.08 at most.
 
 ## Code
 

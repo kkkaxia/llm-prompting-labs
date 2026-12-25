@@ -32,17 +32,18 @@ def test_saved_animation_is_short_small_and_stops_on_the_last_frame():
             gif.seek(number)
             times.append(gif.info["duration"])
         assert gif.size[0] == 900
-    assert 8000 <= sum(times) <= 15000
+    assert 8000 <= sum(times) <= 12000
+    assert 800 <= times[0] <= 1200
     assert times[-1] >= 3000
     assert (ROOT / "docs" / "temperature.gif").stat().st_size < 2_000_000
 
 
-@pytest.mark.parametrize("shown", [1, 10])
-def test_frames_drawn_now_are_the_saved_ones(shown):
+@pytest.mark.parametrize(("number", "shown"), [(0, 10), (1, 1), (5, 5), (10, 10)])
+def test_the_finished_page_comes_first_and_then_reply_after_reply(number, shown):
     # Colours are compared roughly: a GIF has few of them, and builds of the font library smooth letters differently.
     new = SCRIPT["frame"](shown, *SCRIPT["chosen"](), SCRIPT["totals"]()).convert("L").resize((90, 66))
     with Image.open(ROOT / "docs" / "temperature.gif") as gif:
-        gif.seek(shown - 1)
+        gif.seek(number)
         saved = gif.convert("L").resize((90, 66))
     gaps = [abs(a - b) for a, b in zip(new.tobytes(), saved.tobytes(), strict=True)]
     assert max(gaps) < 25

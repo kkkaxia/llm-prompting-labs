@@ -13,7 +13,7 @@
 Prompty są tu sprawdzane tak jak kod: na pytaniach ze znaną odpowiedzią, z kilkoma powtórzeniami, z regułą, która odczytuje wynik, i z przedziałem
 ufności dla każdej różnicy. Poproszony o rozwiązanie krok po kroku mały model poprawnie rozwiązuje 39% zadań tekstowych zamiast 6%.
 
-Wszystkie liczby pochodzą z otwartych modeli uruchomionych na jednym komputerze: Qwen2.5 0.5B i 1.5B, Bielik v3 1.5B i Llama 3.1 8B. Wyników
+Wszystkie liczby pochodzą z otwartych modeli uruchomionych na jednym komputerze (Apple M5, 32 GB pamięci): Qwen2.5 0.5B i 1.5B, Bielik v3 1.5B i Llama 3.1 8B. Wyników
 z modelu w chmurze tu nie ma. Klient Groq jest sprawdzony tylko na przygotowanych odpowiedziach, bo brakowało klucza.
 
 [Laboratoria](#laboratoria) | [Temperatura](#jedno-pytanie-dziesięć-odpowiedzi) | [Sposoby pytania](#kroki-czy-przykłady) | [Znalezione błędy](#błędy-znalezione-przy-przepisywaniu) | [Uruchomienie](#uruchomienie) | [Struktura](#struktura)
@@ -24,8 +24,8 @@ Opisy laboratoriów są po angielsku.
 
 <table>
 <tr>
-<td width="50%"><a href="labs/01_temperature/README.md"><img src="docs/cards/01_temperature.jpg" alt="Rozwiązane zadania tekstowe przy temperaturze 0, 0,7 i 1,5: Qwen 1.5B 60%, 60% i 3%, Qwen 0.5B 55%, 42% i 0%" width="100%"></a><br><b><a href="labs/01_temperature/README.md">1. Temperatura</a></b><br>Temperatura 0,7 odbiera dobre odpowiedzi mniejszemu modelowi, a u większego spadku nie widać. Przy 1,5 długie odpowiedzi obu się rozpadają.</td>
-<td width="50%"><a href="labs/02_models/README.md"><img src="docs/cards/02_models.jpg" alt="Bielik i Qwen po 1,5 miliarda parametrów: zadania tekstowe 68% i 58%, angielskie polecenia 79% i 95%, zachowane 3-4 zdania 76% i 28%" width="100%"></a><br><b><a href="labs/02_models/README.md">2. Porównanie modeli</a></b><br>Dwa modele tej samej wielkości: Bielik rozwiązuje więcej zadań tekstowych, 68% do 58%, a Qwen sortuje więcej angielskich poleceń, 95% do 79%.</td>
+<td width="50%"><a href="labs/01_temperature/README.md"><img src="docs/cards/01_temperature.jpg" alt="Dobrze posortowane polecenia głosowe przy temperaturze 0, 0,7 i 1,5: Qwen 1.5B 95%, 96% i 94%, Qwen 0.5B 65%, 56% i 34%" width="100%"></a><br><b><a href="labs/01_temperature/README.md">1. Temperatura</a></b><br>Przy temperaturze 0,7 mniejszy model sortuje polecenia o 10 punktów gorzej, a u większego spadku nie widać. Przy 1,5 długie odpowiedzi obu się rozpadają.</td>
+<td width="50%"><a href="labs/02_models/README.md"><img src="docs/cards/02_models.jpg" alt="Bielik i Qwen po 1,5 miliarda parametrów: zadania tekstowe 68% i 58%, angielskie polecenia 79% i 95%, 3-4 zdania po polsku 76% i 28%" width="100%"></a><br><b><a href="labs/02_models/README.md">2. Porównanie modeli</a></b><br>Dwa modele tej samej wielkości: Bielik rozwiązuje więcej zadań tekstowych, 68% wobec 58%, a Qwen poprawnie sortuje więcej angielskich poleceń, 95% wobec 79%.</td>
 </tr>
 <tr>
 <td><a href="labs/03_tokens/README.md"><img src="docs/cards/03_tokens.jpg" alt="Polskie tokeny na jeden angielski: GPT-2 2,68, gpt-oss 1,64, Bielik v3 0,69" width="100%"></a><br><b><a href="labs/03_tokens/README.md">3. Tokeny i koszt</a></b><br>Te same wiadomości po polsku zajmują w gpt-oss 1,64 raza więcej tokenów, a w Bieliku, którego tokenizer powstał dla polskiego, tylko 0,69.</td>
@@ -41,8 +41,8 @@ Pytanie jest pierwsze w części testowej, a każda linia to koniec zapisanej od
 modelu. Przy 1,5 tekst się rozpada, a kwadraciki to znaki, których nie ma w użytym kroju pisma. Z ograniczeniami, które Ollama dodaje sama (top-k 40, top-p 0,9), ta sama temperatura daje 21% dobrych
 odpowiedzi zamiast zera.
 
-Większy Qwen przy temperaturze 0,7 utrzymuje swoje 60%, różnica mieści się w szumie, a przy 1,5 spada do 3%. Jego odpowiedzi z jednego słowa nie
-pogarszają się nawet wtedy: 95% przy 0 i 94% przy 1,5, też w granicach szumu.
+Czy to zależy od modelu? W sortowaniu poleceń tak: przejście z 0 na 0,7 kosztuje mniejszego Qwena o 10 punktów więcej niż większego (95-procentowy
+przedział od 4 do 17). W zadaniach tekstowych różnica między nimi, 13 punktów, mieści się w szumie. Przy 1,5 spada tam także większy, z 60% do 3%.
 
 ## Kroki czy przykłady
 
@@ -52,8 +52,8 @@ Cztery sposoby pytania porównano na 200 zadaniach tekstowych i na 200 polecenia
 Najlepszy sposób był wybierany na innych pytaniach.
 
 - **Zadania tekstowe.** Kroki podnoszą wynik mniejszego modelu z 6% do 39%, a większego z 14% do 58%.
-- **Polecenia.** Osiem przykładów podnosi wynik mniejszego modelu z 55% do 81% po angielsku i z 36% do 67% po polsku. Większy bez przykładów ma 95%
-  i 86%, a żaden inny sposób nie jest lepszy: wszystkie różnice mieszczą się w szumie.
+- **Polecenia.** Osiem przykładów podnosi wynik mniejszego modelu z 55% do 81% po angielsku i z 36% do 67% po polsku. Większy zapytany wprost ma 95%
+  i 86%, a żaden inny sposób mu nie pomaga: wyniki są od 9 punktów niższe do 1 punktu wyższe.
 
 Odpowiedź zależy więc od modelu, a po jego zmianie prompt trzeba zmierzyć jeszcze raz.
 
@@ -72,6 +72,17 @@ Pierwsze wersje były skryptami, które pytały raz i wypisywały odpowiedź.
 | 2 | różne ustawienia dwóch modeli | porównanie obejmowało też ustawienia | te same ustawienia, wszystkie zapisane |
 | 2 | ładowanie modelu wliczone w czas odpowiedzi | 1,1 s z 4,8 s | mierzone osobno |
 | 3 | języki porównane na całych zapytaniach | stosunek 1,14 zamiast 2,43 dla tej samej pary zdań | liczony sam tekst, 1012 par |
+
+## Modele
+
+| Model | Wersja | Licencja |
+|---|---|---|
+| [Qwen2.5 0.5B Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) | `7ae5576`, 16 bitów | Apache 2.0 |
+| [Qwen2.5 1.5B Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) | `989aa79`, 16 bitów | Apache 2.0 |
+| [Bielik v3 1.5B Instruct](https://huggingface.co/speakleash/Bielik-1.5B-v3.0-Instruct-GGUF) | `d3f4357`, 8 bitów | Apache 2.0 |
+| [Llama 3.1 8B Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) | `llama3.1` w Ollamie, `46e0c10c039e`, 4 bity | [Llama 3.1 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE) |
+
+Pliki w [`answers/`](answers/README.md) to odpowiedzi tych czterech modeli. Built with Llama.
 
 ## Uruchomienie
 
@@ -92,6 +103,8 @@ potrzebuje modelu, klucza ani sieci. Animację rysuje od nowa `python labs/01_te
 python -m promptlab ask "Czym jest rekurencja?" --with local
 python -m promptlab collect prompts --model qwen-0.5b --out my_answers
 ```
+
+Pierwsze polecenie pobiera 1 GB wag. Drugie zbiera 10 224 odpowiedzi, zapisuje je na bieżąco i po przerwie zaczyna tam, gdzie skończyło.
 
 `--with ollama` pyta uruchomioną Ollamę, a `--with groq` pyta Groq z kluczem z `GROQ_API_KEY`. Do obu potrzebne jest `pip install -e ".[cloud]"`.
 
@@ -119,6 +132,8 @@ tests/           odpowiedzi ze znanym wynikiem, liczby w tekstach
 
 - Modele są małe. Wyniki nie mówią, jak na te same prompty reaguje duży model w chmurze.
 - Są tu dwa rodzaje zadań z jedną dobrą odpowiedzią: szkolna arytmetyka i sortowanie poleceń głosowych. Jakość stylu nie jest mierzona.
+- Nawet gdy różnicy nie ma wcale, jedno porównanie na dwadzieścia przypadkiem wygląda na prawdziwą różnicę. Jeśli przedział kończy się bliżej niż
+  jeden punkt od zera, strony laboratoriów piszą „on the edge” i nie wyciągają z tego wniosku.
 - GSM8K to publiczny zbiór, więc modele mogły widzieć część zadań podczas uczenia.
 - Ceny pochodzą od jednego dostawcy i z jednego dnia, 24 grudnia 2026.
 

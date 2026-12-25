@@ -5,6 +5,7 @@ python labs/01_temperature/animation.py      # uses the saved answers, no model 
 The question is the first problem of the test part, whatever the answers to it look like. Every cell shows the last line
 of a saved reply, letter for letter; a long line keeps its end. Characters missing in the font are drawn as empty boxes.
 The replies appear at a speed chosen for reading, which has nothing to do with the speed of the model.
+The finished page comes first for a second, because it is the picture seen where a GIF does not play.
 """
 
 from pathlib import Path
@@ -21,7 +22,7 @@ MODEL, TEMPERATURES = "qwen-0.5b", ("0", "0.7", "1.5")
 WIDTH, HEIGHT, EDGE, GAP = 900, 664, 28, 18
 SCALE = 2  # drawn larger and reduced, so that small letters stay smooth
 TOP, ROW, REPEATS = 150, 40, 10
-FIRST, STEP, LAST = 1800, 750, 3500  # milliseconds
+WHOLE, FIRST, STEP, LAST = 1000, 1100, 750, 3500  # milliseconds
 COLORS = {tasks.RIGHT: kz.SERIES[2], tasks.WRONG: kz.SERIES[1], tasks.UNREAD: kz.MUTED}
 
 
@@ -135,9 +136,9 @@ def totals() -> dict:
 
 def main() -> None:
     question, columns = chosen()
-    frames = [frame(shown, question, columns, totals()) for shown in range(1, REPEATS + 1)]
+    frames = [frame(shown, question, columns, totals()) for shown in (REPEATS, *range(1, REPEATS + 1))]
     small = [picture.quantize(palette=palette(), dither=Image.Dither.NONE) for picture in frames]
-    times = [FIRST, *[STEP] * (REPEATS - 2), LAST]
+    times = [WHOLE, FIRST, *[STEP] * (REPEATS - 2), LAST]
     small[0].save(OUT, save_all=True, append_images=small[1:], duration=times, loop=0, optimize=True, disposal=1)
     print(f"{OUT.name}: {OUT.stat().st_size / 1e6:.2f} MB, {sum(times) / 1000:.1f} s, {len(small)} frames")
 

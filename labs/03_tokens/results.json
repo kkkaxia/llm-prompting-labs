@@ -4,7 +4,7 @@
     "commands": 296,
     "coursework": 1
   },
-  "characters, pl to en": 1.057,
+  "extra characters": 0.057,
   "all tokens in the news sentences": {
     "GPT-2": {
       "pl": 72506,
@@ -120,11 +120,11 @@
       "en": 7.0
     }
   },
-  "ratio of requests": {
-    "news": 1.1812,
-    "commands": 1.0607,
-    "coursework": 1.1351,
-    "long text": 1.5744
+  "longer requests": {
+    "news": 0.1812,
+    "commands": 0.0607,
+    "coursework": 0.1351,
+    "long text": 0.5744
   },
   "texts counted the same by tiktoken": [
     2618,

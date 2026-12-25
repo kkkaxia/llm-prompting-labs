@@ -8,17 +8,15 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 
-from promptlab import collect, evaluate, prompts, report, stats
+from promptlab import collect, evaluate, prompts, report, stats, tasks
 from promptlab import style as kz
-from promptlab.tokens import PRICES
+from promptlab.tokens import PRICE, PRICED
 
 HERE = Path(__file__).parent
 SMALL, LARGE = "qwen-0.5b", "qwen-1.5b"
 MODELS = {SMALL: "Qwen2.5 0.5B", LARGE: "Qwen2.5 1.5B"}
 SETS = {"problems": "word problems", "commands en": "English commands", "commands pl": "Polish commands"}
 BASELINE = prompts.VARIANTS[0]
-PRICED = "openai/gpt-oss-120b"  # only an example of a bill: the replies come from the small local models
-PRICE = PRICES[PRICED]
 
 
 def right(rows: list[dict], name: str, variant: str, part: str = "test") -> np.ndarray:
@@ -26,8 +24,7 @@ def right(rows: list[dict], name: str, variant: str, part: str = "test") -> np.n
 
 
 def gap(second: np.ndarray, first: np.ndarray) -> dict:
-    found = stats.difference(second, first)
-    return found.as_dict() | {"within noise": found.within_noise}
+    return stats.difference(second, first).verdict()
 
 
 def measure(rows: list[dict], name: str) -> dict:
@@ -38,6 +35,7 @@ def measure(rows: list[dict], name: str) -> dict:
         result[variant] = {
             "right": stats.interval(table).as_dict(),
             "unread": float(np.mean([evaluate.unread(row) for row in chosen])),
+            "wrong": float(np.mean([evaluate.grade(row) == tasks.WRONG for row in chosen])),
             "cut by the limit": float(np.mean([not row["finished"] for row in chosen])),
             "tokens in": float(np.mean([row["in"] for row in chosen])),
             "tokens out": float(np.mean([row["out"] for row in chosen])),

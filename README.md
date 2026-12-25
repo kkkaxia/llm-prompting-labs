@@ -13,7 +13,7 @@
 Prompts are tested here like code: questions with known answers, several replies to each, a rule that reads the answer and an interval for every
 difference. Asked to work in steps, a small model solves 39% of word problems instead of 6%.
 
-All numbers come from open models run on one computer: Qwen2.5 0.5B and 1.5B, Bielik v3 1.5B and Llama 3.1 8B. There are no results from a
+All numbers come from open models run on one computer (Apple M5, 32 GB of memory): Qwen2.5 0.5B and 1.5B, Bielik v3 1.5B and Llama 3.1 8B. There are no results from a
 cloud model. The Groq client is tested only on prepared replies, because there was no key.
 
 [Labs](#labs) | [Temperature](#one-question-ten-replies) | [Ways of asking](#steps-or-examples) | [Mistakes found](#mistakes-found-while-rewriting) | [Run it](#run-it) | [Structure](#structure)
@@ -22,8 +22,8 @@ cloud model. The Groq client is tested only on prepared replies, because there w
 
 <table>
 <tr>
-<td width="50%"><a href="labs/01_temperature/README.md"><img src="docs/cards/01_temperature.jpg" alt="Word problems solved at temperatures 0, 0.7 and 1.5: Qwen 1.5B 60%, 60% and 3%, Qwen 0.5B 55%, 42% and 0%" width="100%"></a><br><b><a href="labs/01_temperature/README.md">1. Temperature</a></b><br>Temperature 0.7 costs the smaller model right answers and the larger one none that can be measured. At 1.5 long replies of both fall apart.</td>
-<td width="50%"><a href="labs/02_models/README.md"><img src="docs/cards/02_models.jpg" alt="Bielik and Qwen with 1.5 billion parameters: word problems 68% and 58%, English commands 79% and 95%, 3-4 sentences kept 76% and 28%" width="100%"></a><br><b><a href="labs/02_models/README.md">2. Comparing models</a></b><br>Two models of the same size: Bielik solves more word problems, 68% to 58%, and Qwen sorts more English commands, 95% to 79%.</td>
+<td width="50%"><a href="labs/01_temperature/README.md"><img src="docs/cards/01_temperature.jpg" alt="Voice commands sorted right at temperatures 0, 0.7 and 1.5: Qwen 1.5B 95%, 96% and 94%, Qwen 0.5B 65%, 56% and 34%" width="100%"></a><br><b><a href="labs/01_temperature/README.md">1. Temperature</a></b><br>Temperature 0.7 costs the smaller model 10 points in sorting commands and the larger one none that can be measured. At 1.5 long replies of both fall apart.</td>
+<td width="50%"><a href="labs/02_models/README.md"><img src="docs/cards/02_models.jpg" alt="Bielik and Qwen with 1.5 billion parameters: word problems 68% and 58%, English commands 79% and 95%, 3-4 sentences in Polish 76% and 28%" width="100%"></a><br><b><a href="labs/02_models/README.md">2. Comparing models</a></b><br>Two models of the same size: Bielik solves more word problems, 68% against 58%, and Qwen sorts more English commands, 95% against 79%.</td>
 </tr>
 <tr>
 <td><a href="labs/03_tokens/README.md"><img src="docs/cards/03_tokens.jpg" alt="Polish tokens for one English token: GPT-2 2.68, gpt-oss 1.64, Bielik v3 0.69" width="100%"></a><br><b><a href="labs/03_tokens/README.md">3. Tokens and cost</a></b><br>The same news in Polish needs 1.64 times as many tokens in gpt-oss, and only 0.69 in Bielik, whose tokenizer was made for Polish.</td>
@@ -39,8 +39,8 @@ The question is the first one of the test part, and every line is the end of a s
 speed of the model. At 1.5 the text falls apart; boxes stand for characters that the font does not have. With the limits that Ollama adds by itself (top-k 40, top-p 0.9) the same temperature gives 21% of
 right answers instead of none.
 
-The larger Qwen keeps its 60% at temperature 0.7, a difference within noise, and drops to 3% at 1.5. Its one-word answers hold even there:
-95% at 0 and 94% at 1.5, also within noise.
+Does it depend on the model? For sorting commands it does: going from 0 to 0.7 costs the smaller Qwen 10 points more than the larger one (95%
+interval 4 to 17). For word problems the gap between the two, 13 points, is within noise. At 1.5 the larger one falls there as well, from 60% to 3%.
 
 ## Steps or examples
 
@@ -51,7 +51,7 @@ chosen on other questions.
 
 - **Word problems.** Steps raise the smaller model from 6% to 39% and the larger one from 14% to 58%.
 - **Commands.** Eight examples raise the smaller model from 55% to 81% in English and from 36% to 67% in Polish. The larger model gets 95% and 86%
-  without them, and no other way is better: all differences are within noise.
+  when asked directly, and no other way helps it: the results are between 9 points lower and 1 point higher.
 
 So the answer depends on the model, and a prompt has to be measured again when the model changes.
 
@@ -70,6 +70,17 @@ The first versions were scripts that asked once and printed the reply.
 | 2 | different settings for the two models | a comparison of settings as well as of models | the same settings, all written down |
 | 2 | loading counted as the time of an answer | 1.1 s of 4.8 s | measured separately |
 | 3 | language compared by whole requests | ratio 1.14 instead of 2.43 for the same pair of sentences | texts counted alone, 1012 pairs |
+
+## Models
+
+| Model | Version | Licence |
+|---|---|---|
+| [Qwen2.5 0.5B Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) | `7ae5576`, 16-bit | Apache 2.0 |
+| [Qwen2.5 1.5B Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) | `989aa79`, 16-bit | Apache 2.0 |
+| [Bielik v3 1.5B Instruct](https://huggingface.co/speakleash/Bielik-1.5B-v3.0-Instruct-GGUF) | `d3f4357`, 8-bit | Apache 2.0 |
+| [Llama 3.1 8B Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) | `llama3.1` in Ollama, `46e0c10c039e`, 4-bit | [Llama 3.1 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE) |
+
+The files in [`answers/`](answers/README.md) are output of these four models. Built with Llama.
 
 ## Run it
 
@@ -90,6 +101,8 @@ To ask a model yourself, install `pip install -e ".[local]"` (PyTorch and transf
 python -m promptlab ask "What is recursion?" --with local
 python -m promptlab collect prompts --model qwen-0.5b --out my_answers
 ```
+
+The first command downloads 1 GB of weights. The second one collects 10,224 replies, saves them as they come and goes on after a break.
 
 `--with ollama` asks a running Ollama and `--with groq` asks Groq with the key from `GROQ_API_KEY`. Both need `pip install -e ".[cloud]"`.
 
@@ -117,6 +130,8 @@ tests/           replies with known answers, numbers in the texts
 
 - The models are small. The results do not say how a large cloud model reacts to the same prompts.
 - Two kinds of tasks with one right answer: school arithmetic and sorting of voice commands. Good style is not measured.
+- When there is no difference at all, one comparison in twenty still looks real by chance. Differences with an interval that ends within one point
+  of zero are called "on the edge" on the lab pages, and nothing is concluded from them.
 - GSM8K is a public set, so the models may have seen some of its problems in training.
 - The prices come from one provider and one day, 24 December 2026.
 

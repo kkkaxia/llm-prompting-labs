@@ -1,4 +1,4 @@
-"""Agreement between repeats and intervals that count both the choice of examples and the luck of a repeat."""
+"""Agreement between repeats, and intervals that count both the choice of questions and the luck of a repeat."""
 
 from __future__ import annotations
 
@@ -7,6 +7,8 @@ from collections.abc import Hashable, Sequence
 from dataclasses import dataclass
 
 import numpy as np
+
+EDGE = 0.01  # one percentage point
 
 
 @dataclass(frozen=True)
@@ -19,6 +21,14 @@ class Interval:
     def within_noise(self) -> bool:
         """For a difference: zero lies inside the interval."""
         return self.low <= 0 <= self.high
+
+    @property
+    def on_the_edge(self) -> bool:
+        """For a difference: an end lies within one point of zero, so another sample could change the verdict."""
+        return min(abs(self.low), abs(self.high)) <= EDGE + 1e-9
+
+    def verdict(self) -> dict[str, float | bool]:
+        return self.as_dict() | {"within noise": self.within_noise, "on the edge": self.on_the_edge}
 
     def as_dict(self) -> dict[str, float]:
         return {"value": self.value, "low": self.low, "high": self.high}
@@ -44,21 +54,22 @@ def expected_agreement(scores: np.ndarray, temperature: float) -> float:
     return float((softmax(scores, temperature) ** 2).sum())
 
 
-def interval(table: np.ndarray, draws: int = 4000, seed: int = 0) -> Interval:
-    """Mean of a questions x repeats table with a 95% bootstrap interval.
+def bootstrap(values: np.ndarray, draws: int = 4000, seed: int = 0) -> Interval:
+    """Mean of one value per question with a 95% interval: the questions are drawn again with repetition."""
+    values = np.asarray(values, dtype=float)
+    rows = np.random.default_rng(seed).integers(len(values), size=(draws, len(values)))
+    low, high = np.quantile(values[rows].mean(axis=1), [0.025, 0.975])
+    return Interval(float(values.mean()), float(low), float(high))
 
-    Questions are drawn first, then repeats inside every drawn question. Drawing single answers would treat
-    three repeats of one question as three different questions and give an interval that is too narrow.
+
+def interval(table: np.ndarray, draws: int = 4000, seed: int = 0) -> Interval:
+    """Mean of a questions x repeats table with a 95% interval.
+
+    Only questions are drawn. The average of a question already carries the luck of its repeats, so drawing the
+    repeats as well would count that luck twice and make the interval too wide. Drawing single answers would make
+    it too narrow, because three repeats of one question are not three questions.
     """
-    table = np.asarray(table, dtype=float)
-    questions, repeats = table.shape
-    rng = np.random.default_rng(seed)
-    means = np.empty(draws)
-    for i in range(draws):
-        rows = rng.integers(questions, size=(questions, 1))
-        means[i] = table[rows, rng.integers(repeats, size=(questions, repeats))].mean()
-    low, high = np.quantile(means, [0.025, 0.975])
-    return Interval(float(table.mean()), float(low), float(high))
+    return bootstrap(np.asarray(table, dtype=float).mean(axis=1), draws, seed)
 
 
 def difference(second: np.ndarray, first: np.ndarray, draws: int = 4000, seed: int = 0) -> Interval:
@@ -66,12 +77,4 @@ def difference(second: np.ndarray, first: np.ndarray, draws: int = 4000, seed: i
     second, first = np.asarray(second, dtype=float), np.asarray(first, dtype=float)
     if len(second) != len(first):
         raise ValueError("both tables need the same questions")
-    questions = len(first)
-    rng = np.random.default_rng(seed)
-    gaps = np.empty(draws)
-    for i in range(draws):
-        rows = rng.integers(questions, size=(questions, 1))
-        drawn = [t[rows, rng.integers(t.shape[1], size=(questions, t.shape[1]))].mean() for t in (second, first)]
-        gaps[i] = drawn[0] - drawn[1]
-    low, high = np.quantile(gaps, [0.025, 0.975])
-    return Interval(float(second.mean() - first.mean()), float(low), float(high))
+    return bootstrap(second.mean(axis=1) - first.mean(axis=1), draws, seed)

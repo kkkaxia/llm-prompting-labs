@@ -11,12 +11,11 @@ import numpy as np
 
 from promptlab import report
 from promptlab import style as kz
-from promptlab.tokens import COURSEWORK_PRICE, PRICES, PRICES_READ, PRICES_SOURCE, TOKENIZERS
+from promptlab.tokens import COURSEWORK_PRICE, PRICE, PRICED, PRICES_READ, PRICES_SOURCE, TOKENIZERS
 
 HERE = Path(__file__).parent
 LONG = 600  # English tokens on about one page
 BILLED = "gpt-oss"  # tokenizer of the cloud model from the coursework
-MODEL = "openai/gpt-oss-120b"
 
 
 def load() -> dict[str, dict[str, np.ndarray]]:
@@ -59,7 +58,7 @@ def main() -> None:
         HERE,
         {
             "pairs": {part: len(c["characters pl"]) for part, c in counts.items()},
-            "characters, pl to en": float(news["characters pl"].sum() / news["characters en"].sum()),
+            "extra characters": float(news["characters pl"].sum() / news["characters en"].sum()) - 1,
             "all tokens in the news sentences": {
                 name: {k: int(news[f"{name} {k}"].sum()) for k in ("pl", "en")} for name in TOKENIZERS
             },
@@ -73,16 +72,16 @@ def main() -> None:
             },
             "hidden tokens in a request": hidden,
             "average tokens": average,
-            "ratio of requests": request,
+            "longer requests": {part: value - 1 for part, value in request.items()},
             "texts counted the same by tiktoken": [same, 2 * sum(len(c["characters pl"]) for c in counts.values())],
             "price": {
                 "read": PRICES_READ.isoformat(),
                 "source": PRICES_SOURCE,
-                "model": MODEL,
-                "now": [PRICES[MODEL].input, PRICES[MODEL].output],
+                "model": PRICED,
+                "now": [PRICE.input, PRICE.output],
                 "coursework": [COURSEWORK_PRICE.input, COURSEWORK_PRICE.output],
-                "input times higher": PRICES[MODEL].input / COURSEWORK_PRICE.input,
-                "a million characters in, USD": {k: PRICES[MODEL].cost(v, 0) for k, v in million.items()},
+                "input times higher": PRICE.input / COURSEWORK_PRICE.input,
+                "a million characters in, USD": {k: PRICE.cost(v, 0) for k, v in million.items()},
             },
         },
     )

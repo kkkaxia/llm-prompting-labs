@@ -1,15 +1,15 @@
-"""Shared chart and map style for the kkkaxia repositories.
+"""Shared chart style of the kkkaxia repositories.
 
 Colours and fonts follow the author's CV: navy ink on warm paper, orange accents,
-small monospaced tags and bounding boxes that look like image annotations.
+small monospaced tags.
 
 Usage:
-    import kz_style as kz
+    from promptlab import style as kz
     kz.use()
     fig, ax = plt.subplots(figsize=kz.WIDE)
     ax.bar(names, values, color=kz.SERIES[0])
-    kz.title(ax, "Pharmacies per district", "Lublin, OpenStreetMap, May 2026")
-    kz.save(fig, "docs/figures/pharmacies.png")
+    kz.title(ax, "What the chart shows", "source, date")
+    kz.save(fig, "figure.png")
 """
 
 from __future__ import annotations
@@ -19,13 +19,10 @@ from pathlib import Path
 import matplotlib as mpl
 import matplotlib.pyplot as plt
 from matplotlib import font_manager
-from matplotlib.colors import LinearSegmentedColormap
-from matplotlib.patches import Rectangle
 
 INK = "#1e2648"  # text, frames, tags
 PAPER = "#f6f1e6"  # background
 AMBER = "#ffa21f"  # tags on navy
-ACCENT = "#b5470f"  # annotation boxes and accent text on paper
 MUTED = "#656b85"  # secondary text
 GRID = "#ddd6c7"  # gridlines, inactive borders
 QUIET = "#b9bccb"  # context marks next to one highlighted series
@@ -34,12 +31,7 @@ QUIET = "#b9bccb"  # context marks next to one highlighted series
 # Maps, scatter plots and small multiples may use only the first three.
 SERIES = ["#3d52a8", "#d9560b", "#068c72", "#c98200", "#8c3f80", "#4f86cc"]
 
-SEQUENTIAL = LinearSegmentedColormap.from_list("kz_seq", ["#dfe2ee", "#a3add2", "#6474b4", "#3b4c92", INK])
-DIVERGING = LinearSegmentedColormap.from_list("kz_div", [INK, "#7d8ac0", "#d9d5cc", "#e39a6b", ACCENT])
-
 WIDE = (10, 5.6)
-SQUARE = (8, 8)
-SMALL = (6, 4)
 
 _FONTS = Path(__file__).resolve().parent / "fonts"
 MONO = "IBM Plex Mono"
@@ -116,97 +108,10 @@ def tag(ax, text: str, x: float = 0.0, y: float = 1.0, *, dark: bool = True) -> 
     )
 
 
-def frame(ax) -> None:
-    """Thin ink frame around an image or a map; call it after plotting."""
-    ax.set(xticks=[], yticks=[], xlabel="", ylabel="")
-    for spine in ax.spines.values():
-        spine.set_visible(True)
-        spine.set_color(INK)
-        spine.set_linewidth(0.9)
-
-
-def picture(ax, image, label: str | None = None, *, dark: bool = True, **options) -> None:
-    """Show a picture without axes, with a thin frame and a tag above its corner."""
-    if image.ndim == 2 and image.dtype.name == "uint8":
-        options = {"vmin": 0, "vmax": 255, **options}
-    ax.imshow(image, **options)
-    frame(ax)
-    if label:
-        tag(ax, label, dark=dark)
-
-
 def heading(fig, text: str, note: str, *, x: float = 0.0, y: float = 1.0) -> None:
     """Title and note above a whole figure with several panels; y is the bottom of the note."""
     fig.text(x, y + 0.42 / fig.get_figheight(), text, fontsize=17, fontweight="semibold", color=INK, va="bottom")
     fig.text(x, y + 0.12 / fig.get_figheight(), note, fontsize=11, color=MUTED, va="bottom")
-
-
-def box(
-    ax,
-    x: float,
-    y: float,
-    w: float,
-    h: float,
-    label: str | None = None,
-    *,
-    color: str = ACCENT,
-    label_side: str = "top",
-    align: str = "left",
-    size: float = 9,
-) -> None:
-    """Annotation box with corner handles and a label, in data coordinates.
-
-    (x, y) is the lower-left corner on a normal axis and the upper-left corner on an image axis.
-    label_side and align move the label when it would cover something; size scales the whole box.
-    """
-    ax.add_patch(Rectangle((x, y), w, h, fill=False, edgecolor=color, linewidth=size / 5, zorder=6))
-    ax.plot(
-        [x, x + w, x, x + w],
-        [y, y, y + h, y + h],
-        linestyle="none",
-        marker="s",
-        markersize=size / 1.8,
-        markerfacecolor="white",
-        markeredgecolor=color,
-        markeredgewidth=size / 6.5,
-        zorder=7,
-    )
-    if label is None:
-        return
-    inverted = ax.yaxis_inverted()
-    top = min(y, y + h) if inverted else max(y, y + h)
-    bottom = max(y, y + h) if inverted else min(y, y + h)
-    gap = size * 0.6
-    anchor, offset, va = (top, gap, "bottom") if label_side == "top" else (bottom, -gap, "top")
-    ax.annotate(
-        label,
-        xy=(x if align == "left" else x + w, anchor),
-        xytext=(0, offset),
-        textcoords="offset points",
-        ha=align,
-        va=va,
-        fontfamily=MONO,
-        fontsize=size,
-        color="white",
-        zorder=8,
-        bbox=dict(boxstyle="square,pad=0.3", facecolor=color, edgecolor="none"),
-    )
-
-
-def hbar(ax, names, values, *, highlight=(), fmt="{:.0f}", color=SERIES[0], accent=SERIES[1]) -> None:
-    """Ranked horizontal bars: one colour, chosen rows in the accent, the value at the end of the bar."""
-    names, values, highlight = list(names), list(values), set(highlight)
-    colors = [accent if n in highlight else (QUIET if highlight else color) for n in names]
-    ax.barh(range(len(names)), values, height=0.56, color=colors)
-    ax.set_yticks(range(len(names)), names, color=INK, va="center_baseline")
-    ax.invert_yaxis()
-    ax.set_xticks([])
-    ax.spines["bottom"].set_visible(False)
-    ax.spines["left"].set_visible(False)
-    span = max(values) if values else 1
-    for i, v in enumerate(values):
-        ax.text(v + span * 0.012, i, fmt.format(v), va="center_baseline", fontfamily=MONO, fontsize=10, color=INK)
-    ax.set_xlim(0, span * 1.12)
 
 
 def save(fig, path: str | Path) -> Path:

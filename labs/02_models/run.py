@@ -21,6 +21,7 @@ TASKS = {
 }
 PLANS = {SMALL: "prompts", LARGE: "prompts_short"}  # answers of lab 4, used again
 LIMIT = (3, 4)  # sentences asked for
+LANGUAGES = {"pl": "Polish", "en": "English"}
 
 
 def answers(model: str, name: str) -> list[dict]:
@@ -41,7 +42,7 @@ def accuracy(model: str) -> dict:
         }
     polish, english = (evaluate.table(answers(model, f"commands {k}"), evaluate.right) for k in ("pl", "en"))
     gap = stats.difference(polish, english)
-    result["Polish against English"] = gap.as_dict() | {"within noise": gap.within_noise}
+    result["Polish against English"] = gap.verdict()
     return result
 
 
@@ -55,35 +56,41 @@ def one_question(name: str) -> dict:
         "larger model better": better,
         "both the same": 1 - better - worse,
         "smaller model better": worse,
-        "difference on all questions": gap.as_dict() | {"within noise": gap.within_noise},
+        "difference on all questions": gap.verdict(),
     }
 
 
 def same_size() -> dict:
     """Bielik minus the Qwen model with as many parameters."""
     pairs = {name: [evaluate.table(answers(m, name), evaluate.right) for m in (BIELIK, LARGE)] for name in TASKS}
-    pairs["3-4 sentences in Polish"] = [kept(m, "pl") for m in (BIELIK, LARGE)]
+    for code, language in LANGUAGES.items():
+        pairs[f"3-4 sentences in {language}"] = [kept(m, code) for m in (BIELIK, LARGE)]
     gaps = {name: stats.difference(*pair) for name, pair in pairs.items()}
-    return {name: gap.as_dict() | {"within noise": gap.within_noise} for name, gap in gaps.items()}
+    return {name: gap.verdict() for name, gap in gaps.items()}
 
 
-def sentences(model: str, language: str) -> np.ndarray:
-    rows = evaluate.select(collect.read("explain", model), set=f"explain {language}")
-    return evaluate.table(rows, lambda row: texts.sentences(row["text"]))
+def explanations(model: str, language: str) -> list[dict]:
+    return evaluate.select(collect.read("explain", model), set=f"explain {language}")
 
 
 def kept(model: str, language: str) -> np.ndarray:
-    counts = sentences(model, language)
-    return (counts >= LIMIT[0]) & (counts <= LIMIT[1])
+    """Is the reply 3-4 sentences long? One cut by the token limit is not: nobody knows how long it would be."""
+    return evaluate.table(
+        explanations(model, language),
+        lambda row: row["finished"] and LIMIT[0] <= texts.sentences(row["text"]) <= LIMIT[1],
+    )
 
 
 def length(model: str) -> dict:
     """Share of explanations that keep to 3-4 sentences, counted by code."""
-    return {
-        language: stats.interval(kept(model, language)).as_dict()
-        | {"average": float(sentences(model, language).mean())}
-        for language in ("pl", "en")
-    }
+    result = {}
+    for language in LANGUAGES:
+        rows = explanations(model, language)
+        result[language] = stats.interval(kept(model, language)).as_dict() | {
+            "replies": len(rows),
+            "cut by the limit": sum(not row["finished"] for row in rows),
+        }
+    return result
 
 
 def loading() -> dict:
@@ -110,6 +117,7 @@ def main() -> None:
             "accuracy": results,
             "one question, one reply": {name: one_question(name) for name in TASKS},
             "Bielik against Qwen2.5 1.5B": same_size(),
+            "limit for an explanation, tokens": next(collect.explain_plan()).settings().max_tokens,
             "3-4 sentences": lengths,
             "llama3.1 through Ollama": loading(),
         },
@@ -119,10 +127,10 @@ def main() -> None:
 
 def draw(results: dict, lengths: dict) -> None:
     kz.use()
-    fig, axes = plt.subplots(1, 4, figsize=(13, 4.2), sharey=True, gridspec_kw={"wspace": 0.1})
+    fig, axes = plt.subplots(1, 5, figsize=(14.5, 4.2), sharey=True, gridspec_kw={"wspace": 0.1})
     names = list(MODELS)
     panels = [(title, {m: results[m][name] for m in names}) for name, (title, _) in TASKS.items()]
-    panels.append(("3-4 sentences kept", {m: lengths[m]["pl"] for m in names}))
+    panels += [(f"3-4 sentences, {k}", {m: lengths[m][k] for m in names}) for k in LANGUAGES]
     for ax, (title, found) in zip(axes, panels, strict=True):
         for place, model in enumerate(names):
             low, value, high = (found[model][k] * 100 for k in ("low", "value", "high"))
@@ -130,7 +138,7 @@ def draw(results: dict, lengths: dict) -> None:
             ax.barh(place, value, 0.56, color=kz.SERIES[0])
             ax.plot([low, high], [place, place], color=kz.INK, linewidth=1.2)
             ax.text(high + 3, place, label, va="center_baseline", fontfamily=kz.MONO, fontsize=10)
-        ax.set(xlim=(0, 112), ylim=(len(names) - 0.5, -0.6), xticks=[0, 50, 100])
+        ax.set(xlim=(0, 116), ylim=(len(names) - 0.5, -0.6), xticks=[0, 50, 100])
         ax.spines["left"].set_visible(False)
         kz.tag(ax, title)
     axes[0].set_yticks(range(len(names)), MODELS.values(), color=kz.INK, va="center_baseline")
@@ -141,7 +149,7 @@ def draw(results: dict, lengths: dict) -> None:
 
 TITLE = (
     "Of two models of the same size, each is better at something else",
-    "100 questions of each kind and 10 explanations in Polish, temperature 0.7, 95% intervals.",
+    "100 questions of each kind and 10 explanations in each language (pl, en), temperature 0.7, 95% intervals.",
 )
 
 if __name__ == "__main__":

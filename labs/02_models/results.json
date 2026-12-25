@@ -5,37 +5,38 @@
     "qwen-0.5b": {
       "problems": {
         "value": 0.41,
-        "low": 0.3267,
-        "high": 0.4967,
+        "low": 0.3333,
+        "high": 0.4867,
         "unread": 0.1067,
         "tokens in": 108.46
       },
       "commands en": {
         "value": 0.5567,
         "low": 0.4667,
-        "high": 0.6467,
+        "high": 0.6433,
         "unread": 0.12,
         "tokens in": 71.42
       },
       "commands pl": {
         "value": 0.3933,
-        "low": 0.3067,
-        "high": 0.48,
+        "low": 0.31,
+        "high": 0.4767,
         "unread": 0.05,
         "tokens in": 77.02
       },
       "Polish against English": {
         "value": -0.1633,
-        "low": -0.2533,
-        "high": -0.0767,
-        "within noise": false
+        "low": -0.25,
+        "high": -0.0867,
+        "within noise": false,
+        "on the edge": false
       }
     },
     "qwen-1.5b": {
       "problems": {
         "value": 0.58,
-        "low": 0.485,
-        "high": 0.665,
+        "low": 0.5,
+        "high": 0.6551,
         "unread": 0.015,
         "tokens in": 108.46
       },
@@ -48,52 +49,54 @@
       },
       "commands pl": {
         "value": 0.855,
-        "low": 0.785,
+        "low": 0.78,
         "high": 0.92,
         "unread": 0.01,
         "tokens in": 77.02
       },
       "Polish against English": {
         "value": -0.09,
-        "low": -0.16,
+        "low": -0.155,
         "high": -0.025,
-        "within noise": false
+        "within noise": false,
+        "on the edge": false
       }
     },
     "bielik-1.5b": {
       "problems": {
         "value": 0.68,
-        "low": 0.595,
-        "high": 0.765,
+        "low": 0.6,
+        "high": 0.755,
         "unread": 0.04,
         "tokens in": 161.62
       },
       "commands en": {
         "value": 0.785,
-        "low": 0.71,
-        "high": 0.855,
+        "low": 0.715,
+        "high": 0.85,
         "unread": 0.0,
         "tokens in": 115.56
       },
       "commands pl": {
         "value": 0.8,
-        "low": 0.725,
-        "high": 0.865,
+        "low": 0.735,
+        "high": 0.86,
         "unread": 0.01,
         "tokens in": 112.17
       },
       "Polish against English": {
         "value": 0.015,
-        "low": -0.08,
-        "high": 0.105,
-        "within noise": true
+        "low": -0.065,
+        "high": 0.095,
+        "within noise": true,
+        "on the edge": false
       }
     },
     "llama3.1": {
       "problems": {
         "value": 0.74,
-        "low": 0.655,
-        "high": 0.82,
+        "low": 0.665,
+        "high": 0.81,
         "unread": 0.03,
         "tokens in": 108.06
       },
@@ -113,9 +116,10 @@
       },
       "Polish against English": {
         "value": 0.015,
-        "low": -0.025,
+        "low": -0.02,
         "high": 0.055,
-        "within noise": true
+        "within noise": true,
+        "on the edge": false
       }
     }
   },
@@ -126,9 +130,10 @@
       "smaller model better": 0.115,
       "difference on all questions": {
         "value": 0.17,
-        "low": 0.0683,
-        "high": 0.27,
-        "within noise": false
+        "low": 0.0817,
+        "high": 0.2583,
+        "within noise": false,
+        "on the edge": false
       }
     },
     "commands en": {
@@ -137,9 +142,10 @@
       "smaller model better": 0.0083,
       "difference on all questions": {
         "value": 0.3883,
-        "low": 0.3,
-        "high": 0.4767,
-        "within noise": false
+        "low": 0.3017,
+        "high": 0.4783,
+        "within noise": false,
+        "on the edge": false
       }
     },
     "commands pl": {
@@ -148,93 +154,114 @@
       "smaller model better": 0.0467,
       "difference on all questions": {
         "value": 0.4617,
-        "low": 0.355,
-        "high": 0.5683,
-        "within noise": false
+        "low": 0.3567,
+        "high": 0.565,
+        "within noise": false,
+        "on the edge": false
       }
     }
   },
   "Bielik against Qwen2.5 1.5B": {
     "problems": {
       "value": 0.1,
-      "low": 0.01,
-      "high": 0.19,
-      "within noise": false
+      "low": 0.025,
+      "high": 0.175,
+      "within noise": false,
+      "on the edge": false
     },
     "commands en": {
       "value": -0.16,
-      "low": -0.23,
-      "high": -0.085,
-      "within noise": false
+      "low": -0.225,
+      "high": -0.1,
+      "within noise": false,
+      "on the edge": false
     },
     "commands pl": {
       "value": -0.055,
-      "low": -0.14,
-      "high": 0.03,
-      "within noise": true
+      "low": -0.13,
+      "high": 0.025,
+      "within noise": true,
+      "on the edge": false
     },
     "3-4 sentences in Polish": {
       "value": 0.48,
-      "low": 0.22,
-      "high": 0.72,
-      "within noise": false
+      "low": 0.28,
+      "high": 0.68,
+      "within noise": false,
+      "on the edge": false
+    },
+    "3-4 sentences in English": {
+      "value": -0.12,
+      "low": -0.24,
+      "high": 0.02,
+      "within noise": true,
+      "on the edge": false
     }
   },
+  "limit for an explanation, tokens": 240,
   "3-4 sentences": {
     "qwen-0.5b": {
       "pl": {
-        "value": 0.12,
-        "low": 0.02,
-        "high": 0.24,
-        "average": 6.2
+        "value": 0.04,
+        "low": 0.0,
+        "high": 0.1,
+        "replies": 50,
+        "cut by the limit": 42
       },
       "en": {
         "value": 0.58,
-        "low": 0.38,
-        "high": 0.76,
-        "average": 4.46
+        "low": 0.44,
+        "high": 0.74,
+        "replies": 50,
+        "cut by the limit": 0
       }
     },
     "qwen-1.5b": {
       "pl": {
         "value": 0.28,
-        "low": 0.12,
-        "high": 0.46,
-        "average": 5.66
+        "low": 0.16,
+        "high": 0.44,
+        "replies": 50,
+        "cut by the limit": 21
       },
       "en": {
         "value": 0.8,
-        "low": 0.64,
-        "high": 0.94,
-        "average": 3.44
+        "low": 0.68,
+        "high": 0.92,
+        "replies": 50,
+        "cut by the limit": 0
       }
     },
     "bielik-1.5b": {
       "pl": {
         "value": 0.76,
-        "low": 0.58,
-        "high": 0.92,
-        "average": 3.74
+        "low": 0.6,
+        "high": 0.9,
+        "replies": 50,
+        "cut by the limit": 1
       },
       "en": {
         "value": 0.68,
-        "low": 0.52,
-        "high": 0.84,
-        "average": 3.02
+        "low": 0.58,
+        "high": 0.78,
+        "replies": 50,
+        "cut by the limit": 0
       }
     },
     "llama3.1": {
       "pl": {
         "value": 0.98,
-        "low": 0.92,
+        "low": 0.94,
         "high": 1.0,
-        "average": 3.28
+        "replies": 50,
+        "cut by the limit": 1
       },
       "en": {
         "value": 1.0,
         "low": 1.0,
         "high": 1.0,
-        "average": 3.94
+        "replies": 50,
+        "cut by the limit": 0
       }
     }
   },

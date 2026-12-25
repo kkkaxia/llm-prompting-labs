@@ -67,7 +67,25 @@ def one_model(model: str) -> dict:
             if second not in right:
                 continue
             gap = stats.difference(right[second], right[first])
-            result[kind][name] = gap.as_dict() | {"within noise": gap.within_noise}
+            result[kind][name] = gap.verdict()
+    return result
+
+
+def falls() -> dict:
+    """Does the smaller model lose more than the larger one? The loss of both on the same questions, subtracted."""
+    result = {}
+    for kind in ("commands en", "problems"):
+        change = {}
+        for model, plan in MODELS.items():
+            rows = evaluate.select(collect.read(plan, model), set=kind, sampling=collect.OPEN_SAMPLING)
+            means = {
+                t: evaluate.table(evaluate.select(rows, temperature=t), evaluate.right).mean(axis=1, keepdims=True)
+                for t in (0.0, 0.7, 1.5)
+            }
+            change[model] = {t: means[t] - means[0.0] for t in (0.7, 1.5)}
+        small, large = change.values()
+        gaps = {f"{t:g} against 0": stats.difference(small[t], large[t]) for t in small}
+        result[kind] = {name: gap.verdict() for name, gap in gaps.items()}
     return result
 
 
@@ -81,7 +99,7 @@ def first_tokens(model: str) -> dict:
         "questions": len({row["question"] for row in rows}),
         "draws": len(rows[0]["drawn"]),
         "largest gap": float(np.abs(drawn - expected).max()),
-        "mean gap": float((drawn - expected).mean()),
+        "mean gap": float(np.abs(drawn - expected).mean()),
         "expected": {f"{t:g}": float(expected[temperatures == t].mean()) for t in collect.TEMPERATURES},
         "drawn": {f"{t:g}": float(drawn[temperatures == t].mean()) for t in collect.TEMPERATURES},
     }
@@ -96,6 +114,7 @@ def temperature_zero() -> dict:
         assert other.keys() == usual.keys()
         result[name] = {
             "same text": sum(usual[key]["text"] == other[key]["text"] for key in usual),
+            "changed text": sum(usual[key]["text"] != other[key]["text"] for key in usual),
             "same answer": sum(evaluate.read(usual[key]) == evaluate.read(other[key]) for key in usual),
             "right": sum(evaluate.right(row) for row in other.values()),
         }
@@ -112,10 +131,12 @@ def main() -> None:
                 kind: len({r["id"] for r in evaluate.select(collect.read("temperature", MAIN), set=kind)})
                 for kind in KINDS
             },
+            "all questions": len({r["id"] for r in collect.read("temperature", MAIN)}),
             "repeats": {model: 4 if plan.endswith("short") else 10 for model, plan in MODELS.items()},
             "words drawn for a question": WORDS,
             "first token": first_tokens(MAIN),
             "temperature 0": temperature_zero(),
+            "change of the smaller model minus change of the larger one": falls(),
             "results": results,
         },
     )
@@ -182,7 +203,7 @@ def draw_replies() -> None:
 
 
 TITLE = (
-    "The smaller model loses right answers already at 0.7, the larger one only at 1.5",
+    "The smaller model sorts worse already at 0.7, long solutions of both fail at 1.5",
     "95% intervals. Open dots: the smaller model with the limits that Ollama adds by itself.",
 )
 

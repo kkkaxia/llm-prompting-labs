@@ -34,17 +34,17 @@ def temperature(ax, results: dict) -> None:
         ("qwen-1.5b", "Qwen 1.5B", kz.SERIES[1], 1),
         ("qwen-0.5b", "Qwen 0.5B", kz.SERIES[0], -1),
     ):
-        found = results["results"][model]["problems"]
+        found = results["results"][model]["commands en"]
         values = [found[f"{t:g}"]["right"]["value"] * 100 for t in heat]
         ax.plot(heat, values, "o-", color=color, linewidth=3.5, markersize=10)
         for place in (0, 2, -1):
             point, share = (heat[place], values[place]), report.whole(values[place] / 100)
             note(ax, f"{share}%", point, (0, 19 * up), ha="center", fontsize=15, fontweight="semibold")
         note(ax, label, (0.3, values[1]), (0, 22 * up), color, ha="center", fontsize=13)
-    ax.set(xlim=(-0.12, 1.62), ylim=(-14, 76), yticks=[])
+    ax.set(xlim=(-0.12, 1.62), ylim=(20, 112), yticks=[])
     ax.set_xticks(heat, ["0", "0.3", "0.7", "1.0", "1.5"], fontsize=13)
     ax.set_xlabel("temperature", fontsize=13)
-    ax.set_title("word problems solved", loc="left", fontsize=14, color=kz.MUTED)
+    ax.set_title("voice commands sorted right", loc="left", fontsize=14, color=kz.MUTED)
     ax.spines["left"].set_visible(False)
     ax.figure.subplots_adjust(left=0.04, right=0.96, top=0.88, bottom=0.16)
 
@@ -54,7 +54,7 @@ def models(ax, results: dict) -> None:
     rows = [
         ("word\nproblems", *(found[m]["problems"]["value"] * 100 for m in SAME_SIZE)),
         ("English\ncommands", *(found[m]["commands en"]["value"] * 100 for m in SAME_SIZE)),
-        ("3-4 sentences\nkept", *(kept[m]["pl"]["value"] * 100 for m in SAME_SIZE)),
+        ("3-4 sentences\nin Polish", *(kept[m]["pl"]["value"] * 100 for m in SAME_SIZE)),
     ]
     for place, (_, *values) in enumerate(rows):
         ax.plot(values, [place, place], color=kz.QUIET, linewidth=5, zorder=1)

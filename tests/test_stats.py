@@ -32,24 +32,49 @@ def answers(rng, chances, repeats):
     return rng.random((len(chances), repeats)) < chances[:, None]
 
 
-def test_interval_catches_a_planted_difference_about_95_times_in_100():
-    """Questions differ in difficulty; the second prompt is better by exactly 10 points on every question."""
-    rng = np.random.default_rng(1)
-    caught = false_alarms = narrow = 0
-    rounds = 200
+@pytest.mark.parametrize(("questions", "repeats"), [(40, 10), (100, 2), (200, 3)])
+def test_intervals_cover_the_truth_about_95_times_in_100(questions, repeats):
+    """The three sizes used in the labs. Questions differ in difficulty, the second prompt is better by 10 points.
+
+    Both ends matter: below 0.925 the interval promises too much, above 0.975 it hides real differences.
+    """
+    rng = np.random.default_rng(questions)
+    rounds, single, paired, narrow = 1500, 0, 0, 0
     for i in range(rounds):
-        chances = rng.uniform(0, 0.9, 100)
-        first, second, same = (answers(rng, c, 3) for c in (chances, chances + 0.1, chances))
-        found = stats.difference(second, first, draws=400, seed=i)
-        caught += found.low <= 0.1 <= found.high
-        false_alarms += not stats.difference(same, first, draws=400, seed=i).within_noise
-        # The mistake to avoid: three repeats of a question taken for three questions.
-        mean = stats.interval(first, draws=400, seed=i)
-        flat = stats.interval(first.reshape(-1, 1), draws=400, seed=i)
+        chances = rng.uniform(0, 0.9, questions)
+        first, second = answers(rng, chances, repeats), answers(rng, chances + 0.1, repeats)
+        mean, gap = stats.interval(first, draws=400, seed=i), stats.difference(second, first, draws=400, seed=i)
+        single += mean.low <= 0.45 <= mean.high
+        paired += gap.low <= 0.1 <= gap.high
+        # The mistake to avoid: repeats of a question taken for new questions.
+        flat = stats.interval(first.reshape(-1, 1), draws=400, seed=i) if i < 50 else mean
         narrow += (flat.high - flat.low) < (mean.high - mean.low)
-    assert 0.92 <= caught / rounds <= 1
-    assert false_alarms / rounds <= 0.07
-    assert narrow / rounds > 0.95
+    assert 0.925 <= single / rounds <= 0.975
+    assert 0.925 <= paired / rounds <= 0.975
+    assert narrow >= 45
+
+
+def test_ten_questions_give_intervals_that_are_a_little_too_narrow():
+    """Said on the page of lab 2, where ten terms were explained five times."""
+    rng, rounds, caught = np.random.default_rng(10), 1500, 0
+    for i in range(rounds):
+        found = stats.interval(answers(rng, rng.uniform(0, 0.9, 10), 5), draws=400, seed=i)
+        caught += found.low <= 0.45 <= found.high
+    assert 0.88 <= caught / rounds <= 0.925
+
+
+def test_verdict_names_an_interval_that_ends_close_to_zero():
+    assert stats.Interval(0.05, 0.01, 0.09).on_the_edge
+    assert stats.Interval(-0.04, -0.09, 0.0).on_the_edge
+    assert not stats.Interval(0.05, 0.011, 0.09).on_the_edge
+    assert stats.Interval(0.0, -0.05, 0.05).verdict() == {
+        "value": 0.0, "low": -0.05, "high": 0.05, "within noise": True, "on the edge": False
+    }  # fmt: skip
+
+
+def test_repeats_that_always_agree_add_nothing():
+    table = np.array([[1.0], [0.0], [1.0], [1.0]])
+    assert stats.interval(table) == stats.interval(np.repeat(table, 5, axis=1))
 
 
 def test_a_difference_needs_the_same_questions():
