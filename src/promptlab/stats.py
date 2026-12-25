@@ -9,6 +9,7 @@ from dataclasses import dataclass
 import numpy as np
 
 EDGE = 0.01  # one percentage point
+TINY = 1e-9  # an end that should be exactly 0 may come out as 0.000...3, depending on the computer
 
 
 @dataclass(frozen=True)
@@ -20,12 +21,12 @@ class Interval:
     @property
     def within_noise(self) -> bool:
         """For a difference: zero lies inside the interval."""
-        return self.low <= 0 <= self.high
+        return self.low <= TINY and self.high >= -TINY
 
     @property
     def on_the_edge(self) -> bool:
         """For a difference: an end lies within one point of zero, so another sample could change the verdict."""
-        return min(abs(self.low), abs(self.high)) <= EDGE + 1e-9
+        return min(abs(self.low), abs(self.high)) <= EDGE + TINY
 
     def verdict(self) -> dict[str, float | bool]:
         return self.as_dict() | {"within noise": self.within_noise, "on the edge": self.on_the_edge}

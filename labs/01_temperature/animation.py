@@ -27,7 +27,9 @@ COLORS = {tasks.RIGHT: kz.SERIES[2], tasks.WRONG: kz.SERIES[1], tasks.UNREAD: kz
 
 
 def font(name: str, size: float) -> ImageFont.FreeTypeFont:
-    return ImageFont.truetype(str(FONTS / f"{name}.ttf"), round(size * SCALE))
+    # By default Pillow places letters in another way where the library fribidi is installed, as on GitHub.
+    layout = ImageFont.Layout.BASIC
+    return ImageFont.truetype(str(FONTS / f"{name}.ttf"), round(size * SCALE), layout_engine=layout)
 
 
 class Page:

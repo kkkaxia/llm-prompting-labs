@@ -72,6 +72,14 @@ def test_verdict_names_an_interval_that_ends_close_to_zero():
     }  # fmt: skip
 
 
+def test_a_rounding_error_at_zero_does_not_change_the_verdict():
+    for error in (-3e-18, 0.0, 3e-18):
+        assert stats.Interval(-0.04, -0.09, error).within_noise
+        assert stats.Interval(0.04, error, 0.09).within_noise
+        assert stats.Interval(0.05, 0.01 + error, 0.09).on_the_edge
+    assert not stats.Interval(0.04, 0.0001, 0.09).within_noise
+
+
 def test_repeats_that_always_agree_add_nothing():
     table = np.array([[1.0], [0.0], [1.0], [1.0]])
     assert stats.interval(table) == stats.interval(np.repeat(table, 5, axis=1))
