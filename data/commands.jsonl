@@ -1,0 +1,304 @@
+{"part": "shots", "id": "massive-1036", "label": "alarm", "en": "is my work alarm set for tomorrow", "pl": "czy mój budzik do pracy jest ustawiony na jutro", "meaning": "The user wants to check an alarm that is already set."}
+{"part": "shots", "id": "massive-7929", "label": "calendar", "en": "add event book club debbie's house wednesday night", "pl": "dodaj wydarzenie klub książki u basi w środę wieczorem", "meaning": "The user wants to save an event with a day and a time."}
+{"part": "shots", "id": "massive-10096", "label": "cooking", "en": "please cook me a hamburger", "pl": "zrób mi hamburgera", "meaning": "The user wants to have food prepared."}
+{"part": "shots", "id": "massive-16678", "label": "email", "en": "hey can you check my email and see if there are any new messages", "pl": "hej czy możesz sprawdzić mojego maila i zobaczyć czy są jakieś nowe wiadomości", "meaning": "The user wants to know if new messages came to the mailbox."}
+{"part": "shots", "id": "massive-10595", "label": "lists", "en": "what's on the list", "pl": "co jest na liście", "meaning": "The user wants to hear the items saved on a list."}
+{"part": "shots", "id": "massive-13443", "label": "news", "en": "the newest samsung phone", "pl": "najnowszy telefon samsunga", "meaning": "The user wants recent reports about a new product."}
+{"part": "shots", "id": "massive-12285", "label": "transport", "en": "how long does train a take to get to station b.", "pl": "jak długo pociąg będzie jechał do stacji b", "meaning": "The user wants to know the travel time of a train."}
+{"part": "shots", "id": "massive-4932", "label": "weather", "en": "what will the weather be on friday", "pl": "jaka pogoda będzie w piątek", "meaning": "The user wants to know the forecast for a day."}
+{"part": "dev", "id": "massive-15921", "label": "email", "en": "alexa add erosser at hotmail dot com as a new contact for emily rosser", "pl": "dodaj erosser małpa hotmail kropka com jako nowy adres emilii rosser"}
+{"part": "dev", "id": "massive-711", "label": "news", "en": "read the headlines from new york times", "pl": "przeczytaj najważniejsze tytuły z gazety wyborczej"}
+{"part": "dev", "id": "massive-9123", "label": "calendar", "en": "add my sister visiting to my family calendar", "pl": "dodaj wizytę mojej siostry do mojego rodzinnego kalendarza"}
+{"part": "dev", "id": "massive-5565", "label": "news", "en": "did ben and jen get back together", "pl": "czy beniamin i janka są znów razem"}
+{"part": "dev", "id": "massive-4850", "label": "alarm", "en": "set an alarm for five minutes from now", "pl": "ustaw alarm za pięć minut od teraz"}
+{"part": "dev", "id": "massive-6925", "label": "calendar", "en": "is there any program for tomorrow evening", "pl": "czy są jakieś plany na jutrzejszy wieczór"}
+{"part": "dev", "id": "massive-7043", "label": "alarm", "en": "set an alarm for two hours from now please", "pl": "proszę ustaw alarm za dwie godziny od teraz"}
+{"part": "dev", "id": "massive-6875", "label": "calendar", "en": "do i have any upcoming events in my calendar", "pl": "czy mam nadchodzące wydarzenia w kalendarzu"}
+{"part": "dev", "id": "massive-16570", "label": "email", "en": "send an email to all my company workers", "pl": "wyślij email do wszystkich moich pracowników firmy"}
+{"part": "dev", "id": "massive-2179", "label": "weather", "en": "can you please tell me the current weather condition", "pl": "jakie są w tej chwili warunki atmosferyczne"}
+{"part": "dev", "id": "massive-173", "label": "alarm", "en": "set alarm tomorrow at six am", "pl": "nastaw alarm na jutro na szóstą rano po południu"}
+{"part": "dev", "id": "massive-10039", "label": "cooking", "en": "show me the recipe for cookies", "pl": "wyświetl przepis na ciasteczka"}
+{"part": "dev", "id": "massive-10196", "label": "cooking", "en": "i need some ideas for dinner that are mexican", "pl": "podaj pomysły na kolację z kuchni meksykańskiej"}
+{"part": "dev", "id": "massive-11004", "label": "lists", "en": "read out my shopping list for today", "pl": "odczytaj mi listę zakupów na dzisiaj"}
+{"part": "dev", "id": "massive-3801", "label": "weather", "en": "show me one week weather of mumbai", "pl": "pokaż mi tygodniową pogodę w bombaju"}
+{"part": "dev", "id": "massive-10614", "label": "lists", "en": "the list should not contain all food items with the prefix dry", "pl": "lista nie powinna zawierać wszystkich produktów spożywczych z przedrostkiem suche"}
+{"part": "dev", "id": "massive-9136", "label": "calendar", "en": "any meeting on friday", "pl": "jakieś spotkanie w piątek"}
+{"part": "dev", "id": "massive-2668", "label": "news", "en": "get news from b. b. c. news", "pl": "ściągnij informacje z tvn dwadzieścia cztery"}
+{"part": "dev", "id": "massive-11063", "label": "lists", "en": "can you read me my lists", "pl": "czy możesz mi przeczytać moje listy"}
+{"part": "dev", "id": "massive-12768", "label": "transport", "en": "how much is a train ticket to san fransisco", "pl": "jak dużo kosztuje bilet na pociąg do olsztyna"}
+{"part": "dev", "id": "massive-16135", "label": "email", "en": "send email to enalen i'm going to send the files the next day", "pl": "wyślij do anieli email z informacją że wyślę pliki następnego dnia"}
+{"part": "dev", "id": "massive-4705", "label": "weather", "en": "what is the forecast in me area today", "pl": "jaka jest prognoza w mojej okolicy dzisiaj"}
+{"part": "dev", "id": "massive-5282", "label": "news", "en": "show b. b. c. news live", "pl": "pokaż tvn dwadzieścia cztery na żywo"}
+{"part": "dev", "id": "massive-9934", "label": "cooking", "en": "what can i cook with broccoli and chicken", "pl": "co mogę zrobić z brokułów i kurczaka"}
+{"part": "dev", "id": "massive-16821", "label": "email", "en": "open derek's contact information", "pl": "otwórz informacje kontaktowe do darka"}
+{"part": "dev", "id": "massive-10041", "label": "cooking", "en": "how do i make cookies", "pl": "jak upiec ciasteczka"}
+{"part": "dev", "id": "massive-12352", "label": "transport", "en": "book a taxi to the airport for tomorrow morning", "pl": "zamów mi taksówkę na lotnisko jutro rano"}
+{"part": "dev", "id": "massive-7880", "label": "calendar", "en": "tell me all the events between today and the twenty first", "pl": "pokaż mi wszystkie wydarzenia od dzisiaj do dwudziestego pierwszego"}
+{"part": "dev", "id": "massive-8677", "label": "calendar", "en": "delete meeting", "pl": "usuń spotkanie"}
+{"part": "dev", "id": "massive-1914", "label": "alarm", "en": "alert me at five hours", "pl": "powiadom mnie o piątej godzinie"}
+{"part": "dev", "id": "massive-16173", "label": "email", "en": "send email to gbaby tell her gma loves her and hopes she has a great weekend", "pl": "wyślij maila do wnuczki i powiedz jej że babcia ją kocha i życzy jej dobrego weekendu"}
+{"part": "dev", "id": "massive-10941", "label": "lists", "en": "make a list for work", "pl": "zrób listę do pracy"}
+{"part": "dev", "id": "massive-8059", "label": "calendar", "en": "is this week trash pickup week", "pl": "czy w tym tygodniu odbierają śmieci"}
+{"part": "dev", "id": "massive-12565", "label": "transport", "en": "i'd like a listing of all train ticket prices for this location please", "pl": "chcę posłuchać wszystkich cen biletów na pociąg dla tej lokacji proszę"}
+{"part": "dev", "id": "massive-2467", "label": "news", "en": "is there a way to get the latest breaking news on trump", "pl": "czy można dostać najnowsze informacje o trumpie"}
+{"part": "dev", "id": "massive-3270", "label": "alarm", "en": "remove alarms set for tomorrow", "pl": "usuń alarmy ustawione na jutro"}
+{"part": "dev", "id": "massive-4094", "label": "alarm", "en": "please put on an alarm for eight am", "pl": "proszę włącz alarm na ósmą rano"}
+{"part": "dev", "id": "massive-7401", "label": "calendar", "en": "add valentine's day with her tomorrow", "pl": "dodaj walentynki z nią jutro"}
+{"part": "dev", "id": "massive-4538", "label": "weather", "en": "the weather predictions you gave me are for the wrong city i want to know the temperature where i am at", "pl": "prognozy pogody które mi podałeś dotyczą niewłaściwego miasta chcę znać temperaturę dla miejsca w którym jestem"}
+{"part": "dev", "id": "massive-17080", "label": "email", "en": "publish an email to my company worker with today's scheduled meeting information", "pl": "wyślij dziś maila do pracownika firmy o zaplanowanych działaniach"}
+{"part": "dev", "id": "massive-15753", "label": "email", "en": "when did i get an email from john smith about car accident", "pl": "kiedy dostałam mail od jana nowaka w sprawie wypadk usamochodowego"}
+{"part": "dev", "id": "massive-5666", "label": "weather", "en": "the weather updated to the using seconds per bit weatherit either updates forecasts from intellicast or weathercom both rather poor for my site", "pl": "pogoda zaktualizowana do sekund na onet pogoda albo aktualizuje prognozy z pogoda interia lub weathercom oba są raczej kiepskie dla mojego miejsca"}
+{"part": "dev", "id": "massive-12764", "label": "transport", "en": "book a train ticket to", "pl": "zarezerwuj bilet na pociąg do"}
+{"part": "dev", "id": "massive-11020", "label": "lists", "en": "take grocery buying off of the list", "pl": "usuń zakupy z listy"}
+{"part": "dev", "id": "massive-12627", "label": "transport", "en": "book me a train ticket to chicago for tomorrow morning before ten", "pl": "zamów mi bilet na pociąg jutro do chicago jutro rano przed dziesiątą"}
+{"part": "dev", "id": "massive-8803", "label": "alarm", "en": "please set alarm for", "pl": "proszę ustawić alarm na"}
+{"part": "dev", "id": "massive-4971", "label": "alarm", "en": "remove finlee's bedtime alarm", "pl": "usuń alarm na spanie piotrusia"}
+{"part": "dev", "id": "massive-10070", "label": "cooking", "en": "how do i bake a potato", "pl": "jak upiec ziemniaki"}
+{"part": "dev", "id": "massive-3599", "label": "alarm", "en": "set up an alarm clock at one p. m.", "pl": "ustaw alarm na pierwszą po południu"}
+{"part": "dev", "id": "massive-10086", "label": "cooking", "en": "look for a pizza recipe", "pl": "znajdź przepis na pizzę"}
+{"part": "dev", "id": "massive-16286", "label": "email", "en": "send an email to guy selling the boat telling him that i have the money", "pl": "wyślij mi email do faceta sprzedającego łodzie mówiąc mu że mam pieniądze"}
+{"part": "dev", "id": "massive-1615", "label": "news", "en": "send me alert on any new topic on politics", "pl": "wyślij mi powiadomienie o każdym nowym temacie politycznym"}
+{"part": "dev", "id": "massive-5609", "label": "alarm", "en": "report alarm settings", "pl": "zgłoś ustawienia alarmu"}
+{"part": "dev", "id": "massive-12625", "label": "transport", "en": "can you give me train times for ann arbor", "pl": "czy możesz mi podać czasy na pociąg do ann arbor"}
+{"part": "dev", "id": "massive-10143", "label": "cooking", "en": "how long do i chill an icebox pie", "pl": "jak długo mam chłodzić tartę cytrynową"}
+{"part": "dev", "id": "massive-6912", "label": "calendar", "en": "who should i expect to be at the meeting today", "pl": "kogo mam się spodziewać dzisiaj na spotkaniu"}
+{"part": "dev", "id": "massive-16795", "label": "email", "en": "what are the subject line and sender from today's email inbox", "pl": "jaki jest temat i nadawca dzisiejszego mail w skrzynce email"}
+{"part": "dev", "id": "massive-12872", "label": "transport", "en": "book for me a train ticket to washingdon d. c.", "pl": "zamów mi bilet na pociąg do malborka"}
+{"part": "dev", "id": "massive-10238", "label": "cooking", "en": "find recipe chicken casserole", "pl": "znajdź przepis na potrawkę z kurczaka"}
+{"part": "dev", "id": "massive-12840", "label": "transport", "en": "what is the quickest way to grand central", "pl": "jaka jest najszybsza droga na dworzec centralny"}
+{"part": "dev", "id": "massive-11076", "label": "lists", "en": "what is that on the list", "pl": "co to jest tam na liście"}
+{"part": "dev", "id": "massive-10037", "label": "cooking", "en": "give me best cooking ideas", "pl": "podaj najlepsze pomysły na posiłki"}
+{"part": "dev", "id": "massive-5816", "label": "weather", "en": "weather in home town", "pl": "pogoda w moim mieście"}
+{"part": "dev", "id": "massive-8655", "label": "calendar", "en": "add an event starting at three p. m. in goshen new york on may fifth for dan's graduation", "pl": "dodaj wydarzenie ukończenia szkoły przez daniela o piętnastej piątego maja na bielanach w warszawie"}
+{"part": "dev", "id": "massive-10732", "label": "lists", "en": "remove pepper from my grocery list", "pl": "usuń paprykę z mojej listy zakupów spożywczych"}
+{"part": "dev", "id": "massive-12236", "label": "transport", "en": "book uber from my home", "pl": "zamów ubera z mojego domu"}
+{"part": "dev", "id": "massive-6104", "label": "weather", "en": "hey is it going to rain today in brooklyn new york", "pl": "hej czy dzisiaj będzie padać na żoliborzu w warszawie"}
+{"part": "dev", "id": "massive-11070", "label": "lists", "en": "can you tell me what the items on my grocery list are", "pl": "czy możesz mi powiedzieć jakie pozycje są na mojej liście zakupów"}
+{"part": "dev", "id": "massive-8493", "label": "calendar", "en": "tell me what is on my schedule for today", "pl": "powiedz jakie są moje plany na dzisiaj"}
+{"part": "dev", "id": "massive-4481", "label": "weather", "en": "will i be able to get away with shorts today", "pl": "czy będę mogła założyć dzisiaj szorty"}
+{"part": "dev", "id": "massive-16685", "label": "email", "en": "has any personal emails come in yet", "pl": "czy dostałam jakieś maile prywatne"}
+{"part": "dev", "id": "massive-3028", "label": "weather", "en": "olly accumulation of snow predictions in buffalo", "pl": "olly prognoza akumuacji opadów śnieżnych w suwałkach"}
+{"part": "dev", "id": "massive-4823", "label": "weather", "en": "ten day forecast", "pl": "dziesięciodniowa prognoza"}
+{"part": "dev", "id": "massive-1094", "label": "news", "en": "send me current news for the day", "pl": "wyślij mi aktualne wiadomości na dziś"}
+{"part": "dev", "id": "massive-5453", "label": "weather", "en": "i need jacket after ten am or not", "pl": "potrzebuję kurtkę po dziesiątej rano czy nie"}
+{"part": "dev", "id": "massive-5186", "label": "news", "en": "olly is there any current news on the presidential election", "pl": "olly czy są jakieś nowe informacje o wyborach prezydenckich"}
+{"part": "dev", "id": "massive-5342", "label": "news", "en": "can you give me local news on wayne county sheriffs", "pl": "podaj mi lokalne wiadomości o komendancie policji w luboniu"}
+{"part": "dev", "id": "massive-10797", "label": "lists", "en": "please add milk to the grocery list", "pl": "prosze dodaj mleko do listy zakupów"}
+{"part": "dev", "id": "massive-12602", "label": "transport", "en": "how much for a train ticket", "pl": "ile za bilet na pociąg"}
+{"part": "dev", "id": "massive-14737", "label": "cooking", "en": "ok google what's the easiest and quickest way to cook a turkey", "pl": "znajdź najprostszy i najszybszy przepis na indyka"}
+{"part": "dev", "id": "massive-4752", "label": "weather", "en": "should i wear shorts today", "pl": "czy mam dzisiaj założyc szorty"}
+{"part": "dev", "id": "massive-17046", "label": "email", "en": "please let me know new emails from michael", "pl": "pokaż nowe maile od michała"}
+{"part": "dev", "id": "massive-5943", "label": "news", "en": "international trade and business market", "pl": "międzynarodowy rynek handlowy"}
+{"part": "dev", "id": "massive-532", "label": "news", "en": "please tell me some international news", "pl": "proszę pokaż mi jakies informacje ze świata"}
+{"part": "dev", "id": "massive-11047", "label": "lists", "en": "remove last played song", "pl": "usuń ostatnia odtwarzaną piosenkę"}
+{"part": "dev", "id": "massive-12258", "label": "transport", "en": "how is traffic", "pl": "jak jest na drogach"}
+{"part": "dev", "id": "massive-12827", "label": "transport", "en": "list all train time to ny", "pl": "rozkład jazdy wszystkich pociągów do krotoszyna"}
+{"part": "dev", "id": "massive-6540", "label": "calendar", "en": "today needs to be marked as my cheat day", "pl": "oznacz dzisiaj jako mój cheat day"}
+{"part": "dev", "id": "massive-4694", "label": "alarm", "en": "please set an alarm for ten p. m.", "pl": "proszę nastaw alarm na dziesiątą wieczorem"}
+{"part": "dev", "id": "massive-4318", "label": "alarm", "en": "wake me up at ten", "pl": "obudź mnie o dziesiątej"}
+{"part": "dev", "id": "massive-10154", "label": "cooking", "en": "crockpot recipe for chicken alfredo", "pl": "znajdź przepis na danie z wolnowaru kurczak w sosie alfredo"}
+{"part": "dev", "id": "massive-16396", "label": "email", "en": "send the email to john", "pl": "wyślij email do jana"}
+{"part": "dev", "id": "massive-10017", "label": "cooking", "en": "how do you cook black eye pea", "pl": "jak gotuje się fasolę czarne oczko"}
+{"part": "dev", "id": "massive-11196", "label": "lists", "en": "add pastries to the christmas list", "pl": "dodaj wypieki do listy bożonarodzeniowej"}
+{"part": "dev", "id": "massive-10557", "label": "lists", "en": "please show my list", "pl": "pokaż moją listę"}
+{"part": "dev", "id": "massive-4741", "label": "news", "en": "tell me what the latest news is", "pl": "powiedz mi jakie są najnowsze wiadomości"}
+{"part": "test", "id": "massive-10090", "label": "cooking", "en": "can i get a recipe for tuna", "pl": "znajdź przepis na tuńczyka"}
+{"part": "test", "id": "massive-10081", "label": "cooking", "en": "tell me how to cook meatballs", "pl": "powiedz jak przyrządzić klopsiki"}
+{"part": "test", "id": "massive-17119", "label": "email", "en": "check any mail from amazon", "pl": "sprawdź wszystkie maile od amazona"}
+{"part": "test", "id": "massive-9977", "label": "cooking", "en": "please search the internet and display the suitable youtube videos for cooking italian foods", "pl": "znajdź wideo z youtube z potrawami kuchni włoskiej"}
+{"part": "test", "id": "massive-10078", "label": "cooking", "en": "what should i cook for supper", "pl": "co przyrządzić na kolację"}
+{"part": "test", "id": "massive-12430", "label": "transport", "en": "tell me the train arrival time to new york", "pl": "o której dojedzie pociąg do wrocławia"}
+{"part": "test", "id": "massive-7316", "label": "calendar", "en": "do i have any appointments", "pl": "czy mam jakieś spotkania"}
+{"part": "test", "id": "massive-12162", "label": "transport", "en": "can you book a train ticket", "pl": "czy możesz zarezerwować bilet na pociąg"}
+{"part": "test", "id": "massive-16375", "label": "email", "en": "compose an email to bob", "pl": "stwórz email do bolka"}
+{"part": "test", "id": "massive-7666", "label": "calendar", "en": "will you mark that i have a meeting with tom at three tomorrow", "pl": "zaznaczysz że mam spotkanie z tomkiem jutro o trzeciej"}
+{"part": "test", "id": "massive-10909", "label": "lists", "en": "olly read my lists to me", "pl": "olly przeczytaj mi moje listy"}
+{"part": "test", "id": "massive-12722", "label": "transport", "en": "order a train ticket to boston", "pl": "zamów bilet na pociąg do bostonu"}
+{"part": "test", "id": "massive-12383", "label": "transport", "en": "find a taxi to book", "pl": "znajdź taksówkę do zamówienia"}
+{"part": "test", "id": "massive-16883", "label": "email", "en": "send an email to jerry ask what time will he be home tonight", "pl": "wyślij do jurka email z pytaniem o której będzie w domu dziś wieczorem"}
+{"part": "test", "id": "massive-10501", "label": "lists", "en": "add broccoli to my grocery list", "pl": "dodaj brokuły do mojej listy zakupów"}
+{"part": "test", "id": "massive-8366", "label": "calendar", "en": "make march eighteen a repeating appointment for pearl's birthday", "pl": "utwórz osiemnastego marca powtarzające się spotkanie z okazji urodzin amelii"}
+{"part": "test", "id": "massive-6937", "label": "calendar", "en": "set reminder for noon to get lunch with boss", "pl": "ustaw przypomnienie na południe aby zjeść lunch z szefem"}
+{"part": "test", "id": "massive-7232", "label": "calendar", "en": "what are the events next week", "pl": "jakie są wydarzenia w przyszłym tygodniu"}
+{"part": "test", "id": "massive-10570", "label": "lists", "en": "check my to do list", "pl": "sprawdż moją listę rzeczy do zrobienia"}
+{"part": "test", "id": "massive-10055", "label": "cooking", "en": "what's the recipe for fried chicken", "pl": "jaki masz przepis na kurczaka z rożna"}
+{"part": "test", "id": "massive-10226", "label": "cooking", "en": "let me know the recipe for preparing pasta", "pl": "podaj przepis na makaron"}
+{"part": "test", "id": "massive-12446", "label": "transport", "en": "can you tell me the times the train leaves for chicago", "pl": "czy możesz mi powiedzieć kiedy odjeżdża pociąg do wrocławia"}
+{"part": "test", "id": "massive-1593", "label": "news", "en": "set notification from world news", "pl": "ustaw powiadomienie na wiadomości ze świata"}
+{"part": "test", "id": "massive-2870", "label": "alarm", "en": "olly tell me my alarms", "pl": "olly pokaż mi moje alarmy"}
+{"part": "test", "id": "massive-5721", "label": "weather", "en": "show me tomorrows weather in this area", "pl": "pokaż mi jutrzejszą pogodę w tym rejonie"}
+{"part": "test", "id": "massive-5321", "label": "weather", "en": "show weather", "pl": "pokaż pogodę"}
+{"part": "test", "id": "massive-15911", "label": "email", "en": "prepare email for susan", "pl": "przygotuj maila do zuzi"}
+{"part": "test", "id": "massive-12244", "label": "transport", "en": "book a taxi to go to the movies at one", "pl": "zamów taksówkę która jedzie do kina o pierwszej"}
+{"part": "test", "id": "massive-7539", "label": "calendar", "en": "do i have anything going on", "pl": "czy mam jakies plany"}
+{"part": "test", "id": "massive-6801", "label": "calendar", "en": "show me my meetings this friday", "pl": "pokaż moje spotkania w ten piątek"}
+{"part": "test", "id": "massive-10045", "label": "cooking", "en": "can you give me a recipe for homemade chicken noodle soup", "pl": "podaj przepis na domowy rosół z makaronem"}
+{"part": "test", "id": "massive-5016", "label": "news", "en": "tell me the news about share market ups and downs", "pl": "podaj mi najnowsze wiadomości o spadkach i wzrostach na giełdzie"}
+{"part": "test", "id": "massive-2921", "label": "news", "en": "what are the news stories on the c. n. n. website", "pl": "jakie są wiadomości na stronie internetowej tvn dwadzieścia cztery"}
+{"part": "test", "id": "massive-588", "label": "news", "en": "what is new news for today", "pl": "jakie są nowe wiadomości na dziś"}
+{"part": "test", "id": "massive-4319", "label": "alarm", "en": "i need to get up at ten tomorrow", "pl": "muszę wstać jutro o dziesiątej"}
+{"part": "test", "id": "massive-12150", "label": "transport", "en": "olly book me a ticket to paris on eurostar this weekend", "pl": "olly zamów mi bilet do paryża w ten weekend na eurostar"}
+{"part": "test", "id": "massive-4492", "label": "news", "en": "what are the latest crime statistics for me area", "pl": "jakie są najnowsze statystyki przestępstw w mojej okolicy"}
+{"part": "test", "id": "massive-10016", "label": "cooking", "en": "thanksgiving turkey cooking procedure in five sentences is what", "pl": "jak w pięciu krokach przyrządzić pieczeń świąteczną"}
+{"part": "test", "id": "massive-7461", "label": "calendar", "en": "invite people to the calendar event", "pl": "zaproś ludzi na wydarzenie w kalendarzu"}
+{"part": "test", "id": "massive-1160", "label": "weather", "en": "how cold will it get each night this week", "pl": "jak zimno będzie każdej nocy w tym tygodniu"}
+{"part": "test", "id": "massive-63", "label": "alarm", "en": "tell me about my alarms", "pl": "pokaż mi moje alarmy"}
+{"part": "test", "id": "massive-4851", "label": "alarm", "en": "is my alarm set", "pl": "czy mój alarm jest ustawiony"}
+{"part": "test", "id": "massive-4712", "label": "alarm", "en": "do not wake me up tomorrow", "pl": "nie budź mnie jutro"}
+{"part": "test", "id": "massive-279", "label": "weather", "en": "what is today's forecast for berlin", "pl": "jaka jest dzisiejsza prognoza dla warszawy"}
+{"part": "test", "id": "massive-366", "label": "news", "en": "please tell me the latest news", "pl": "prosze powiedz mi jakie są ostatnie wiadomości"}
+{"part": "test", "id": "massive-12437", "label": "transport", "en": "what is the commute time to the theater", "pl": "jaki jest czas dojazdu do teatru"}
+{"part": "test", "id": "massive-6865", "label": "calendar", "en": "set up a notification about tomorrow's meeting at ten", "pl": "ustaw powiadomienie o jutrzejszym spotkaniu na dziesiątą"}
+{"part": "test", "id": "massive-10815", "label": "lists", "en": "add toothpaste to my shopping list", "pl": "dodja pastę do zębów z listy zakupów"}
+{"part": "test", "id": "massive-4921", "label": "alarm", "en": "turn off my first alarm", "pl": "wyłącz mój pierwszy alarm"}
+{"part": "test", "id": "massive-12608", "label": "transport", "en": "schedule taxi pickup for monday at noon", "pl": "zarezerwuj odbiór taxi na poniedziałek w południe"}
+{"part": "test", "id": "massive-1617", "label": "news", "en": "once a new topic on politics comes up alert me", "pl": "informuj mnie o każdym nowym temacie w polityce"}
+{"part": "test", "id": "massive-1913", "label": "alarm", "en": "wake me up at five am", "pl": "obudź mnie o piątej rano"}
+{"part": "test", "id": "massive-862", "label": "alarm", "en": "alarm settings", "pl": "ustawienia alarmu"}
+{"part": "test", "id": "massive-15777", "label": "email", "en": "tell me if i have new emails", "pl": "powiedz mi czy mam nowe emaile"}
+{"part": "test", "id": "massive-7609", "label": "calendar", "en": "remove meeting reminder for tuesday", "pl": "usuń przypomnienie o spotkaniu we wtorek"}
+{"part": "test", "id": "massive-951", "label": "weather", "en": "what's the weather like right now in new york", "pl": "jaka jest teraz pogoda w katowicach"}
+{"part": "test", "id": "massive-14648", "label": "cooking", "en": "recipe please", "pl": "przepis poproszę"}
+{"part": "test", "id": "massive-2638", "label": "news", "en": "show me news about trump", "pl": "pokaż mi wiadomości o trumpie"}
+{"part": "test", "id": "massive-832", "label": "weather", "en": "hey what will be the predicted weather for tomorrow", "pl": "jaka będzie przewidywana pogoda jutro"}
+{"part": "test", "id": "massive-4355", "label": "weather", "en": "how is the weather where i am", "pl": "jaka jest pogoda tu gdzie jestem"}
+{"part": "test", "id": "massive-12159", "label": "transport", "en": "can you book an uber for me", "pl": "czy możesz mi zamówić ubera dla mnie"}
+{"part": "test", "id": "massive-178", "label": "news", "en": "tell me international news", "pl": "pokaż mi wiadomości międzynarodowe"}
+{"part": "test", "id": "massive-10786", "label": "lists", "en": "clear my activities list for today", "pl": "usuń wszystko z mojej listy aktywności dzisiaj"}
+{"part": "test", "id": "massive-4391", "label": "news", "en": "what are the headlines on c. n. n.", "pl": "jakie są nagłówki na tvn dwadzieścia cztery"}
+{"part": "test", "id": "massive-12473", "label": "transport", "en": "how do i get home from here", "pl": "jad dostanę się stąd do domu"}
+{"part": "test", "id": "massive-10645", "label": "lists", "en": "add red wine to my shopping list", "pl": "dodaj czerwone wino do listy zakupów"}
+{"part": "test", "id": "massive-399", "label": "alarm", "en": "remove the first alarm", "pl": "usuń pierwszy alarm"}
+{"part": "test", "id": "massive-16729", "label": "email", "en": "respond to my email from bob letting them know i'll see them tomorrow", "pl": "odpowiedz na mojego maila od roberta z informacją że zobaczę się z nimi jutro"}
+{"part": "test", "id": "massive-4017", "label": "alarm", "en": "get rid of my current alarms", "pl": "pozbądź się obecnych alarmów"}
+{"part": "test", "id": "massive-10709", "label": "lists", "en": "add this to the list", "pl": "dodaj to do listy"}
+{"part": "test", "id": "massive-16529", "label": "email", "en": "check mom's number", "pl": "sprawdź numer do mamy"}
+{"part": "test", "id": "massive-10019", "label": "cooking", "en": "please tell me how to i bake twelve oatmeal cookies", "pl": "jak upiec dwanaście ciasteczek owsianych"}
+{"part": "test", "id": "massive-5722", "label": "weather", "en": "display the seven day forecast for this week", "pl": "pokaż siedmiodniową prognozę na ten tydzień"}
+{"part": "test", "id": "massive-5930", "label": "news", "en": "any breaking news from the huffington post", "pl": "jakieś najnowsze informacje z super expresu"}
+{"part": "test", "id": "massive-16914", "label": "email", "en": "do i have emails from this sender", "pl": "czy mam maile od tego nadawcy"}
+{"part": "test", "id": "massive-10679", "label": "lists", "en": "what is on my to do list today", "pl": "co jest dzisiaj na mojej liście rzeczy do zrobienia"}
+{"part": "test", "id": "massive-11146", "label": "lists", "en": "add business contacts to contact list", "pl": "dodaj kontakty służbowe do mojej listy kontaktów"}
+{"part": "test", "id": "massive-12856", "label": "transport", "en": "directions please", "pl": "kierunki proszę"}
+{"part": "test", "id": "massive-7503", "label": "calendar", "en": "where in d. c. is that meeting at one p. m. on friday", "pl": "gdzie w warszawie jest to spotkanie o trzynastej w piątek"}
+{"part": "test", "id": "massive-10757", "label": "lists", "en": "what items are on my shopping list", "pl": "jakie są pozycje na mojej liście zakupów"}
+{"part": "test", "id": "massive-4400", "label": "news", "en": "what are the trending articles on the new york times", "pl": "jakie są popularne artykuły na temat czasów w gazecie wyborczej"}
+{"part": "test", "id": "massive-3338", "label": "weather", "en": "report weather for largo", "pl": "podaj pogodę dla rewala"}
+{"part": "test", "id": "massive-319", "label": "weather", "en": "tell me the weather in barcelona in two days from now", "pl": "podaj mi pogodę w barcelonie dwa dni od teraz"}
+{"part": "test", "id": "massive-5122", "label": "alarm", "en": "check if default alarm is set", "pl": "sprawdź czy domyślny alarm jest ustawiony"}
+{"part": "test", "id": "massive-16221", "label": "email", "en": "pull up kate's email and write that i will let her know", "pl": "znajdź adres email kasi i napisz że dam jej znać"}
+{"part": "test", "id": "massive-8100", "label": "email", "en": "email my appointments to reschedule", "pl": "wyślij maila do osób z którymi się umówiłem żeby zmienić termin"}
+{"part": "test", "id": "massive-11250", "label": "lists", "en": "read back my grocery list to me", "pl": "odczytaj mi listę zakupów spożywczych"}
+{"part": "test", "id": "massive-15213", "label": "news", "en": "what is the trending now", "pl": "co jest teraz popularne"}
+{"part": "test", "id": "massive-1904", "label": "news", "en": "get me match highlights", "pl": "pokaż mi najważniejsze momenty z meczu"}
+{"part": "test", "id": "massive-2098", "label": "news", "en": "what's going on in the world these days", "pl": "co się ostatnio dzieje na świecie"}
+{"part": "test", "id": "massive-8853", "label": "calendar", "en": "clear my next activity", "pl": "usuń moją następną aktywność"}
+{"part": "test", "id": "massive-8916", "label": "calendar", "en": "what is my schedule for the day", "pl": "jaki jest mój plan na ten dzień"}
+{"part": "test", "id": "massive-1264", "label": "alarm", "en": "is my alarm set for tomorrow morning", "pl": "czy mój budzik jest ustawiony na jutro rano"}
+{"part": "test", "id": "massive-12366", "label": "transport", "en": "is there a connecting train from london to paris and what time", "pl": "czy jest tutaj połączeniem pociągiem z londynu do paryża i o której"}
+{"part": "test", "id": "massive-5475", "label": "alarm", "en": "i need you to get me up at six am", "pl": "musisz mnie obudzić o szóstej rano"}
+{"part": "test", "id": "massive-2611", "label": "weather", "en": "current weather forecast", "pl": "aktualna prognoza pogody"}
+{"part": "test", "id": "massive-1719", "label": "alarm", "en": "set alarm of only monday morning six am", "pl": "ustaw alarm tylko na poniedziałek na szóstą rano"}
+{"part": "test", "id": "massive-16038", "label": "email", "en": "hey has john sent me any email lately", "pl": "hej czy janek wysłał mi ostatni jakiegoś maila"}
+{"part": "test", "id": "massive-17113", "label": "email", "en": "create email to yulia", "pl": "napisz maila do julii"}
+{"part": "test", "id": "massive-10038", "label": "cooking", "en": "i need good ideas for cooking", "pl": "potrzebuję fajne pomysły na posiłki"}
+{"part": "test", "id": "massive-10667", "label": "lists", "en": "recite the schedules of the list", "pl": "odczytaj harmonogramy z listy"}
+{"part": "test", "id": "massive-765", "label": "news", "en": "could you please give me up to date news headlines from my newest provider", "pl": "czy mógłbyś podać mi aktualne nagłówki wiadomości od mojego najnowszego dostawcy"}
+{"part": "test", "id": "massive-10097", "label": "cooking", "en": "i would like a cheeseburger", "pl": "chcę cheesburgera"}
+{"part": "test", "id": "massive-4312", "label": "weather", "en": "will the weather be less than ten degree in paris", "pl": "czy będzie mniej niż dziesięć stopni w lublinie"}
+{"part": "test", "id": "massive-9955", "label": "cooking", "en": "show me a video on cooking fried chicken", "pl": "wyświetl filmik jak zrobić kurczaka z rożna"}
+{"part": "test", "id": "massive-12367", "label": "transport", "en": "what's the best way to sheffield", "pl": "jaka jest najlepsza droga do olsztyna"}
+{"part": "test", "id": "massive-9962", "label": "cooking", "en": "what is the best way to cook pasta al dente", "pl": "jaki znasz najlepszy przepis na makaron al dente"}
+{"part": "test", "id": "massive-16717", "label": "email", "en": "could you please email john saying i'm on leave", "pl": "czy możesz napisać email do jana że jestem na urlopie"}
+{"part": "test", "id": "massive-11174", "label": "lists", "en": "list all the lists on this device", "pl": "wypisz wszystkie listy na tym urządzeniu"}
+{"part": "test", "id": "massive-4689", "label": "weather", "en": "do you know the weather", "pl": "czy wiesz jaka będzie pogoda"}
+{"part": "test", "id": "massive-9009", "label": "calendar", "en": "remove anniversary event from my calendar", "pl": "usuń wydarzenie rocznica z mojego kalendarza"}
+{"part": "test", "id": "massive-9941", "label": "cooking", "en": "how do i cook butter chicken", "pl": "jak ugotować kurczaka w maśle"}
+{"part": "test", "id": "massive-12294", "label": "transport", "en": "show me the train schedules to the metropolitan opera house", "pl": "pokaż mi rozkład pociągów do krakowa głównego"}
+{"part": "test", "id": "massive-4130", "label": "alarm", "en": "is my reminder alarm set for dance class", "pl": "czy mój alarm jest ustawiony na lekcje tańca"}
+{"part": "test", "id": "massive-15950", "label": "email", "en": "respond to the email from john doe", "pl": "odpowiedz na email od jana kowalskiego"}
+{"part": "test", "id": "massive-6410", "label": "news", "en": "what's happening in france today", "pl": "co się dzisiaj dzieje we francji"}
+{"part": "test", "id": "massive-1483", "label": "alarm", "en": "what alarms did i set", "pl": "jakie alarmy nastawiłam"}
+{"part": "test", "id": "massive-8985", "label": "calendar", "en": "ok google delete eric's b. day from the calendar", "pl": "ok google usuń urodziny eryka z kalendarza"}
+{"part": "test", "id": "massive-16082", "label": "email", "en": "send an email to peter and ask him how is he now can i do something to help him", "pl": "wyślij email do piotra pytając jak się czuje i czy mogę mu jakoś pomóc"}
+{"part": "test", "id": "massive-10166", "label": "cooking", "en": "look for apple pie recipe", "pl": "znajdź przepis na szarlotkę"}
+{"part": "test", "id": "massive-7847", "label": "calendar", "en": "alert me when registration opens", "pl": "powiadom mnie kiedy otwierają rejestrację"}
+{"part": "test", "id": "massive-4680", "label": "weather", "en": "should i wear sandals or shoes with socks", "pl": "czy mam założyć sandały czy pełne buty ze skarpetkami"}
+{"part": "test", "id": "massive-3162", "label": "alarm", "en": "show me my alarms i have set", "pl": "pokaż moje alarmy które ustawiłem"}
+{"part": "test", "id": "massive-12339", "label": "transport", "en": "book a train ticket for one one way for this tuesday at nine am", "pl": "zamów bilet na pociąg w jedną stronę we wtorek na dziewiątą rano"}
+{"part": "test", "id": "massive-12553", "label": "transport", "en": "book me a cab going to location", "pl": "zamów mi taksówkę do lokalizacji"}
+{"part": "test", "id": "massive-12869", "label": "transport", "en": "traffic report", "pl": "raport o korkach"}
+{"part": "test", "id": "massive-4412", "label": "weather", "en": "what's the weather in portland", "pl": "jaka jest pogoda w kielcach"}
+{"part": "test", "id": "massive-10756", "label": "lists", "en": "clear out the shopping list", "pl": "wyczyść listę zakupów"}
+{"part": "test", "id": "massive-16938", "label": "email", "en": "reply to johns email", "pl": "odpowiedz na email janka"}
+{"part": "test", "id": "massive-3771", "label": "alarm", "en": "tell me about alarms", "pl": "pokaż mi alarmy"}
+{"part": "test", "id": "massive-11172", "label": "lists", "en": "give me all available lists", "pl": "podaj mi wszystkie dostępne listy"}
+{"part": "test", "id": "massive-7194", "label": "calendar", "en": "i am having a meeting on tomorrow set it", "pl": "ustaw spotkanie jutro"}
+{"part": "test", "id": "massive-11075", "label": "lists", "en": "how many lists do i have", "pl": "ile mam list"}
+{"part": "test", "id": "massive-8914", "label": "calendar", "en": "what time is my appointment on april fourth", "pl": "o której jest moje spotkanie czwartego kwietnia"}
+{"part": "test", "id": "massive-8442", "label": "calendar", "en": "please modify my calendar with this event", "pl": "proszę zmodyfikuj mój kalendarz o to wydarzenie"}
+{"part": "test", "id": "massive-16320", "label": "email", "en": "i want to reply to bob smith's email", "pl": "chcę odpowiedzieć na maila od roberta kowalskiego"}
+{"part": "test", "id": "massive-11238", "label": "lists", "en": "please create a new list for me", "pl": "proszę stwórz dla mnie nowa listę"}
+{"part": "test", "id": "massive-12402", "label": "transport", "en": "when does the next train traveling the city leave here", "pl": "kiedy odjeżdża następny pociąg do centrum stąd"}
+{"part": "test", "id": "massive-10979", "label": "lists", "en": "what's on your list right now", "pl": "co jest na twojej liście teraz"}
+{"part": "test", "id": "massive-2890", "label": "weather", "en": "current weather", "pl": "aktualna pogoda"}
+{"part": "test", "id": "massive-16813", "label": "email", "en": "beep when i get an email from john", "pl": "zasygnalizuj dźwiękowo kiedy dostanę emaila od jana"}
+{"part": "test", "id": "massive-9952", "label": "cooking", "en": "give me a cooking tutorial", "pl": "wyświetl filmik z przepisem"}
+{"part": "test", "id": "massive-12813", "label": "transport", "en": "please book a ticket of rajdhani express train from jaipur", "pl": "proszę zamów mi bilet na pociąg express do poznania z wrocławia"}
+{"part": "test", "id": "massive-12817", "label": "transport", "en": "how do i get to the mall", "pl": "jak dostanę się do centrum handlowego"}
+{"part": "test", "id": "massive-2296", "label": "news", "en": "keep me up to date with today's n. b. a. scores", "pl": "podawaj mi najnowsze dzisiejsze wyniki n b a"}
+{"part": "test", "id": "massive-10156", "label": "cooking", "en": "i need to know how to make stuffed peppers", "pl": "powiedz jak zrobić nadziewane papryki"}
+{"part": "test", "id": "massive-16698", "label": "email", "en": "write a reply to my mother's email", "pl": "napisz odpowiedź na mail mojej mamy"}
+{"part": "test", "id": "massive-10760", "label": "lists", "en": "tell me that list i wrote two days ago", "pl": "pokaż mi tę listę którą zrobiłam dwa dni temu"}
+{"part": "test", "id": "massive-6755", "label": "calendar", "en": "please clean my calendar", "pl": "proszę wyczyść mój kalendarz"}
+{"part": "test", "id": "massive-16146", "label": "news", "en": "give me the latest updates", "pl": "daj mi najnowsze informacje"}
+{"part": "test", "id": "massive-1404", "label": "weather", "en": "can i please have the weather for tomorrow here in costa mesa", "pl": "czy mogę poprosić pogodę jutro w zgierzu"}
+{"part": "test", "id": "massive-12717", "label": "transport", "en": "what is the traffic like now", "pl": "jaki teraz jest korek"}
+{"part": "test", "id": "massive-10503", "label": "lists", "en": "add the post office to my list of errands for saturday", "pl": "dodaj pocztę do mojej listy obowiązków na sobotę"}
+{"part": "test", "id": "massive-10031", "label": "cooking", "en": "i need a recipe that is from ingredients on my shopping list", "pl": "znajdź przepis na potrawę w której wykorzystam składniki na mojej liście zakupów"}
+{"part": "test", "id": "massive-560", "label": "alarm", "en": "turn off eight am alarm", "pl": "wyłącz alarm o ósmej rano"}
+{"part": "test", "id": "massive-920", "label": "alarm", "en": "please remove my alarm", "pl": "usuń proszę mój alarm"}
+{"part": "test", "id": "massive-16703", "label": "email", "en": "i would like to reply to the most recent email", "pl": "chciałbym odpowiedzieć na ostatniego maila"}
+{"part": "test", "id": "massive-585", "label": "news", "en": "show latest news", "pl": "pokaż najnowsze wiadomości"}
+{"part": "test", "id": "massive-16005", "label": "email", "en": "send email to joseph at gmail dot com", "pl": "wyślij maila josef małpa gmail kropka com"}
+{"part": "test", "id": "massive-1549", "label": "weather", "en": "will it rain this week", "pl": "czy będzie padać w tym tygodniu"}
+{"part": "test", "id": "massive-2639", "label": "news", "en": "show me news about the environment", "pl": "pokaż mi wiadomości na temat środowiska"}
+{"part": "test", "id": "massive-4375", "label": "alarm", "en": "review all alarms", "pl": "przejrzyj wszystkie alarmy"}
+{"part": "test", "id": "massive-3822", "label": "news", "en": "find me info on cars", "pl": "znajdź informacje o samochodach"}
+{"part": "test", "id": "massive-7502", "label": "calendar", "en": "what is on the agenda for the four p. m. meeting with joe", "pl": "co jest zaplanowane na spotkanie z kubą o czwartej po południu"}
+{"part": "test", "id": "massive-3398", "label": "alarm", "en": "please set my alarm for five p. m.", "pl": "proszę nastaw mój alarm piątą po południu"}
+{"part": "test", "id": "massive-12453", "label": "transport", "en": "book train best deal", "pl": "zamów pociąg na goodie"}
+{"part": "test", "id": "massive-12814", "label": "transport", "en": "please book a ticket form jaipur to mumbai on tuesday", "pl": "zarezerwuj bilet z jastarni do mikołajek na wtorek"}
+{"part": "test", "id": "massive-8539", "label": "calendar", "en": "remind me about", "pl": "przypomnij mi o"}
+{"part": "test", "id": "massive-16437", "label": "email", "en": "please sent this email to my friend", "pl": "wyślij ten email do przyjaciela"}
+{"part": "test", "id": "massive-10171", "label": "cooking", "en": "what's the recipe for fish soup", "pl": "jaki masz przepis na zupę rybną"}
+{"part": "test", "id": "massive-4132", "label": "weather", "en": "tell me the percentage of the chance of rain in seattle washington for today", "pl": "powiedz mi jaka jest szansa procentowa na opady dzisiaj w suwałkach"}
+{"part": "test", "id": "massive-11067", "label": "lists", "en": "please add oranges to my grocery list", "pl": "proszę dodaj pomarańcze do mojej listy zakupów spożywczych"}
+{"part": "test", "id": "massive-2679", "label": "weather", "en": "will the temperature stay about the same or is it going to get colder", "pl": "czy temperatura będzie mniej więcej taka sama czy zrobi się zimniej"}
+{"part": "test", "id": "massive-10213", "label": "cooking", "en": "list of famous biryani recipes", "pl": "lista sławnych przepisów na biryani"}
+{"part": "test", "id": "massive-3435", "label": "alarm", "en": "remove the latest alarm", "pl": "usuń najnowszy alarm"}
+{"part": "test", "id": "massive-3694", "label": "alarm", "en": "i need an alarm set for five hundred and thirty am tomorrow", "pl": "potrzebuję nastawić alarm na jutro na piątą trzydzieści rano"}
+{"part": "test", "id": "massive-10107", "label": "cooking", "en": "i need a recipe of veg pulav", "pl": "znajdź przepis na ryż z warzywami"}
+{"part": "test", "id": "massive-8674", "label": "calendar", "en": "where is my meeting at nine am", "pl": "gdzie jest moje spotkanie o dziewiątej rano"}
+{"part": "test", "id": "massive-10177", "label": "cooking", "en": "how to cook spaghetti squash", "pl": "jak przyrządzić spaghetti z cukinii"}
+{"part": "test", "id": "massive-11081", "label": "lists", "en": "what lists are in my notebook", "pl": "jakie listy są w moim notatniku"}
+{"part": "test", "id": "massive-4023", "label": "news", "en": "what's in the news", "pl": "co w wiadomościach"}
+{"part": "test", "id": "massive-2320", "label": "weather", "en": "what is the weather this friday", "pl": "jaka jest pogoda w ten piątek"}
+{"part": "test", "id": "massive-344", "label": "weather", "en": "will it be rainy tomorrow", "pl": "czy jutro będzie deszczowo"}
+{"part": "test", "id": "massive-4487", "label": "weather", "en": "will it be raining on thursday", "pl": "czy będzie padać w czwartek"}
+{"part": "test", "id": "massive-6411", "label": "weather", "en": "what's the weather next wednesday", "pl": "jaka będzie pogoda w następna środę"}
+{"part": "test", "id": "massive-837", "label": "news", "en": "what are the b. b. c. poll predictions for the upcoming us elections", "pl": "jakie są sondaże t. v. n. na nadchodzące wybory w u. s. a."}
+{"part": "test", "id": "massive-8300", "label": "calendar", "en": "save event for five p. m. to six p. m. on march eighteenth", "pl": "zapisz wydarzenie od piątej do szóstej po południu osiemnastego marca"}
+{"part": "test", "id": "massive-4449", "label": "weather", "en": "is it going to rain at one p. m. today", "pl": "czy będzie padać o trzynastej dzisiaj"}
+{"part": "test", "id": "massive-10214", "label": "cooking", "en": "recipes that can be cooked in an hour", "pl": "przepisy na dania gotowe w godzinę"}
+{"part": "test", "id": "massive-12526", "label": "transport", "en": "what is the fastest way to get to starbucks", "pl": "jak najszybciej dojdę do sturbacksa"}
+{"part": "test", "id": "massive-10538", "label": "lists", "en": "please repeat my shopping list", "pl": "proszę powtórz moją listę zakupów"}
+{"part": "test", "id": "massive-9994", "label": "cooking", "en": "can you tell me the recipe to cook pav bhaji", "pl": "podaj przepis na curry"}
+{"part": "test", "id": "massive-16989", "label": "email", "en": "please say to the email that sent me george i need the money now it's urgent", "pl": "odpowiedz na email jerzego pisząc potrzebuję pieniędzy teraz to pilna sprawa"}
+{"part": "test", "id": "massive-16713", "label": "email", "en": "please check my emails and notify me if exists any new email", "pl": "proszę sprawdź moje emaile i powiadom mnie ja jest jakiś nowy email"}
+{"part": "test", "id": "massive-10590", "label": "lists", "en": "remove the second row from the list", "pl": "usuń drugi rząd z listy"}
+{"part": "test", "id": "massive-16730", "label": "email", "en": "please check new email from andy", "pl": "sprawdź nowy email od andrzeja"}
+{"part": "test", "id": "massive-6860", "label": "calendar", "en": "is there any upcoming events", "pl": "czy są jakieś nadchodzące wydarzenia"}
+{"part": "test", "id": "massive-4662", "label": "news", "en": "the news from c. b. s. alexa", "pl": "alexa wiadomości z tvn"}
+{"part": "test", "id": "massive-10755", "label": "lists", "en": "throw away my to do list please", "pl": "usuń moją listę rzeczy do zrobienia proszę"}
+{"part": "test", "id": "massive-5902", "label": "alarm", "en": "check if alarm is set for six am", "pl": "sprawdź czy alarm jest ustawiony na szóstą rano"}

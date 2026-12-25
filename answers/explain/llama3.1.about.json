@@ -1,0 +1,7 @@
+{
+  "weights": "ollama llama3.1",
+  "revision": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+  "numbers": "Q4_K_M",
+  "seed": 0,
+  "batch": 1
+}

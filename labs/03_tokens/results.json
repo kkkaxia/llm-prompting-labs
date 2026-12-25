@@ -1,0 +1,151 @@
+{
+  "pairs": {
+    "news": 1012,
+    "commands": 296,
+    "coursework": 1
+  },
+  "extra characters": 0.057,
+  "all tokens in the news sentences": {
+    "GPT-2": {
+      "pl": 72506,
+      "en": 27044
+    },
+    "Qwen2.5": {
+      "pl": 48748,
+      "en": 27621
+    },
+    "gpt-oss": {
+      "pl": 44032,
+      "en": 26873
+    },
+    "Mistral Nemo": {
+      "pl": 43842,
+      "en": 27827
+    },
+    "Bielik v3": {
+      "pl": 31062,
+      "en": 44802
+    }
+  },
+  "ratio": {
+    "GPT-2": {
+      "news": {
+        "value": 2.681,
+        "low": 2.6472,
+        "high": 2.7169
+      },
+      "commands": {
+        "value": 2.4481,
+        "low": 2.3596,
+        "high": 2.5334
+      }
+    },
+    "Qwen2.5": {
+      "news": {
+        "value": 1.7649,
+        "low": 1.7443,
+        "high": 1.7862
+      },
+      "commands": {
+        "value": 1.7231,
+        "low": 1.6689,
+        "high": 1.7774
+      }
+    },
+    "gpt-oss": {
+      "news": {
+        "value": 1.6385,
+        "low": 1.6211,
+        "high": 1.6565
+      },
+      "commands": {
+        "value": 1.5727,
+        "low": 1.5248,
+        "high": 1.6219
+      }
+    },
+    "Mistral Nemo": {
+      "news": {
+        "value": 1.5755,
+        "low": 1.5584,
+        "high": 1.5932
+      },
+      "commands": {
+        "value": 1.5913,
+        "low": 1.5418,
+        "high": 1.6421
+      }
+    },
+    "Bielik v3": {
+      "news": {
+        "value": 0.6933,
+        "low": 0.6846,
+        "high": 0.702
+      },
+      "commands": {
+        "value": 0.6942,
+        "low": 0.6738,
+        "high": 0.7149
+      }
+    }
+  },
+  "single pair, middle 90%": [
+    1.2174,
+    2.2245
+  ],
+  "coursework pair": {
+    "text": [
+      17,
+      7
+    ],
+    "request": [
+      84,
+      74
+    ],
+    "ratio of texts": 2.4286,
+    "ratio of requests": 1.1351
+  },
+  "hidden tokens in a request": 67,
+  "average tokens": {
+    "news": {
+      "pl": 43.5099,
+      "en": 26.5543
+    },
+    "commands": {
+      "pl": 12.4966,
+      "en": 7.9459
+    },
+    "coursework": {
+      "pl": 17.0,
+      "en": 7.0
+    }
+  },
+  "longer requests": {
+    "news": 0.1812,
+    "commands": 0.0607,
+    "coursework": 0.1351,
+    "long text": 0.5744
+  },
+  "texts counted the same by tiktoken": [
+    2618,
+    2618
+  ],
+  "price": {
+    "read": "2026-12-24",
+    "source": "https://console.groq.com/docs/models",
+    "model": "openai/gpt-oss-120b",
+    "now": [
+      0.33,
+      0.71
+    ],
+    "coursework": [
+      0.15,
+      0.6
+    ],
+    "input times higher": 2.2,
+    "a million characters in, USD": {
+      "pl": 0.1042,
+      "en": 0.0672
+    }
+  }
+}
