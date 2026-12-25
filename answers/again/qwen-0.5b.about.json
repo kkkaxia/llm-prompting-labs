@@ -1,0 +1,10 @@
+{
+  "weights": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "cpu",
+  "numbers": "float32",
+  "torch": "2.16.0",
+  "transformers": "5.27.1",
+  "seed": 1,
+  "batch": 80
+}

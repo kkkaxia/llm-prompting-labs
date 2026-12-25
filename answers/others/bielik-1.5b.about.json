@@ -1,0 +1,10 @@
+{
+  "weights": "speakleash/Bielik-1.5B-v3.0-Instruct-GGUF/Bielik-1.5B-v3.0-Instruct.Q8_0.gguf",
+  "revision": "d3f43577b7b23c3e8a9671e1b35d26d74736277f",
+  "device": "mps",
+  "numbers": "float16",
+  "torch": "2.16.0",
+  "transformers": "5.27.1",
+  "seed": 0,
+  "batch": 80
+}
