@@ -1,0 +1,547 @@
+{
+  "temperature": 0.7,
+  "questions of each kind": {
+    "qwen-0.5b": 200,
+    "qwen-1.5b": 100
+  },
+  "repeats": {
+    "qwen-0.5b": 3,
+    "qwen-1.5b": 2
+  },
+  "prices of": "openai/gpt-oss-120b",
+  "guessing one category": 0.125,
+  "choice": {
+    "problems": {
+      "on dev": {
+        "direct": 0.1056,
+        "examples": 0.0556,
+        "steps": 0.4,
+        "examples and steps": 0.3611
+      },
+      "chosen": "steps",
+      "second": "examples and steps",
+      "lead on test": {
+        "value": 0.055,
+        "low": 0.0,
+        "high": 0.1133,
+        "within noise": true
+      }
+    },
+    "commands en": {
+      "on dev": {
+        "direct": 0.5208,
+        "examples": 0.75,
+        "steps": 0.6806,
+        "examples and steps": 0.7674
+      },
+      "chosen": "examples and steps",
+      "second": "examples",
+      "lead on test": {
+        "value": 0.0017,
+        "low": -0.035,
+        "high": 0.0383,
+        "within noise": true
+      }
+    },
+    "commands pl": {
+      "on dev": {
+        "direct": 0.3507,
+        "examples": 0.6042,
+        "steps": 0.4965,
+        "examples and steps": 0.7083
+      },
+      "chosen": "examples and steps",
+      "second": "examples",
+      "lead on test": {
+        "value": 0.0433,
+        "low": 0.0,
+        "high": 0.0883,
+        "within noise": true
+      }
+    }
+  },
+  "results": {
+    "qwen-0.5b": {
+      "problems": {
+        "direct": {
+          "right": {
+            "value": 0.0633,
+            "low": 0.0383,
+            "high": 0.0917
+          },
+          "unread": 0.025,
+          "cut by the limit": 0.0133,
+          "tokens in": 96.07,
+          "tokens out": 29.7533,
+          "USD for 1000 questions": 0.0528,
+          "USD for 1000 right answers": 0.8341
+        },
+        "examples": {
+          "right": {
+            "value": 0.0433,
+            "low": 0.0233,
+            "high": 0.0667
+          },
+          "unread": 0.01,
+          "cut by the limit": 0.0,
+          "tokens in": 374.07,
+          "tokens out": 6.5733,
+          "USD for 1000 questions": 0.1281,
+          "USD for 1000 right answers": 2.9564,
+          "against direct": {
+            "value": -0.02,
+            "low": -0.055,
+            "high": 0.0133,
+            "within noise": true
+          }
+        },
+        "steps": {
+          "right": {
+            "value": 0.3917,
+            "low": 0.3333,
+            "high": 0.45
+          },
+          "unread": 0.12,
+          "cut by the limit": 0.1067,
+          "tokens in": 109.07,
+          "tokens out": 244.4517,
+          "USD for 1000 questions": 0.2096,
+          "USD for 1000 right answers": 0.535,
+          "against direct": {
+            "value": 0.3283,
+            "low": 0.2683,
+            "high": 0.3917,
+            "within noise": false
+          }
+        },
+        "examples and steps": {
+          "right": {
+            "value": 0.3367,
+            "low": 0.2833,
+            "high": 0.395
+          },
+          "unread": 0.0717,
+          "cut by the limit": 0.0317,
+          "tokens in": 717.07,
+          "tokens out": 144.055,
+          "USD for 1000 questions": 0.3389,
+          "USD for 1000 right answers": 1.0067,
+          "against direct": {
+            "value": 0.2733,
+            "low": 0.215,
+            "high": 0.3317,
+            "within noise": false
+          }
+        }
+      },
+      "commands en": {
+        "direct": {
+          "right": {
+            "value": 0.5517,
+            "low": 0.485,
+            "high": 0.6133
+          },
+          "unread": 0.1117,
+          "cut by the limit": 0.0,
+          "tokens in": 71.755,
+          "tokens out": 2.0833,
+          "USD for 1000 questions": 0.0252,
+          "USD for 1000 right answers": 0.0456
+        },
+        "examples": {
+          "right": {
+            "value": 0.805,
+            "low": 0.7533,
+            "high": 0.8533
+          },
+          "unread": 0.0967,
+          "cut by the limit": 0.0,
+          "tokens in": 599.755,
+          "tokens out": 4.0117,
+          "USD for 1000 questions": 0.2008,
+          "USD for 1000 right answers": 0.2494,
+          "against direct": {
+            "value": 0.2533,
+            "low": 0.195,
+            "high": 0.3133,
+            "within noise": false
+          }
+        },
+        "steps": {
+          "right": {
+            "value": 0.7017,
+            "low": 0.6467,
+            "high": 0.7533
+          },
+          "unread": 0.19,
+          "cut by the limit": 0.0017,
+          "tokens in": 81.755,
+          "tokens out": 10.4233,
+          "USD for 1000 questions": 0.0344,
+          "USD for 1000 right answers": 0.049,
+          "against direct": {
+            "value": 0.15,
+            "low": 0.085,
+            "high": 0.215,
+            "within noise": false
+          }
+        },
+        "examples and steps": {
+          "right": {
+            "value": 0.8067,
+            "low": 0.7567,
+            "high": 0.8534
+          },
+          "unread": 0.095,
+          "cut by the limit": 0.0,
+          "tokens in": 781.755,
+          "tokens out": 14.7267,
+          "USD for 1000 questions": 0.2684,
+          "USD for 1000 right answers": 0.3328,
+          "against direct": {
+            "value": 0.255,
+            "low": 0.1983,
+            "high": 0.3117,
+            "within noise": false
+          }
+        }
+      },
+      "commands pl": {
+        "direct": {
+          "right": {
+            "value": 0.3617,
+            "low": 0.3017,
+            "high": 0.425
+          },
+          "unread": 0.0383,
+          "cut by the limit": 0.0,
+          "tokens in": 76.945,
+          "tokens out": 2.055,
+          "USD for 1000 questions": 0.0269,
+          "USD for 1000 right answers": 0.0742
+        },
+        "examples": {
+          "right": {
+            "value": 0.67,
+            "low": 0.6083,
+            "high": 0.7317
+          },
+          "unread": 0.0183,
+          "cut by the limit": 0.0,
+          "tokens in": 634.945,
+          "tokens out": 4.0017,
+          "USD for 1000 questions": 0.2124,
+          "USD for 1000 right answers": 0.317,
+          "against direct": {
+            "value": 0.3083,
+            "low": 0.2467,
+            "high": 0.3683,
+            "within noise": false
+          }
+        },
+        "steps": {
+          "right": {
+            "value": 0.5217,
+            "low": 0.465,
+            "high": 0.5767
+          },
+          "unread": 0.1633,
+          "cut by the limit": 0.0,
+          "tokens in": 86.945,
+          "tokens out": 10.765,
+          "USD for 1000 questions": 0.0363,
+          "USD for 1000 right answers": 0.0697,
+          "against direct": {
+            "value": 0.16,
+            "low": 0.0883,
+            "high": 0.2317,
+            "within noise": false
+          }
+        },
+        "examples and steps": {
+          "right": {
+            "value": 0.7133,
+            "low": 0.6533,
+            "high": 0.7683
+          },
+          "unread": 0.105,
+          "cut by the limit": 0.0,
+          "tokens in": 816.945,
+          "tokens out": 15.4467,
+          "USD for 1000 questions": 0.2806,
+          "USD for 1000 right answers": 0.3933,
+          "against direct": {
+            "value": 0.3517,
+            "low": 0.2883,
+            "high": 0.4167,
+            "within noise": false
+          }
+        }
+      }
+    },
+    "qwen-1.5b": {
+      "problems": {
+        "direct": {
+          "right": {
+            "value": 0.135,
+            "low": 0.075,
+            "high": 0.2
+          },
+          "unread": 0.005,
+          "cut by the limit": 0.0,
+          "tokens in": 95.46,
+          "tokens out": 6.53,
+          "USD for 1000 questions": 0.0361,
+          "USD for 1000 right answers": 0.2677
+        },
+        "examples": {
+          "right": {
+            "value": 0.13,
+            "low": 0.07,
+            "high": 0.195
+          },
+          "unread": 0.0,
+          "cut by the limit": 0.0,
+          "tokens in": 373.46,
+          "tokens out": 6.385,
+          "USD for 1000 questions": 0.1278,
+          "USD for 1000 right answers": 0.9829,
+          "against direct": {
+            "value": -0.005,
+            "low": -0.065,
+            "high": 0.05,
+            "within noise": true
+          }
+        },
+        "steps": {
+          "right": {
+            "value": 0.58,
+            "low": 0.485,
+            "high": 0.665
+          },
+          "unread": 0.015,
+          "cut by the limit": 0.01,
+          "tokens in": 108.46,
+          "tokens out": 182.91,
+          "USD for 1000 questions": 0.1657,
+          "USD for 1000 right answers": 0.2856,
+          "against direct": {
+            "value": 0.445,
+            "low": 0.34,
+            "high": 0.545,
+            "within noise": false
+          }
+        },
+        "examples and steps": {
+          "right": {
+            "value": 0.55,
+            "low": 0.46,
+            "high": 0.64
+          },
+          "unread": 0.005,
+          "cut by the limit": 0.0,
+          "tokens in": 716.46,
+          "tokens out": 96.95,
+          "USD for 1000 questions": 0.3053,
+          "USD for 1000 right answers": 0.555,
+          "against direct": {
+            "value": 0.415,
+            "low": 0.31,
+            "high": 0.52,
+            "within noise": false
+          }
+        }
+      },
+      "commands en": {
+        "direct": {
+          "right": {
+            "value": 0.945,
+            "low": 0.9,
+            "high": 0.98
+          },
+          "unread": 0.015,
+          "cut by the limit": 0.0,
+          "tokens in": 71.42,
+          "tokens out": 4.005,
+          "USD for 1000 questions": 0.0264,
+          "USD for 1000 right answers": 0.0279
+        },
+        "examples": {
+          "right": {
+            "value": 0.9,
+            "low": 0.84,
+            "high": 0.95
+          },
+          "unread": 0.015,
+          "cut by the limit": 0.0,
+          "tokens in": 599.42,
+          "tokens out": 4.0,
+          "USD for 1000 questions": 0.2006,
+          "USD for 1000 right answers": 0.2229,
+          "against direct": {
+            "value": -0.045,
+            "low": -0.095,
+            "high": 0.0,
+            "within noise": true
+          }
+        },
+        "steps": {
+          "right": {
+            "value": 0.9,
+            "low": 0.84,
+            "high": 0.95
+          },
+          "unread": 0.03,
+          "cut by the limit": 0.005,
+          "tokens in": 81.42,
+          "tokens out": 17.66,
+          "USD for 1000 questions": 0.0394,
+          "USD for 1000 right answers": 0.0438,
+          "against direct": {
+            "value": -0.045,
+            "low": -0.095,
+            "high": 0.0,
+            "within noise": true
+          }
+        },
+        "examples and steps": {
+          "right": {
+            "value": 0.915,
+            "low": 0.86,
+            "high": 0.965
+          },
+          "unread": 0.015,
+          "cut by the limit": 0.0,
+          "tokens in": 781.42,
+          "tokens out": 15.54,
+          "USD for 1000 questions": 0.2689,
+          "USD for 1000 right answers": 0.2939,
+          "against direct": {
+            "value": -0.03,
+            "low": -0.075,
+            "high": 0.015,
+            "within noise": true
+          }
+        }
+      },
+      "commands pl": {
+        "direct": {
+          "right": {
+            "value": 0.855,
+            "low": 0.785,
+            "high": 0.92
+          },
+          "unread": 0.01,
+          "cut by the limit": 0.0,
+          "tokens in": 77.02,
+          "tokens out": 3.905,
+          "USD for 1000 questions": 0.0282,
+          "USD for 1000 right answers": 0.033
+        },
+        "examples": {
+          "right": {
+            "value": 0.815,
+            "low": 0.735,
+            "high": 0.89
+          },
+          "unread": 0.015,
+          "cut by the limit": 0.0,
+          "tokens in": 635.02,
+          "tokens out": 4.0,
+          "USD for 1000 questions": 0.2124,
+          "USD for 1000 right answers": 0.2606,
+          "against direct": {
+            "value": -0.04,
+            "low": -0.115,
+            "high": 0.03,
+            "within noise": true
+          }
+        },
+        "steps": {
+          "right": {
+            "value": 0.86,
+            "low": 0.795,
+            "high": 0.92
+          },
+          "unread": 0.02,
+          "cut by the limit": 0.01,
+          "tokens in": 87.02,
+          "tokens out": 17.55,
+          "USD for 1000 questions": 0.0412,
+          "USD for 1000 right answers": 0.0479,
+          "against direct": {
+            "value": 0.005,
+            "low": -0.055,
+            "high": 0.07,
+            "within noise": true
+          }
+        },
+        "examples and steps": {
+          "right": {
+            "value": 0.77,
+            "low": 0.685,
+            "high": 0.845
+          },
+          "unread": 0.045,
+          "cut by the limit": 0.0,
+          "tokens in": 817.02,
+          "tokens out": 15.95,
+          "USD for 1000 questions": 0.2809,
+          "USD for 1000 right answers": 0.3649,
+          "against direct": {
+            "value": -0.085,
+            "low": -0.17,
+            "high": 0.0,
+            "within noise": true
+          }
+        }
+      }
+    }
+  },
+  "last number taken for the answer": {
+    "qwen-0.5b": {
+      "direct": 0.065,
+      "steps": 0.3967,
+      "difference": {
+        "value": 0.3317,
+        "low": 0.2733,
+        "high": 0.395,
+        "within noise": false
+      }
+    },
+    "qwen-1.5b": {
+      "direct": 0.135,
+      "steps": 0.58,
+      "difference": {
+        "value": 0.445,
+        "low": 0.34,
+        "high": 0.545,
+        "within noise": false
+      }
+    }
+  },
+  "again on a processor": {
+    "problems": {
+      "questions": 100,
+      "direct": 0.07,
+      "steps": 0.4067,
+      "difference": {
+        "value": 0.3367,
+        "low": 0.2433,
+        "high": 0.43,
+        "within noise": false
+      }
+    },
+    "commands en": {
+      "questions": 100,
+      "direct": 0.5667,
+      "steps": 0.6567,
+      "difference": {
+        "value": 0.09,
+        "low": -0.0167,
+        "high": 0.1967,
+        "within noise": true
+      }
+    }
+  }
+}

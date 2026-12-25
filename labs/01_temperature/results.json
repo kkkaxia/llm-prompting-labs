@@ -1,0 +1,413 @@
+{
+  "questions": {
+    "commands en": 60,
+    "problems": 40,
+    "open": 8
+  },
+  "repeats": {
+    "qwen-0.5b": 10,
+    "qwen-1.5b": 4
+  },
+  "words drawn for a question": 100,
+  "first token": {
+    "questions": 28,
+    "draws": 200,
+    "largest gap": 0.0847,
+    "mean gap": 0.0041,
+    "expected": {
+      "0.3": 0.7513,
+      "0.7": 0.5006,
+      "1": 0.3424,
+      "1.5": 0.1109
+    },
+    "drawn": {
+      "0.3": 0.7574,
+      "0.7": 0.5047,
+      "1": 0.3513,
+      "1.5": 0.1081
+    }
+  },
+  "temperature 0": {
+    "problems": 100,
+    "asked again": {
+      "same text": 100,
+      "same answer": 100,
+      "right": 50
+    },
+    "asked one by one": {
+      "same text": 86,
+      "same answer": 92,
+      "right": 49
+    },
+    "on the processor": {
+      "same text": 85,
+      "same answer": 96,
+      "right": 50
+    },
+    "right": 50
+  },
+  "results": {
+    "qwen-0.5b": {
+      "commands en": {
+        "0": {
+          "same text": 1.0,
+          "right": {
+            "value": 0.65,
+            "low": 0.5333,
+            "high": 0.7667
+          },
+          "unread": 0.1,
+          "cut by the limit": 0.0,
+          "same answer": 1.0
+        },
+        "0.3": {
+          "same text": 0.8419,
+          "right": {
+            "value": 0.5983,
+            "low": 0.485,
+            "high": 0.7067
+          },
+          "unread": 0.1233,
+          "cut by the limit": 0.0,
+          "same answer": 0.8544
+        },
+        "0.7": {
+          "same text": 0.6878,
+          "right": {
+            "value": 0.555,
+            "low": 0.4483,
+            "high": 0.6583
+          },
+          "unread": 0.1483,
+          "cut by the limit": 0.0,
+          "same answer": 0.7085
+        },
+        "1": {
+          "same text": 0.5444,
+          "right": {
+            "value": 0.525,
+            "low": 0.43,
+            "high": 0.6183
+          },
+          "unread": 0.165,
+          "cut by the limit": 0.0,
+          "same answer": 0.573
+        },
+        "1.5": {
+          "same text": 0.197,
+          "right": {
+            "value": 0.3417,
+            "low": 0.2633,
+            "high": 0.4217
+          },
+          "unread": 0.3817,
+          "cut by the limit": 0.0833,
+          "same answer": 0.2437
+        },
+        "1.5, Ollama limits": {
+          "same text": 0.3896,
+          "right": {
+            "value": 0.4817,
+            "low": 0.4,
+            "high": 0.5667
+          },
+          "unread": 0.1783,
+          "cut by the limit": 0.0,
+          "same answer": 0.4285
+        },
+        "0.7 against 0": {
+          "value": -0.095,
+          "low": -0.1617,
+          "high": -0.0317,
+          "within noise": false
+        },
+        "1.5 against 0": {
+          "value": -0.3083,
+          "low": -0.405,
+          "high": -0.205,
+          "within noise": false
+        },
+        "limits against none at 1.5": {
+          "value": 0.14,
+          "low": 0.08,
+          "high": 0.2017,
+          "within noise": false
+        }
+      },
+      "problems": {
+        "0": {
+          "same text": 0.965,
+          "right": {
+            "value": 0.55,
+            "low": 0.3975,
+            "high": 0.7
+          },
+          "unread": 0.1225,
+          "cut by the limit": 0.145,
+          "same answer": 0.985
+        },
+        "0.3": {
+          "same text": 0.0011,
+          "right": {
+            "value": 0.5225,
+            "low": 0.395,
+            "high": 0.645
+          },
+          "unread": 0.0875,
+          "cut by the limit": 0.0775,
+          "same answer": 0.4739
+        },
+        "0.7": {
+          "same text": 0.0,
+          "right": {
+            "value": 0.42,
+            "low": 0.3125,
+            "high": 0.53
+          },
+          "unread": 0.07,
+          "cut by the limit": 0.07,
+          "same answer": 0.3317
+        },
+        "1": {
+          "same text": 0.0,
+          "right": {
+            "value": 0.3425,
+            "low": 0.2449,
+            "high": 0.445
+          },
+          "unread": 0.1625,
+          "cut by the limit": 0.13,
+          "same answer": 0.2139
+        },
+        "1.5": {
+          "same text": 0.0,
+          "right": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "unread": 0.9575,
+          "cut by the limit": 0.95,
+          "same answer": 0.0
+        },
+        "1.5, Ollama limits": {
+          "same text": 0.0,
+          "right": {
+            "value": 0.2125,
+            "low": 0.1424,
+            "high": 0.29
+          },
+          "unread": 0.2175,
+          "cut by the limit": 0.2025,
+          "same answer": 0.0961
+        },
+        "0.7 against 0": {
+          "value": -0.13,
+          "low": -0.26,
+          "high": -0.0075,
+          "within noise": false
+        },
+        "1.5 against 0": {
+          "value": -0.55,
+          "low": -0.7075,
+          "high": -0.4,
+          "within noise": false
+        },
+        "limits against none at 1.5": {
+          "value": 0.2125,
+          "low": 0.1399,
+          "high": 0.2925,
+          "within noise": false
+        }
+      },
+      "open": {
+        "0": {
+          "same text": 0.95,
+          "different words": 31.5612
+        },
+        "0.3": {
+          "same text": 0.0,
+          "different words": 60.9158
+        },
+        "0.7": {
+          "same text": 0.0,
+          "different words": 70.9572
+        },
+        "1": {
+          "same text": 0.0,
+          "different words": 81.682
+        },
+        "1.5": {
+          "same text": 0.0,
+          "different words": 99.0339
+        },
+        "1.5, Ollama limits": {
+          "same text": 0.0,
+          "different words": 78.6774
+        }
+      }
+    },
+    "qwen-1.5b": {
+      "commands en": {
+        "0": {
+          "same text": 1.0,
+          "right": {
+            "value": 0.95,
+            "low": 0.8833,
+            "high": 1.0
+          },
+          "unread": 0.0,
+          "cut by the limit": 0.0,
+          "same answer": 1.0
+        },
+        "0.3": {
+          "same text": 0.9917,
+          "right": {
+            "value": 0.9542,
+            "low": 0.8958,
+            "high": 1.0
+          },
+          "unread": 0.0,
+          "cut by the limit": 0.0,
+          "same answer": 0.9917
+        },
+        "0.7": {
+          "same text": 0.9556,
+          "right": {
+            "value": 0.9583,
+            "low": 0.9125,
+            "high": 0.9917
+          },
+          "unread": 0.0,
+          "cut by the limit": 0.0,
+          "same answer": 0.9556
+        },
+        "1": {
+          "same text": 0.9528,
+          "right": {
+            "value": 0.9708,
+            "low": 0.9375,
+            "high": 0.9958
+          },
+          "unread": 0.0,
+          "cut by the limit": 0.0,
+          "same answer": 0.9528
+        },
+        "1.5": {
+          "same text": 0.9083,
+          "right": {
+            "value": 0.9417,
+            "low": 0.8917,
+            "high": 0.9833
+          },
+          "unread": 0.0167,
+          "cut by the limit": 0.0083,
+          "same answer": 0.9167
+        },
+        "0.7 against 0": {
+          "value": 0.0083,
+          "low": -0.0292,
+          "high": 0.0458,
+          "within noise": true
+        },
+        "1.5 against 0": {
+          "value": -0.0083,
+          "low": -0.0458,
+          "high": 0.0292,
+          "within noise": true
+        }
+      },
+      "problems": {
+        "0": {
+          "same text": 1.0,
+          "right": {
+            "value": 0.6,
+            "low": 0.45,
+            "high": 0.75
+          },
+          "unread": 0.05,
+          "cut by the limit": 0.0,
+          "same answer": 1.0
+        },
+        "0.3": {
+          "same text": 0.0083,
+          "right": {
+            "value": 0.6062,
+            "low": 0.4813,
+            "high": 0.7312
+          },
+          "unread": 0.0312,
+          "cut by the limit": 0.0187,
+          "same answer": 0.5833
+        },
+        "0.7": {
+          "same text": 0.0,
+          "right": {
+            "value": 0.6,
+            "low": 0.475,
+            "high": 0.7188
+          },
+          "unread": 0.0375,
+          "cut by the limit": 0.0187,
+          "same answer": 0.4958
+        },
+        "1": {
+          "same text": 0.0,
+          "right": {
+            "value": 0.5375,
+            "low": 0.4188,
+            "high": 0.65
+          },
+          "unread": 0.0312,
+          "cut by the limit": 0.0125,
+          "same answer": 0.375
+        },
+        "1.5": {
+          "same text": 0.0,
+          "right": {
+            "value": 0.0312,
+            "low": 0.0,
+            "high": 0.0688
+          },
+          "unread": 0.8688,
+          "cut by the limit": 0.7937,
+          "same answer": 0.0
+        },
+        "0.7 against 0": {
+          "value": 0.0,
+          "low": -0.125,
+          "high": 0.1312,
+          "within noise": true
+        },
+        "1.5 against 0": {
+          "value": -0.5687,
+          "low": -0.7125,
+          "high": -0.4187,
+          "within noise": false
+        }
+      },
+      "open": {
+        "0": {
+          "same text": 1.0,
+          "different words": 37.4796
+        },
+        "0.3": {
+          "same text": 0.0,
+          "different words": 64.9618
+        },
+        "0.7": {
+          "same text": 0.0,
+          "different words": 69.8551
+        },
+        "1": {
+          "same text": 0.0,
+          "different words": 79.1746
+        },
+        "1.5": {
+          "same text": 0.0,
+          "different words": 97.9709
+        }
+      }
+    }
+  }
+}
