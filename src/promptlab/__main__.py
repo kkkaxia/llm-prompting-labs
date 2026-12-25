@@ -3,14 +3,33 @@
 from __future__ import annotations
 
 import argparse
+import sys
 from pathlib import Path
 
 from promptlab import collect, prompts
 from promptlab.local import WEIGHTS, LocalModel
-from promptlab.models import GroqModel, OllamaModel, Settings
+from promptlab.models import GroqModel, MissingKey, OllamaModel, Settings
+
+EXTRAS = {"torch": "local", "transformers": "local", "groq": "cloud", "ollama": "cloud"}
 
 
 def main() -> None:
+    """Runs the command. What the user can repair is said in one sentence instead of a traceback."""
+    try:
+        run()
+    except ModuleNotFoundError as error:
+        if error.name not in EXTRAS:
+            raise
+        sys.exit(
+            f'The package {error.name} is not installed. Install it with: pip install -e ".[{EXTRAS[error.name]}]"'
+        )
+    except MissingKey as error:
+        sys.exit(str(error))
+    except ConnectionError:
+        sys.exit("Ollama does not answer. Start it and pull the model first, for example: ollama pull llama3.1")
+
+
+def run() -> None:
     parser = argparse.ArgumentParser(prog="promptlab", description=__doc__)
     actions = parser.add_subparsers(dest="action", required=True)
     gather = actions.add_parser("collect", help="ask a local model everything a lab needs and save the answers")

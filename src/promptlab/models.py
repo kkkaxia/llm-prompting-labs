@@ -11,6 +11,10 @@ from typing import Protocol
 Chat = list[dict[str, str]]
 
 
+class MissingKey(RuntimeError):
+    """No key for a cloud model."""
+
+
 @dataclass(frozen=True)
 class Settings:
     """Everything that changes an answer. All models get all of it, so nothing is left to a hidden default."""
@@ -65,7 +69,7 @@ class GroqModel:
 
         key = os.environ.get("GROQ_API_KEY")
         if not key:
-            raise RuntimeError("Set the GROQ_API_KEY environment variable to use Groq.")
+            raise MissingKey("Groq needs a key. Set it first: export GROQ_API_KEY=...")
         self.name = name
         self.client = Groq(api_key=key, http_client=http_client)
 
