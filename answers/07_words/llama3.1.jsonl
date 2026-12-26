@@ -1,0 +1,185 @@
+{"id": "q01", "repeat": 0, "text": "The library has 30 tools.", "in": 54, "out": 8, "finished": true}
+{"id": "q01", "repeat": 1, "text": "The library has 30 tools.", "in": 54, "out": 8, "finished": true}
+{"id": "q01", "repeat": 2, "text": "The library has 30 tools.", "in": 54, "out": 8, "finished": true}
+{"id": "q01", "repeat": 3, "text": "The library has 30 tools.", "in": 54, "out": 8, "finished": true}
+{"id": "q01", "repeat": 4, "text": "The library has 30 tools.", "in": 54, "out": 8, "finished": true}
+{"id": "q02", "repeat": 0, "text": "There are 5 tools in the category garden.", "in": 55, "out": 11, "finished": true}
+{"id": "q02", "repeat": 1, "text": "There are 5 tools in the category garden.", "in": 55, "out": 11, "finished": true}
+{"id": "q02", "repeat": 2, "text": "There are 5 tools in the garden category.", "in": 55, "out": 11, "finished": true}
+{"id": "q02", "repeat": 3, "text": "There are 5 tools in the category garden.", "in": 55, "out": 11, "finished": true}
+{"id": "q02", "repeat": 4, "text": "There are 5 tools in the category garden.", "in": 55, "out": 11, "finished": true}
+{"id": "q03", "repeat": 0, "text": "The price of the most expensive tool is $850.", "in": 58, "out": 12, "finished": true}
+{"id": "q03", "repeat": 1, "text": "The price of the most expensive tool is $850.00.", "in": 58, "out": 14, "finished": true}
+{"id": "q03", "repeat": 2, "text": "The price of the most expensive tool is $850.00.", "in": 58, "out": 14, "finished": true}
+{"id": "q03", "repeat": 3, "text": "The price of the most expensive tool is $850.00.", "in": 58, "out": 14, "finished": true}
+{"id": "q03", "repeat": 4, "text": "The price of the most expensive tool is $850.", "in": 58, "out": 12, "finished": true}
+{"id": "q04", "repeat": 0, "text": "The most expensive tool is the Spade 3.", "in": 59, "out": 12, "finished": true}
+{"id": "q04", "repeat": 1, "text": "The Spade 3 is the most expensive tool.", "in": 59, "out": 12, "finished": true}
+{"id": "q04", "repeat": 2, "text": "The most expensive tool is a Spade 3.", "in": 59, "out": 12, "finished": true}
+{"id": "q04", "repeat": 3, "text": "The most expensive tool is a Spade 3.", "in": 59, "out": 12, "finished": true}
+{"id": "q04", "repeat": 4, "text": "The most expensive tool is a Spade 3.", "in": 59, "out": 12, "finished": true}
+{"id": "q05", "repeat": 0, "text": "The total price of all saws is $1711.50.", "in": 59, "out": 15, "finished": true}
+{"id": "q05", "repeat": 1, "text": "The total price of all saws is $1711.50.", "in": 59, "out": 15, "finished": true}
+{"id": "q05", "repeat": 2, "text": "The total price of all saws is $1711.50.", "in": 59, "out": 15, "finished": true}
+{"id": "q05", "repeat": 3, "text": "The total price of all saws is $1711.50.", "in": 59, "out": 15, "finished": true}
+{"id": "q05", "repeat": 4, "text": "The total price of all saws is $1711.50.", "in": 59, "out": 15, "finished": true}
+{"id": "q06", "repeat": 0, "text": "13 tools cost more than 500 zloty.", "in": 58, "out": 12, "finished": true}
+{"id": "q06", "repeat": 1, "text": "13 tools cost more than 500 zloty.", "in": 58, "out": 12, "finished": true}
+{"id": "q06", "repeat": 2, "text": "13 tools cost more than 500 zloty.", "in": 58, "out": 12, "finished": true}
+{"id": "q06", "repeat": 3, "text": "Thirteen tools cost more than 500 zloty.", "in": 58, "out": 13, "finished": true}
+{"id": "q06", "repeat": 4, "text": "13 tools cost more than 500 zloty.", "in": 58, "out": 12, "finished": true}
+{"id": "q07", "repeat": 0, "text": "5 members live in the district North.", "in": 55, "out": 9, "finished": true}
+{"id": "q07", "repeat": 1, "text": "5 members live in the district North.", "in": 55, "out": 9, "finished": true}
+{"id": "q07", "repeat": 2, "text": "5 members live in the district North.", "in": 55, "out": 9, "finished": true}
+{"id": "q07", "repeat": 3, "text": "5 members live in the district North.", "in": 55, "out": 9, "finished": true}
+{"id": "q07", "repeat": 4, "text": "5 members live in the district North.", "in": 55, "out": 9, "finished": true}
+{"id": "q08", "repeat": 0, "text": "South.", "in": 60, "out": 3, "finished": true}
+{"id": "q08", "repeat": 1, "text": "The South district.", "in": 60, "out": 5, "finished": true}
+{"id": "q08", "repeat": 2, "text": "South.", "in": 60, "out": 3, "finished": true}
+{"id": "q08", "repeat": 3, "text": "South.", "in": 60, "out": 3, "finished": true}
+{"id": "q08", "repeat": 4, "text": "South.", "in": 60, "out": 3, "finished": true}
+{"id": "q10", "repeat": 0, "text": "There are 16 loans that have not been returned yet.", "in": 55, "out": 13, "finished": true}
+{"id": "q10", "repeat": 1, "text": "There are 16 loans that have not been returned yet.", "in": 55, "out": 13, "finished": true}
+{"id": "q10", "repeat": 2, "text": "There are currently 16 loans that have not been returned yet.", "in": 55, "out": 14, "finished": true}
+{"id": "q10", "repeat": 3, "text": "There are 16 loans that have not been returned yet.", "in": 55, "out": 13, "finished": true}
+{"id": "q10", "repeat": 4, "text": "There are 16 loans that have not been returned yet.", "in": 55, "out": 13, "finished": true}
+{"id": "q11", "repeat": 0, "text": "The total cost of all repairs was $3243.", "in": 58, "out": 12, "finished": true}
+{"id": "q11", "repeat": 1, "text": "The total cost of all repairs was $3243.00.", "in": 58, "out": 14, "finished": true}
+{"id": "q11", "repeat": 2, "text": "The total cost of all repairs was $3243.", "in": 58, "out": 12, "finished": true}
+{"id": "q11", "repeat": 3, "text": "The total cost of all repairs was $3243.", "in": 58, "out": 12, "finished": true}
+{"id": "q11", "repeat": 4, "text": "The total cost of all repairs was $3243.00.", "in": 58, "out": 14, "finished": true}
+{"id": "q12", "repeat": 0, "text": "22 different tools have been repaired at least once.", "in": 57, "out": 11, "finished": true}
+{"id": "q12", "repeat": 1, "text": "At least 22 different tools have been repaired.", "in": 57, "out": 11, "finished": true}
+{"id": "q12", "repeat": 2, "text": "22 different tools have been repaired at least once.", "in": 57, "out": 11, "finished": true}
+{"id": "q12", "repeat": 3, "text": "22 different tools have been repaired at least once.", "in": 57, "out": 11, "finished": true}
+{"id": "q12", "repeat": 4, "text": "22 tools have been repaired at least once.", "in": 57, "out": 10, "finished": true}
+{"id": "q15", "repeat": 0, "text": "Six members have borrowed something more than eight times.", "in": 57, "out": 11, "finished": true}
+{"id": "q15", "repeat": 1, "text": "6 members have borrowed something more than eight times.", "in": 57, "out": 11, "finished": true}
+{"id": "q15", "repeat": 2, "text": "Six members have borrowed something more than eight times.", "in": 57, "out": 11, "finished": true}
+{"id": "q15", "repeat": 3, "text": "Six members have borrowed something more than eight times.", "in": 57, "out": 11, "finished": true}
+{"id": "q15", "repeat": 4, "text": "6 members have borrowed something more than eight times.", "in": 57, "out": 11, "finished": true}
+{"id": "q16", "repeat": 0, "text": "The median price of a tool is $455.50.", "in": 57, "out": 13, "finished": true}
+{"id": "q16", "repeat": 1, "text": "The median price of a tool is $455.5.", "in": 57, "out": 13, "finished": true}
+{"id": "q16", "repeat": 2, "text": "The median price of a tool is $455.50.", "in": 57, "out": 13, "finished": true}
+{"id": "q16", "repeat": 3, "text": "The median price of a tool is $455.50.", "in": 57, "out": 13, "finished": true}
+{"id": "q16", "repeat": 4, "text": "The median price of a tool is $455.5.", "in": 57, "out": 13, "finished": true}
+{"id": "q17", "repeat": 0, "text": "The ladders were borrowed 35 times.", "in": 54, "out": 10, "finished": true}
+{"id": "q17", "repeat": 1, "text": "Ladders were borrowed 35 times.", "in": 54, "out": 9, "finished": true}
+{"id": "q17", "repeat": 2, "text": "The ladders were borrowed 35 times.", "in": 54, "out": 10, "finished": true}
+{"id": "q17", "repeat": 3, "text": "The ladders were borrowed 35 times.", "in": 54, "out": 10, "finished": true}
+{"id": "q17", "repeat": 4, "text": "The ladders were borrowed 35 times.", "in": 54, "out": 10, "finished": true}
+{"id": "q18", "repeat": 0, "text": "The tool that was borrowed most often is the Ladder.", "in": 62, "out": 13, "finished": true}
+{"id": "q18", "repeat": 1, "text": "The tool that was borrowed most often is the Ladder.", "in": 62, "out": 13, "finished": true}
+{"id": "q18", "repeat": 2, "text": "The tool that was borrowed most often is the Ladder.", "in": 62, "out": 13, "finished": true}
+{"id": "q18", "repeat": 3, "text": "The tool that was borrowed most often is the Ladder.", "in": 62, "out": 13, "finished": true}
+{"id": "q18", "repeat": 4, "text": "The tool that was borrowed most often is a Ladder, and it was borrowed 4 times.", "in": 62, "out": 21, "finished": true}
+{"id": "q22", "repeat": 0, "text": "The total cost of repairs of drills was $399.50.", "in": 58, "out": 14, "finished": true}
+{"id": "q22", "repeat": 1, "text": "The total cost of repairs of drills was $399.50.", "in": 58, "out": 14, "finished": true}
+{"id": "q22", "repeat": 2, "text": "The total cost of repairs of drills was $399.50.", "in": 58, "out": 14, "finished": true}
+{"id": "q22", "repeat": 3, "text": "The total cost of repairs of drills was $399.50.", "in": 58, "out": 14, "finished": true}
+{"id": "q22", "repeat": 4, "text": "The total cost of repairs of drills was $399.50.", "in": 58, "out": 14, "finished": true}
+{"id": "q23", "repeat": 0, "text": "Painting.", "in": 62, "out": 4, "finished": true}
+{"id": "q23", "repeat": 1, "text": "Painting.", "in": 62, "out": 4, "finished": true}
+{"id": "q23", "repeat": 2, "text": "Painting.", "in": 62, "out": 4, "finished": true}
+{"id": "q23", "repeat": 3, "text": "Painting.", "in": 62, "out": 4, "finished": true}
+{"id": "q23", "repeat": 4, "text": "painting.", "in": 62, "out": 4, "finished": true}
+{"id": "q25", "repeat": 0, "text": "15 members borrowed a saw.", "in": 54, "out": 7, "finished": true}
+{"id": "q25", "repeat": 1, "text": "15 different members borrowed a saw.", "in": 54, "out": 8, "finished": true}
+{"id": "q25", "repeat": 2, "text": "Fifteen different members borrowed a saw.", "in": 54, "out": 10, "finished": true}
+{"id": "q25", "repeat": 3, "text": "15 members borrowed a saw.", "in": 54, "out": 7, "finished": true}
+{"id": "q25", "repeat": 4, "text": "15 members borrowed a saw.", "in": 54, "out": 7, "finished": true}
+{"id": "q27", "repeat": 0, "text": "Kaja made 8 loans.", "in": 54, "out": 8, "finished": true}
+{"id": "q27", "repeat": 1, "text": "Kaja made 8 loans.", "in": 54, "out": 8, "finished": true}
+{"id": "q27", "repeat": 2, "text": "Kaja made 8 loans.", "in": 54, "out": 8, "finished": true}
+{"id": "q27", "repeat": 3, "text": "Kaja made 8 loans.", "in": 54, "out": 8, "finished": true}
+{"id": "q27", "repeat": 4, "text": "Kaja made 8 loans.", "in": 54, "out": 8, "finished": true}
+{"id": "q29", "repeat": 0, "text": "The member with the most loans is Edyta.", "in": 60, "out": 12, "finished": true}
+{"id": "q29", "repeat": 1, "text": "Edyta has the most loans.", "in": 60, "out": 9, "finished": true}
+{"id": "q29", "repeat": 2, "text": "Edyta is the member with the most loans.", "in": 60, "out": 12, "finished": true}
+{"id": "q29", "repeat": 3, "text": "Edyta has the most loans.", "in": 60, "out": 9, "finished": true}
+{"id": "q29", "repeat": 4, "text": "Edyta is the member with the most loans.", "in": 60, "out": 12, "finished": true}
+{"id": "q30", "repeat": 0, "text": "21 tools have been both borrowed and repaired.", "in": 56, "out": 10, "finished": true}
+{"id": "q30", "repeat": 1, "text": "21 tools have been both borrowed and repaired.", "in": 56, "out": 10, "finished": true}
+{"id": "q30", "repeat": 2, "text": "21 tools have been both borrowed and repaired.", "in": 56, "out": 10, "finished": true}
+{"id": "q30", "repeat": 3, "text": "21 tools have been both borrowed and repaired.", "in": 56, "out": 10, "finished": true}
+{"id": "q30", "repeat": 4, "text": "21 tools have been both borrowed and repaired.", "in": 56, "out": 10, "finished": true}
+{"id": "q31", "repeat": 0, "text": "The average number of loans per tool is 5.3333.", "in": 71, "out": 15, "finished": true}
+{"id": "q31", "repeat": 1, "text": "The average number of loans per tool is 5.33.", "in": 71, "out": 14, "finished": true}
+{"id": "q31", "repeat": 2, "text": "The average number of loans per tool is approximately 5.33.", "in": 71, "out": 15, "finished": true}
+{"id": "q31", "repeat": 3, "text": "The average number of loans per tool is approximately 5.33.", "in": 71, "out": 15, "finished": true}
+{"id": "q31", "repeat": 4, "text": "The average number of loans per tool is approximately 5.33.", "in": 71, "out": 15, "finished": true}
+{"id": "q33", "repeat": 0, "text": "8 tools were bought in 2024.", "in": 56, "out": 10, "finished": true}
+{"id": "q33", "repeat": 1, "text": "8 tools were bought in 2024.", "in": 56, "out": 10, "finished": true}
+{"id": "q33", "repeat": 2, "text": "8 tools were bought in 2024.", "in": 56, "out": 10, "finished": true}
+{"id": "q33", "repeat": 3, "text": "8 tools were bought in 2024.", "in": 56, "out": 10, "finished": true}
+{"id": "q33", "repeat": 4, "text": "8 tools were bought in 2024.", "in": 56, "out": 10, "finished": true}
+{"id": "q34", "repeat": 0, "text": "22 loans started in March 2026.", "in": 56, "out": 10, "finished": true}
+{"id": "q34", "repeat": 1, "text": "22 loans started in March 2026.", "in": 56, "out": 10, "finished": true}
+{"id": "q34", "repeat": 2, "text": "22 loans started in March 2026.", "in": 56, "out": 10, "finished": true}
+{"id": "q34", "repeat": 3, "text": "22 loans started in March 2026.", "in": 56, "out": 10, "finished": true}
+{"id": "q34", "repeat": 4, "text": "22 loans started in March 2026.", "in": 56, "out": 10, "finished": true}
+{"id": "q35", "repeat": 0, "text": "73 loans were returned after the due date.", "in": 56, "out": 10, "finished": true}
+{"id": "q35", "repeat": 1, "text": "73 loans were returned after the due date.", "in": 56, "out": 10, "finished": true}
+{"id": "q35", "repeat": 2, "text": "73 loans were returned after the due date.", "in": 56, "out": 10, "finished": true}
+{"id": "q35", "repeat": 3, "text": "73 loans were returned after the due date.", "in": 56, "out": 10, "finished": true}
+{"id": "q35", "repeat": 4, "text": "73 loans were returned after the due date.", "in": 56, "out": 10, "finished": true}
+{"id": "q36", "repeat": 0, "text": "The average returned loan lasted approximately 14.5 days.", "in": 63, "out": 13, "finished": true}
+{"id": "q36", "repeat": 1, "text": "The average duration of a returned loan was approximately 14.46 days.", "in": 63, "out": 16, "finished": true}
+{"id": "q36", "repeat": 2, "text": "On average, a returned loan lasted for 14 days.", "in": 63, "out": 13, "finished": true}
+{"id": "q36", "repeat": 3, "text": "The returned loan lasted on average approximately 14.46 days.", "in": 63, "out": 14, "finished": true}
+{"id": "q36", "repeat": 4, "text": "The returned loans lasted on average approximately 14.5 days.", "in": 63, "out": 14, "finished": true}
+{"id": "q37", "repeat": 0, "text": "The longest returned loan lasted 30 days.", "in": 56, "out": 10, "finished": true}
+{"id": "q37", "repeat": 1, "text": "The longest returned loan lasted 30 days.", "in": 56, "out": 10, "finished": true}
+{"id": "q37", "repeat": 2, "text": "The longest returned loan lasted 30 days.", "in": 56, "out": 10, "finished": true}
+{"id": "q37", "repeat": 3, "text": "The longest returned loan lasted 30 days.", "in": 56, "out": 10, "finished": true}
+{"id": "q37", "repeat": 4, "text": "The longest returned loan lasted 30 days.", "in": 56, "out": 10, "finished": true}
+{"id": "q39", "repeat": 0, "text": "2023 was the year when the most members joined.", "in": 56, "out": 12, "finished": true}
+{"id": "q39", "repeat": 1, "text": "2023 was the year when the most members joined.", "in": 56, "out": 12, "finished": true}
+{"id": "q39", "repeat": 2, "text": "The year with the most members joining was 2023.", "in": 56, "out": 13, "finished": true}
+{"id": "q39", "repeat": 3, "text": "2023 was the year when the most members joined.", "in": 56, "out": 12, "finished": true}
+{"id": "q39", "repeat": 4, "text": "2023.", "in": 56, "out": 4, "finished": true}
+{"id": "q40", "repeat": 0, "text": "41 loans started on a Saturday or a Sunday.", "in": 57, "out": 11, "finished": true}
+{"id": "q40", "repeat": 1, "text": "41 loans started on a Saturday or a Sunday.", "in": 57, "out": 11, "finished": true}
+{"id": "q40", "repeat": 2, "text": "41 loans started on a Saturday or a Sunday.", "in": 57, "out": 11, "finished": true}
+{"id": "q40", "repeat": 3, "text": "41 loans started on a Saturday or a Sunday.", "in": 57, "out": 11, "finished": true}
+{"id": "q40", "repeat": 4, "text": "41 loans started on a Saturday or a Sunday.", "in": 57, "out": 11, "finished": true}
+{"id": "q41", "repeat": 0, "text": "There were 10 loans overdue on 30 June 2026.", "in": 70, "out": 15, "finished": true}
+{"id": "q41", "repeat": 1, "text": "There were 10 loans overdue on 30 June 2026 that were not returned and had an earlier due date.", "in": 70, "out": 25, "finished": true}
+{"id": "q41", "repeat": 2, "text": "There were 10 loans overdue on 30 June 2026, that is not returned and with an earlier due date.", "in": 70, "out": 26, "finished": true}
+{"id": "q41", "repeat": 3, "text": "There were 10 loans that were overdue on 30 June 2026 and had not been returned or returned before their due date.", "in": 70, "out": 28, "finished": true}
+{"id": "q41", "repeat": 4, "text": "There were 10 loans overdue on 30 June 2026.", "in": 70, "out": 15, "finished": true}
+{"id": "q42", "repeat": 0, "text": "The total cost of repairs in the first quarter of 2026 was $851.50.", "in": 64, "out": 20, "finished": true}
+{"id": "q42", "repeat": 1, "text": "The total cost of repairs in the first quarter of 2026 was $851.50.", "in": 64, "out": 20, "finished": true}
+{"id": "q42", "repeat": 2, "text": "The total cost of repairs in the first quarter of 2026 was $851.50.", "in": 64, "out": 20, "finished": true}
+{"id": "q42", "repeat": 3, "text": "The total cost of repairs in the first quarter of 2026 was $851.5.", "in": 64, "out": 20, "finished": true}
+{"id": "q42", "repeat": 4, "text": "The total cost of repairs in the first quarter of 2026 was $851.50.", "in": 64, "out": 20, "finished": true}
+{"id": "q43", "repeat": 0, "text": "37 loans were returned within 7 days.", "in": 61, "out": 10, "finished": true}
+{"id": "q43", "repeat": 1, "text": "37 loans were returned within 7 days.", "in": 61, "out": 10, "finished": true}
+{"id": "q43", "repeat": 2, "text": "37 loans were returned within 7 days.", "in": 61, "out": 10, "finished": true}
+{"id": "q43", "repeat": 3, "text": "37 loans were returned within 7 days from the day they started.", "in": 61, "out": 15, "finished": true}
+{"id": "q43", "repeat": 4, "text": "37 loans were returned within 7 days from the day they started.", "in": 61, "out": 15, "finished": true}
+{"id": "q44", "repeat": 0, "text": "The member who joined most recently is Wiktor.", "in": 59, "out": 11, "finished": true}
+{"id": "q44", "repeat": 1, "text": "Wiktor is the name of the member who joined most recently.", "in": 59, "out": 14, "finished": true}
+{"id": "q44", "repeat": 2, "text": "Wiktor is the most recent member to join.", "in": 59, "out": 11, "finished": true}
+{"id": "q44", "repeat": 3, "text": "The member who joined most recently is Wiktor.", "in": 59, "out": 11, "finished": true}
+{"id": "q44", "repeat": 4, "text": "The member who joined most recently is Wiktor.", "in": 59, "out": 11, "finished": true}
+{"id": "q45", "repeat": 0, "text": "The most money was spent on repairs in November 2025.", "in": 66, "out": 14, "finished": true}
+{"id": "q45", "repeat": 1, "text": "November 2025.", "in": 66, "out": 6, "finished": true}
+{"id": "q45", "repeat": 2, "text": "November 2025.", "in": 66, "out": 6, "finished": true}
+{"id": "q45", "repeat": 3, "text": "The most money was spent on repairs in November 2025.", "in": 66, "out": 14, "finished": true}
+{"id": "q45", "repeat": 4, "text": "The most money was spent on repairs in November 2025.", "in": 66, "out": 14, "finished": true}
+{"id": "q46", "repeat": 0, "text": "4 loans started less than 30 days after the member joined.", "in": 60, "out": 14, "finished": true}
+{"id": "q46", "repeat": 1, "text": "4 loans started less than 30 days after the member joined.", "in": 60, "out": 14, "finished": true}
+{"id": "q46", "repeat": 2, "text": "4 loans started less than 30 days after the member joined.", "in": 60, "out": 14, "finished": true}
+{"id": "q46", "repeat": 3, "text": "4 loans started less than 30 days after the member joined.", "in": 60, "out": 14, "finished": true}
+{"id": "q46", "repeat": 4, "text": "4 loans started less than 30 days after the member joined.", "in": 60, "out": 14, "finished": true}
+{"id": "q47", "repeat": 0, "text": "Approximately 50.69% of returned loans came back after the due date.", "in": 64, "out": 18, "finished": true}
+{"id": "q47", "repeat": 1, "text": "50.69% of returned loans came back after the due date.", "in": 64, "out": 15, "finished": true}
+{"id": "q47", "repeat": 2, "text": "Approximately 50.69% of returned loans came back after the due date.", "in": 64, "out": 18, "finished": true}
+{"id": "q47", "repeat": 3, "text": "Approximately 50.69% of returned loans came back after the due date.", "in": 64, "out": 18, "finished": true}
+{"id": "q47", "repeat": 4, "text": "Approximately 50.69% of returned loans came back after the due date.", "in": 64, "out": 18, "finished": true}
+{"id": "q48", "repeat": 0, "text": "272 days passed between the first and the last loan.", "in": 58, "out": 12, "finished": true}
+{"id": "q48", "repeat": 1, "text": "272 days passed between the first and the last loan.", "in": 58, "out": 12, "finished": true}
+{"id": "q48", "repeat": 2, "text": "272 days passed between the first and the last loan.", "in": 58, "out": 12, "finished": true}
+{"id": "q48", "repeat": 3, "text": "272 days passed between the first and the last loan.", "in": 58, "out": 12, "finished": true}
+{"id": "q48", "repeat": 4, "text": "272 days passed between the first and the last loan.", "in": 58, "out": 12, "finished": true}

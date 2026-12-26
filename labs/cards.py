@@ -117,6 +117,18 @@ def sampling(ax, results: dict) -> None:
     ax.figure.subplots_adjust(left=0.2, right=0.97, top=0.88, bottom=0.04)
 
 
+def database(ax, results: dict) -> None:
+    arms = results["results"]["llama3.1"]["after an error"]["arms"]
+    rows = [
+        ("told that\nit failed", arms["told that it failed"]["right"]["value"], kz.QUIET),
+        ("asked again", arms["asked again"]["right"]["value"], kz.QUIET),
+        ("shown the\nmessage", arms["shown the message"]["right"]["value"], kz.SERIES[0]),
+    ]
+    bars(ax, rows)
+    ax.set_title("refused queries repaired by Llama 3.1 8B", loc="left", fontsize=14, color=kz.MUTED)
+    ax.figure.subplots_adjust(left=0.22, right=0.97, top=0.88, bottom=0.04)
+
+
 def optimizer(ax, results: dict) -> None:
     rows = [
         ("no examples", "by hand", kz.QUIET),
@@ -147,6 +159,7 @@ CARDS = {
     "03_tokens": tokens,
     "04_prompts": ways,
     "05_sampling": sampling,
+    "07_text_to_sql": database,
     "09_prompt_optimizer": optimizer,
 }
 

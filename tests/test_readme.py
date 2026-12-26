@@ -12,7 +12,7 @@ from pathlib import Path
 
 import pytest
 
-from promptlab import collect, optimizer, prompts, report, sampling
+from promptlab import collect, gather, optimizer, prompts, report, sampling, sql
 from promptlab.local import WEIGHTS
 
 ROOT = Path(__file__).parents[1]
@@ -33,6 +33,7 @@ PAGES = {
     "labs/03_tokens/README.md": "lab3.txt",
     "labs/04_prompts/README.md": "lab4.txt",
     "labs/05_sampling/README.md": "lab5.txt",
+    "labs/07_text_to_sql/README.md": "lab7.txt",
     "labs/09_prompt_optimizer/README.md": "lab9.txt",
 }
 CONSTANTS = json.loads((TEXTS / "constants.json").read_text(encoding="utf-8"))
@@ -236,6 +237,22 @@ def test_verdicts_about_sampling():
     for found in forms.values():
         constant = found["always the most common number of words"]
         assert all(found[form]["right number of words"]["high"] < constant for form in sampling.FORMS)
+
+
+def test_verdicts_about_sql():
+    found = RESULTS["7"]["results"]
+    small, large = (found[model]["after an error"]["arms"] for model in ("qwen2.5-coder:1.5b", "llama3.1"))
+    assert [verdict(small[arm]["the message adds"]) for arm in list(sql.ARMS)[:2]] == ["noise", "clear"]
+    assert small["asked again"]["the message adds"]["value"] < 0
+    assert {verdict(large[arm]["the message adds"]) for arm in list(sql.ARMS)[:2]} == {"clear"}
+    # The examples in the text were really written by the models.
+    median, wrong = sql.KNOWN["q16"].sql, "SELECT AVG(price) FROM tools"
+    queries = [sql.find_query(row["text"]) for row in gather.read("07_sql", "qwen2.5-coder:1.5b") if row["id"] == "q16"]
+    assert wrong in [query.rstrip("; ") for query in queries]
+    assert [f"{sql.run(query)[0][0][0]:.2f}" for query in (wrong, median)] == ["467.88", "455.50"]
+    said = {(row["id"], row["text"][:7]) for row in gather.read("07_words", "qwen2.5-coder:1.5b")}
+    assert {("q43", "7 loans"), ("q39", "1743")} <= said
+    assert [sql.run(sql.KNOWN[q].sql)[0][0][0] for q in ("q43", "q39", "q18")] == [37, "2023", "Ladder 4"]
 
 
 def test_verdicts_about_the_optimizer():

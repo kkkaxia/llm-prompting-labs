@@ -1,0 +1,312 @@
+{
+  "questions": 48,
+  "repeats": 5,
+  "temperature": 0.7,
+  "results": {
+    "qwen2.5-coder:1.5b": {
+      "first query": {
+        "right": {
+          "value": 0.5583,
+          "low": 0.4375,
+          "high": 0.6792
+        },
+        "wrong": {
+          "value": 0.2167,
+          "low": 0.125,
+          "high": 0.3083
+        },
+        "refused": {
+          "value": 0.225,
+          "low": 0.1458,
+          "high": 0.3125
+        },
+        "queries": 240,
+        "by level": {
+          "one table": {
+            "right": 0.8125,
+            "wrong": 0.1625,
+            "refused": 0.025
+          },
+          "joins": {
+            "right": 0.5625,
+            "wrong": 0.2,
+            "refused": 0.2375
+          },
+          "dates": {
+            "right": 0.3,
+            "wrong": 0.2875,
+            "refused": 0.4125
+          }
+        },
+        "right by luck": 3,
+        "with a column too many": 2,
+        "messages": {
+          "no such column": 27,
+          "no such function": 17,
+          "syntax error": 7,
+          "other": 3
+        }
+      },
+      "after an error": {
+        "refused queries": 54,
+        "questions": 23,
+        "arms": {
+          "asked again": {
+            "right": {
+              "value": 0.2222,
+              "low": 0.1219,
+              "high": 0.3401
+            },
+            "runs and is wrong": 0.2716,
+            "refused again": 0.5062,
+            "the same query once more": 0.0494,
+            "the message adds": {
+              "value": -0.0926,
+              "low": -0.2034,
+              "high": 0.0175,
+              "within noise": true,
+              "on the edge": false
+            }
+          },
+          "told that it failed": {
+            "right": {
+              "value": 0.037,
+              "low": 0.0063,
+              "high": 0.0755
+            },
+            "runs and is wrong": 0.0617,
+            "refused again": 0.9012,
+            "the same query once more": 0.5802,
+            "the message adds": {
+              "value": 0.0926,
+              "low": 0.0417,
+              "high": 0.1515,
+              "within noise": false,
+              "on the edge": false
+            }
+          },
+          "shown the message": {
+            "right": {
+              "value": 0.1296,
+              "low": 0.0591,
+              "high": 0.2111
+            },
+            "runs and is wrong": 0.1667,
+            "refused again": 0.7037,
+            "the same query once more": 0.3827
+          }
+        },
+        "all questions": {
+          "before": {
+            "value": 0.5583,
+            "low": 0.4375,
+            "high": 0.6792
+          },
+          "asked again": {
+            "after": {
+              "value": 0.6083,
+              "low": 0.4902,
+              "high": 0.7278
+            },
+            "gain": {
+              "value": 0.05,
+              "low": 0.0236,
+              "high": 0.0847,
+              "within noise": false,
+              "on the edge": false
+            }
+          },
+          "told that it failed": {
+            "after": {
+              "value": 0.5667,
+              "low": 0.4458,
+              "high": 0.6861
+            },
+            "gain": {
+              "value": 0.0083,
+              "low": 0.0014,
+              "high": 0.0181,
+              "within noise": false,
+              "on the edge": true
+            }
+          },
+          "shown the message": {
+            "after": {
+              "value": 0.5875,
+              "low": 0.468,
+              "high": 0.7069
+            },
+            "gain": {
+              "value": 0.0292,
+              "low": 0.0111,
+              "high": 0.0514,
+              "within noise": false,
+              "on the edge": false
+            }
+          }
+        }
+      },
+      "result put into words": {
+        "questions": 37,
+        "holds the value": {
+          "value": 0.9514,
+          "low": 0.9081,
+          "high": 0.9838
+        }
+      }
+    },
+    "llama3.1": {
+      "first query": {
+        "right": {
+          "value": 0.6583,
+          "low": 0.55,
+          "high": 0.7708
+        },
+        "wrong": {
+          "value": 0.1167,
+          "low": 0.0542,
+          "high": 0.1875
+        },
+        "refused": {
+          "value": 0.225,
+          "low": 0.1333,
+          "high": 0.3333
+        },
+        "queries": 240,
+        "by level": {
+          "one table": {
+            "right": 0.85,
+            "wrong": 0.1375,
+            "refused": 0.0125
+          },
+          "joins": {
+            "right": 0.7125,
+            "wrong": 0.1625,
+            "refused": 0.125
+          },
+          "dates": {
+            "right": 0.4125,
+            "wrong": 0.05,
+            "refused": 0.5375
+          }
+        },
+        "right by luck": 0,
+        "with a column too many": 6,
+        "messages": {
+          "no such function": 27,
+          "syntax error": 14,
+          "no such column": 9,
+          "other": 3,
+          "no such table": 1
+        }
+      },
+      "after an error": {
+        "refused queries": 54,
+        "questions": 16,
+        "arms": {
+          "asked again": {
+            "right": {
+              "value": 0.216,
+              "low": 0.1263,
+              "high": 0.3267
+            },
+            "runs and is wrong": 0.142,
+            "refused again": 0.642,
+            "the same query once more": 0.0432,
+            "the message adds": {
+              "value": 0.1543,
+              "low": 0.0185,
+              "high": 0.2836,
+              "within noise": false,
+              "on the edge": false
+            }
+          },
+          "told that it failed": {
+            "right": {
+              "value": 0.216,
+              "low": 0.101,
+              "high": 0.3759
+            },
+            "runs and is wrong": 0.0679,
+            "refused again": 0.716,
+            "the same query once more": 0.0617,
+            "the message adds": {
+              "value": 0.1543,
+              "low": 0.037,
+              "high": 0.2599,
+              "within noise": false,
+              "on the edge": false
+            }
+          },
+          "shown the message": {
+            "right": {
+              "value": 0.3704,
+              "low": 0.2733,
+              "high": 0.4841
+            },
+            "runs and is wrong": 0.3148,
+            "refused again": 0.3148,
+            "the same query once more": 0.0309
+          }
+        },
+        "all questions": {
+          "before": {
+            "value": 0.6583,
+            "low": 0.55,
+            "high": 0.7708
+          },
+          "asked again": {
+            "after": {
+              "value": 0.7069,
+              "low": 0.6056,
+              "high": 0.8056
+            },
+            "gain": {
+              "value": 0.0486,
+              "low": 0.025,
+              "high": 0.0764,
+              "within noise": false,
+              "on the edge": false
+            }
+          },
+          "told that it failed": {
+            "after": {
+              "value": 0.7069,
+              "low": 0.6056,
+              "high": 0.8069
+            },
+            "gain": {
+              "value": 0.0486,
+              "low": 0.0194,
+              "high": 0.0875,
+              "within noise": false,
+              "on the edge": false
+            }
+          },
+          "shown the message": {
+            "after": {
+              "value": 0.7417,
+              "low": 0.6527,
+              "high": 0.8319
+            },
+            "gain": {
+              "value": 0.0833,
+              "low": 0.0458,
+              "high": 0.1278,
+              "within noise": false,
+              "on the edge": false
+            }
+          }
+        }
+      },
+      "result put into words": {
+        "questions": 37,
+        "holds the value": {
+          "value": 0.973,
+          "low": 0.9189,
+          "high": 1.0
+        }
+      }
+    }
+  }
+}

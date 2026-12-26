@@ -1,0 +1,240 @@
+{"id": "q01", "repeat": 0, "text": "```sql\nSELECT count(*) FROM tools;\n```", "in": 306, "out": 11, "finished": true}
+{"id": "q01", "repeat": 1, "text": "```sql\nSELECT count(*) FROM tools\n```", "in": 306, "out": 11, "finished": true}
+{"id": "q01", "repeat": 2, "text": "```sql\nSELECT count(*) FROM tools\n```", "in": 306, "out": 11, "finished": true}
+{"id": "q01", "repeat": 3, "text": "```sql\nSELECT count(*) FROM tools;\n```", "in": 306, "out": 11, "finished": true}
+{"id": "q01", "repeat": 4, "text": "```sql\nSELECT count(*) FROM tools;\n```", "in": 306, "out": 11, "finished": true}
+{"id": "q02", "repeat": 0, "text": "```sql\nSELECT COUNT(*) FROM tools WHERE category = 'garden';\n```", "in": 307, "out": 17, "finished": true}
+{"id": "q02", "repeat": 1, "text": "```sql\nSELECT COUNT(*) FROM tools WHERE category = 'garden';\n```", "in": 307, "out": 17, "finished": true}
+{"id": "q02", "repeat": 2, "text": "```sql\nSELECT count(*) FROM tools WHERE category = 'garden';\n```", "in": 307, "out": 17, "finished": true}
+{"id": "q02", "repeat": 3, "text": "```sql\nSELECT COUNT(id) FROM tools WHERE category = 'garden';\n```", "in": 307, "out": 18, "finished": true}
+{"id": "q02", "repeat": 4, "text": "```sql\nSELECT COUNT(*) FROM tools WHERE category = 'garden';\n```", "in": 307, "out": 17, "finished": true}
+{"id": "q03", "repeat": 0, "text": "```sql\nSELECT price FROM tools ORDER BY price DESC LIMIT 1;\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q03", "repeat": 1, "text": "```sql\nSELECT price FROM tools ORDER BY price DESC LIMIT 1\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q03", "repeat": 2, "text": "```sql\nSELECT price FROM tools ORDER BY price DESC LIMIT 1;\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q03", "repeat": 3, "text": "```sql\nSELECT price FROM tools ORDER BY price DESC LIMIT 1;\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q03", "repeat": 4, "text": "```sql\nSELECT price FROM tools ORDER BY price DESC LIMIT 1;\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q04", "repeat": 0, "text": "```sql\nSELECT name FROM tools ORDER BY price DESC LIMIT 1;\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q04", "repeat": 1, "text": "```sql\nSELECT name FROM tools ORDER BY price DESC LIMIT 1\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q04", "repeat": 2, "text": "```sql\nSELECT name FROM tools ORDER BY price DESC LIMIT 1;\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q04", "repeat": 3, "text": "```sql\nSELECT name FROM tools ORDER BY price DESC LIMIT 1;\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q04", "repeat": 4, "text": "```sql\nSELECT name FROM tools ORDER BY price DESC LIMIT 1;\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q05", "repeat": 0, "text": "```sql\nSELECT SUM(price) FROM tools WHERE category = 'saws';\n```", "in": 308, "out": 18, "finished": true}
+{"id": "q05", "repeat": 1, "text": "```sql\nSELECT SUM(price) FROM tools WHERE category = 'saws';\n```", "in": 308, "out": 18, "finished": true}
+{"id": "q05", "repeat": 2, "text": "```sql\nSELECT SUM(price) FROM tools WHERE category = 'saws';\n```", "in": 308, "out": 18, "finished": true}
+{"id": "q05", "repeat": 3, "text": "```sql\nSELECT SUM(price) FROM tools WHERE category = 'saws';\n```", "in": 308, "out": 18, "finished": true}
+{"id": "q05", "repeat": 4, "text": "```sql\nSELECT SUM(price) FROM tools WHERE category = 'saws';\n```", "in": 308, "out": 18, "finished": true}
+{"id": "q06", "repeat": 0, "text": "```sql\nSELECT COUNT(*) FROM tools WHERE price > 500;\n```", "in": 312, "out": 18, "finished": true}
+{"id": "q06", "repeat": 1, "text": "```sql\nSELECT COUNT(*) FROM tools WHERE price > 500;\n```", "in": 312, "out": 18, "finished": true}
+{"id": "q06", "repeat": 2, "text": "```sql\nSELECT COUNT(*) FROM tools WHERE price > 500;\n```", "in": 312, "out": 18, "finished": true}
+{"id": "q06", "repeat": 3, "text": "```sql\nSELECT COUNT(*) FROM tools WHERE price > 500;\n```", "in": 312, "out": 18, "finished": true}
+{"id": "q06", "repeat": 4, "text": "```sql\nSELECT COUNT(*) FROM tools WHERE price > 500;\n```", "in": 312, "out": 18, "finished": true}
+{"id": "q07", "repeat": 0, "text": "```sql\nSELECT COUNT(m.id) FROM members m WHERE m.district = 'North';\n```", "in": 307, "out": 21, "finished": true}
+{"id": "q07", "repeat": 1, "text": "```sql\nSELECT COUNT(id) FROM members WHERE district = 'North';\n```", "in": 307, "out": 17, "finished": true}
+{"id": "q07", "repeat": 2, "text": "```sql\nSELECT COUNT(*) FROM members WHERE district = 'North'\n```", "in": 307, "out": 16, "finished": true}
+{"id": "q07", "repeat": 3, "text": "```sql\nSELECT COUNT(*) FROM members WHERE district = 'North';\n```", "in": 307, "out": 16, "finished": true}
+{"id": "q07", "repeat": 4, "text": "```sql\nSELECT COUNT(*) FROM members WHERE district = 'North';\n```", "in": 307, "out": 16, "finished": true}
+{"id": "q08", "repeat": 0, "text": "```sql\nSELECT district FROM members GROUP BY district ORDER BY COUNT(*) DESC LIMIT 1;\n```", "in": 312, "out": 21, "finished": true}
+{"id": "q08", "repeat": 1, "text": "```sql\nSELECT district FROM members GROUP BY district ORDER BY COUNT(*) DESC LIMIT 1;\n```", "in": 312, "out": 21, "finished": true}
+{"id": "q08", "repeat": 2, "text": "Here is the SQL query:\n\n```sql\nSELECT district FROM members GROUP BY district ORDER BY count(*) DESC LIMIT 1\n```", "in": 312, "out": 27, "finished": true}
+{"id": "q08", "repeat": 3, "text": "```sql\nSELECT T1.district FROM members AS T1 JOIN loans AS T2 ON T1.id = T2.member_id GROUP BY T1.district ORDER BY COUNT(*) DESC LIMIT 1;\n```", "in": 312, "out": 44, "finished": true}
+{"id": "q08", "repeat": 4, "text": "```sql\nSELECT district FROM members GROUP BY district ORDER BY COUNT(*) DESC LIMIT 1;\n```", "in": 312, "out": 21, "finished": true}
+{"id": "q09", "repeat": 0, "text": "```sql\nSELECT category, AVG(price) AS average_price FROM tools GROUP BY category;\n```", "in": 317, "out": 20, "finished": true}
+{"id": "q09", "repeat": 1, "text": "```sql\nSELECT category, AVG(price) AS average_price\nFROM tools\nGROUP BY category;\n```", "in": 317, "out": 22, "finished": true}
+{"id": "q09", "repeat": 2, "text": "```sql\nSELECT T1.category, AVG(T1.price) AS average_price\nFROM tools AS T1\nGROUP BY T1.category;\n```", "in": 317, "out": 31, "finished": true}
+{"id": "q09", "repeat": 3, "text": "```sql\nSELECT category, AVG(price) \nFROM tools \nGROUP BY category;\n```", "in": 317, "out": 19, "finished": true}
+{"id": "q09", "repeat": 4, "text": "```sql\nSELECT category, AVG(price) AS average_price\nFROM tools\nGROUP BY category;\n```", "in": 317, "out": 22, "finished": true}
+{"id": "q10", "repeat": 0, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE returned_on IS NULL;\n```", "in": 307, "out": 16, "finished": true}
+{"id": "q10", "repeat": 1, "text": "```sql\nSELECT COUNT(id) FROM loans WHERE returned_on IS NULL;\n```", "in": 307, "out": 17, "finished": true}
+{"id": "q10", "repeat": 2, "text": "```sql\nSELECT COUNT(*) \nFROM loans \nWHERE returned_on IS NULL;\n```", "in": 307, "out": 18, "finished": true}
+{"id": "q10", "repeat": 3, "text": "```sql\nSELECT COUNT(id) FROM loans WHERE returned_on IS NULL;\n```", "in": 307, "out": 17, "finished": true}
+{"id": "q10", "repeat": 4, "text": "```sql\nSELECT COUNT(*) \nFROM loans \nWHERE returned_on IS NULL;\n```", "in": 307, "out": 18, "finished": true}
+{"id": "q11", "repeat": 0, "text": "```sql\nSELECT SUM(cost) FROM repairs;\n```", "in": 307, "out": 12, "finished": true}
+{"id": "q11", "repeat": 1, "text": "```sql\nSELECT SUM(cost) FROM repairs;\n```", "in": 307, "out": 12, "finished": true}
+{"id": "q11", "repeat": 2, "text": "```sql\nSELECT SUM(cost) FROM repairs;\n```", "in": 307, "out": 12, "finished": true}
+{"id": "q11", "repeat": 3, "text": "```sql\nSELECT SUM(cost) FROM repairs;\n```", "in": 307, "out": 12, "finished": true}
+{"id": "q11", "repeat": 4, "text": "```sql\nSELECT SUM(cost) FROM repairs;\n```", "in": 307, "out": 12, "finished": true}
+{"id": "q12", "repeat": 0, "text": "```sql\nSELECT COUNT(DISTINCT tool_id) FROM repairs;\n```", "in": 309, "out": 16, "finished": true}
+{"id": "q12", "repeat": 1, "text": "```sql\nSELECT COUNT(DISTINCT T1.id) \nFROM tools AS T1 \nJOIN repairs AS T2 ON T1.id = T2.tool_id;\n```", "in": 309, "out": 36, "finished": true}
+{"id": "q12", "repeat": 2, "text": "```sql\nSELECT COUNT(DISTINCT T1.id) FROM tools AS T1 INNER JOIN repairs AS T2 ON T1.id = T2.tool_id;\n```", "in": 309, "out": 35, "finished": true}
+{"id": "q12", "repeat": 3, "text": "```sql\nSELECT COUNT(DISTINCT tool_id) FROM repairs;\n```", "in": 309, "out": 16, "finished": true}
+{"id": "q12", "repeat": 4, "text": "```sql\nSELECT COUNT(DISTINCT tool_id) FROM repairs;\n```", "in": 309, "out": 16, "finished": true}
+{"id": "q13", "repeat": 0, "text": "```sql\nSELECT DISTINCT category FROM tools WHERE price > 400\n```", "in": 319, "out": 18, "finished": true}
+{"id": "q13", "repeat": 1, "text": "```sql\nSELECT category FROM tools WHERE price AVERAGE > 400 GROUP BY category;\n```", "in": 319, "out": 22, "finished": true}
+{"id": "q13", "repeat": 2, "text": "```sql\nSELECT category FROM tools WHERE price > 400 GROUP BY category;\n```", "in": 319, "out": 20, "finished": true}
+{"id": "q13", "repeat": 3, "text": "```sql\nSELECT category FROM tools WHERE price > 400 GROUP BY category;\n```", "in": 319, "out": 20, "finished": true}
+{"id": "q13", "repeat": 4, "text": "```sql\nSELECT DISTINCT category FROM tools WHERE price > 400\n```", "in": 319, "out": 18, "finished": true}
+{"id": "q14", "repeat": 0, "text": "```sql\nSELECT name FROM tools ORDER BY price ASC LIMIT 3;\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q14", "repeat": 1, "text": "```sql\nSELECT name FROM tools ORDER BY price ASC LIMIT 3;\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q14", "repeat": 2, "text": "```sql\nSELECT name FROM tools ORDER BY price ASC LIMIT 3;\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q14", "repeat": 3, "text": "```sql\nSELECT name FROM tools ORDER BY price ASC LIMIT 3;\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q14", "repeat": 4, "text": "```sql\nSELECT name FROM tools ORDER BY price ASC LIMIT 3;\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q15", "repeat": 0, "text": "```sql\nSELECT COUNT(*) \nFROM loans \nWHERE member_id IN (\n  SELECT member_id \n  FROM loans \n  GROUP BY member_id \n  HAVING COUNT(*) > 8\n);\n```", "in": 309, "out": 42, "finished": true}
+{"id": "q15", "repeat": 1, "text": "```sql\nSELECT COUNT(DISTINCT m.id) FROM loans l JOIN members m ON l.member_id = m.id GROUP BY m.id HAVING COUNT(*) > 8\n```", "in": 309, "out": 38, "finished": true}
+{"id": "q15", "repeat": 2, "text": "```sql\nSELECT COUNT(m.id) AS member_count\nFROM members m\nJOIN loans l ON m.id = l.member_id\nGROUP BY m.id\nHAVING COUNT(l.id) > 8;\n```", "in": 309, "out": 44, "finished": true}
+{"id": "q15", "repeat": 3, "text": "```sql\nSELECT COUNT(DISTINCT m.name) AS MembersWithDoubledLoans\nFROM members m\nJOIN loans l ON m.id = l.member_id\nGROUP BY m.id\nHAVING COUNT(l.id) > 8;\n```", "in": 309, "out": 52, "finished": true}
+{"id": "q15", "repeat": 4, "text": "```sql\nSELECT COUNT(DISTINCT member_id) FROM loans GROUP BY member_id HAVING COUNT(*) > 8;\n```", "in": 309, "out": 27, "finished": true}
+{"id": "q16", "repeat": 0, "text": "```sql\nSELECT AVG(price) FROM tools;\n```", "in": 307, "out": 12, "finished": true}
+{"id": "q16", "repeat": 1, "text": "```sql\nSELECT AVG(price) FROM tools ORDER BY price ASC LIMIT 1 OFFSET (COUNT(*) - 1) / 2;\n```", "in": 307, "out": 30, "finished": true}
+{"id": "q16", "repeat": 2, "text": "```sql\nSELECT AVG(price) AS median_price\nFROM tools\nORDER BY price ASC\nLIMIT 1 OFFSET (SELECT COUNT(*) / 2 FROM tools) / 2;\n```", "in": 307, "out": 39, "finished": true}
+{"id": "q16", "repeat": 3, "text": "```sql\nSELECT AVG(price) FROM tools\n```", "in": 307, "out": 12, "finished": true}
+{"id": "q16", "repeat": 4, "text": "```sql\nSELECT AVG(price) AS median_price\nFROM tools\nORDER BY price\nLIMIT 1 OFFSET (SELECT COUNT(*) / 2 FROM tools) % 2;\n```", "in": 307, "out": 38, "finished": true}
+{"id": "q17", "repeat": 0, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE tool_id IN (SELECT id FROM tools WHERE category = 'ladders')\n```", "in": 306, "out": 26, "finished": true}
+{"id": "q17", "repeat": 1, "text": "```sql\nSELECT COUNT(l.lent_on) \nFROM loans l \nJOIN tools t ON l.tool_id = t.id \nWHERE t.category = 'ladders';\n```", "in": 306, "out": 36, "finished": true}
+{"id": "q17", "repeat": 2, "text": "```sql\nSELECT COUNT(tool_id) FROM loans WHERE category = 'ladders';\n```", "in": 306, "out": 19, "finished": true}
+{"id": "q17", "repeat": 3, "text": "```sql\nSELECT COUNT(l.lent_on) FROM loans l JOIN tools t ON l.tool_id = t.id WHERE t.category = 'ladders';\n```", "in": 306, "out": 33, "finished": true}
+{"id": "q17", "repeat": 4, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE tool_id = (SELECT id FROM tools WHERE name = 'Ladder');\n```", "in": 306, "out": 26, "finished": true}
+{"id": "q18", "repeat": 0, "text": "```sql\nSELECT t.name FROM tools t\nJOIN loans l ON t.id = l.tool_id\nGROUP BY l.tool_id\nORDER BY COUNT(l.id) DESC\nLIMIT 1;\n```", "in": 311, "out": 41, "finished": true}
+{"id": "q18", "repeat": 1, "text": "```sql\nSELECT T1.name FROM tools AS T1\nJOIN loans AS T2 ON T1.id = T2.tool_id\nGROUP BY T1.name\nORDER BY COUNT(*) DESC\nLIMIT 1;\n```", "in": 311, "out": 46, "finished": true}
+{"id": "q18", "repeat": 2, "text": "```sql\nSELECT T1.name \nFROM tools AS T1 \nJOIN loans AS T2 ON T1.id = T2.tool_id \nGROUP BY T1.id \nORDER BY COUNT(T2.tool_id) DESC \nLIMIT 1;\n```", "in": 311, "out": 51, "finished": true}
+{"id": "q18", "repeat": 3, "text": "```sql\nSELECT T1.name \nFROM tools AS T1 \nJOIN loans AS T2 ON T1.id = T2.tool_id \nGROUP BY T1.name \nORDER BY COUNT(*) DESC \nLIMIT 1;\n```", "in": 311, "out": 47, "finished": true}
+{"id": "q18", "repeat": 4, "text": "```sql\nSELECT T1.name FROM tools AS T1\nJOIN loans AS T2 ON T1.id = T2.tool_id\nGROUP BY T1.id\nORDER BY COUNT(*) DESC\nLIMIT 1;\n```", "in": 311, "out": 46, "finished": true}
+{"id": "q19", "repeat": 0, "text": "```sql\nSELECT T1.name \nFROM tools AS T1 \nWHERE T1.id NOT IN (SELECT tool_id FROM loans)\n```", "in": 310, "out": 29, "finished": true}
+{"id": "q19", "repeat": 1, "text": "```sql\nSELECT name FROM tools WHERE id NOT IN (SELECT tool_id FROM loans);\n```", "in": 310, "out": 20, "finished": true}
+{"id": "q19", "repeat": 2, "text": "```sql\nSELECT name FROM tools WHERE id NOT IN (SELECT tool_id FROM loans);\n```", "in": 310, "out": 20, "finished": true}
+{"id": "q19", "repeat": 3, "text": "```sql\nSELECT name FROM tools WHERE id NOT IN (SELECT tool_id FROM loans)\n```", "in": 310, "out": 20, "finished": true}
+{"id": "q19", "repeat": 4, "text": "```sql\nSELECT name FROM tools WHERE id NOT IN (SELECT tool_id FROM loans);\n```", "in": 310, "out": 20, "finished": true}
+{"id": "q20", "repeat": 0, "text": "```sql\nSELECT name FROM members WHERE id NOT IN (SELECT member_id FROM loans);\n```", "in": 310, "out": 20, "finished": true}
+{"id": "q20", "repeat": 1, "text": "```sql\nSELECT name \nFROM members \nWHERE member_id NOT IN (SELECT member_id FROM loans);\n```", "in": 310, "out": 23, "finished": true}
+{"id": "q20", "repeat": 2, "text": "```sql\nSELECT name FROM members WHERE id NOT IN (SELECT member_id FROM loans);\n```", "in": 310, "out": 20, "finished": true}
+{"id": "q20", "repeat": 3, "text": "```sql\nSELECT name FROM members WHERE id NOT IN (SELECT member_id FROM loans);\n```", "in": 310, "out": 20, "finished": true}
+{"id": "q20", "repeat": 4, "text": "```sql\nSELECT name FROM members WHERE id NOT IN (SELECT member_id FROM loans)\n```", "in": 310, "out": 20, "finished": true}
+{"id": "q21", "repeat": 0, "text": "```sql\nSELECT T1.district, COUNT(T1.id) AS loan_count\nFROM loans AS T1\nJOIN members AS T2 ON T1.member_id = T2.id\nGROUP BY T1.district;\n```", "in": 316, "out": 48, "finished": true}
+{"id": "q21", "repeat": 1, "text": "```sql\nSELECT T2.district, COUNT(T1.id) as num_loans\nFROM loans AS T1\nJOIN members AS T2 ON T1.member_id = T2.id\nGROUP BY T2.district;\n```", "in": 316, "out": 49, "finished": true}
+{"id": "q21", "repeat": 2, "text": "```sql\nSELECT COUNT(*) as count, district \nFROM loans \nGROUP BY district;\n```", "in": 316, "out": 20, "finished": true}
+{"id": "q21", "repeat": 3, "text": "```sql\nSELECT district, COUNT(*) AS loan_count\nFROM loans\nJOIN members ON loans.member_id = members.id\nGROUP BY district;\n```", "in": 316, "out": 31, "finished": true}
+{"id": "q21", "repeat": 4, "text": "```sql\nSELECT T2.district, COUNT(T1.id) AS loan_count\nFROM members AS T1\nJOIN loans AS T2 ON T1.id = T2.member_id\nGROUP BY T2.district;\n```", "in": 316, "out": 48, "finished": true}
+{"id": "q22", "repeat": 0, "text": "```sql\nSELECT SUM(cost) FROM repairs WHERE tool_id IN (SELECT id FROM tools WHERE category = 'drills');\n```", "in": 308, "out": 27, "finished": true}
+{"id": "q22", "repeat": 1, "text": "```sql\nSELECT SUM(cost) FROM repairs WHERE tool_id IN (SELECT id FROM tools WHERE category = 'drills');\n```", "in": 308, "out": 27, "finished": true}
+{"id": "q22", "repeat": 2, "text": "```sql\nSELECT SUM(cost) as total_cost FROM repairs WHERE tool_id IN (SELECT id FROM tools WHERE category = 'drills')\n```", "in": 308, "out": 30, "finished": true}
+{"id": "q22", "repeat": 3, "text": "```sql\nSELECT SUM(cost) FROM repairs WHERE tool_id IN (SELECT id FROM tools WHERE category = 'drills')\n```", "in": 308, "out": 27, "finished": true}
+{"id": "q22", "repeat": 4, "text": "```sql\nSELECT SUM(cost) FROM repairs WHERE tool_id IN (SELECT id FROM tools WHERE category = 'drills')\n```", "in": 308, "out": 27, "finished": true}
+{"id": "q23", "repeat": 0, "text": "```sql\nSELECT category \nFROM repairs \nGROUP BY category \nORDER BY SUM(cost) DESC \nLIMIT 1;\n```", "in": 313, "out": 26, "finished": true}
+{"id": "q23", "repeat": 1, "text": "```sql\nSELECT tools.category\nFROM repairs\nJOIN tools ON repairs.tool_id = tools.id\nGROUP BY tools.category\nORDER BY SUM(repair.cost) DESC\nLIMIT 1;\n```", "in": 313, "out": 40, "finished": true}
+{"id": "q23", "repeat": 2, "text": "```sql\nSELECT T1.category FROM tools AS T1 INNER JOIN repairs AS T2 ON T1.id = T2.tool_id GROUP BY T1.category ORDER BY SUM(T2.cost) DESC LIMIT 1\n```", "in": 313, "out": 46, "finished": true}
+{"id": "q23", "repeat": 3, "text": "```sql\nSELECT category FROM tools WHERE id IN (\n  SELECT tool_id FROM repairs GROUP BY tool_id ORDER BY SUM(cost) DESC LIMIT 1\n);\n```", "in": 313, "out": 34, "finished": true}
+{"id": "q23", "repeat": 4, "text": "```sql\nSELECT T2.category FROM tools AS T1 INNER JOIN repairs AS T2 ON T1.id = T2.tool_id GROUP BY T2.category ORDER BY SUM(T2.cost) DESC LIMIT 1;\n```", "in": 313, "out": 46, "finished": true}
+{"id": "q24", "repeat": 0, "text": "```sql\nSELECT T1.name FROM tools AS T1 INNER JOIN repairs AS T2 ON T1.id = T2.tool_id GROUP BY T1.name HAVING sum(T2.cost) > T1.price;\n```", "in": 316, "out": 46, "finished": true}
+{"id": "q24", "repeat": 1, "text": "```sql\nSELECT T1.name\nFROM tools AS T1\nJOIN repairs AS T2 ON T1.id = T2.tool_id\nWHERE T2.cost > T1.price;\n```", "in": 316, "out": 40, "finished": true}
+{"id": "q24", "repeat": 2, "text": "```sql\nSELECT T1.name\nFROM tools AS T1\nJOIN repairs AS T2 ON T1.id = T2.tool_id\nWHERE T2.cost > T1.price;\n```", "in": 316, "out": 40, "finished": true}
+{"id": "q24", "repeat": 3, "text": "```sql\nSELECT T2.name\nFROM tools AS T1\nJOIN repairs AS T2 ON T1.id = T2.tool_id\nWHERE T2.cost > T1.price;\n```", "in": 316, "out": 40, "finished": true}
+{"id": "q24", "repeat": 4, "text": "```sql\nSELECT T1.name FROM tools AS T1 JOIN repairs AS T2 ON T1.id = T2.tool_id WHERE T2.cost > T1.price;\n```", "in": 316, "out": 37, "finished": true}
+{"id": "q25", "repeat": 0, "text": "```sql\nSELECT COUNT(DISTINCT member_id) FROM loans WHERE category = 'saws';\n```", "in": 306, "out": 22, "finished": true}
+{"id": "q25", "repeat": 1, "text": "```sql\nSELECT COUNT(DISTINCT T2.member_id) FROM loans AS T1 INNER JOIN members AS T2 ON T1.member_id = T2.id WHERE T1.category = 'saws';\n```", "in": 306, "out": 44, "finished": true}
+{"id": "q25", "repeat": 2, "text": "```sql\nSELECT COUNT(DISTINCT T1.member_id) \nFROM loans AS T1 \nJOIN tools AS T2 ON T1.tool_id = T2.id \nWHERE T2.category = 'saws';\n```", "in": 306, "out": 46, "finished": true}
+{"id": "q25", "repeat": 3, "text": "```sql\nSELECT COUNT(DISTINCT member_id) FROM loans WHERE category = 'saws';\n```", "in": 306, "out": 22, "finished": true}
+{"id": "q25", "repeat": 4, "text": "```sql\nSELECT COUNT(DISTINCT T2.member_id) \nFROM tools AS T1 \nINNER JOIN loans AS T2 ON T1.id = T2.tool_id \nWHERE T1.category = 'saws';\n```", "in": 306, "out": 47, "finished": true}
+{"id": "q26", "repeat": 0, "text": "```sql\nSELECT DISTINCT t.name\nFROM tools t\nWHERE id NOT IN (\n    SELECT tool_id\n    FROM loans\n    WHERE returned_on IS NULL\n);\n```", "in": 317, "out": 36, "finished": true}
+{"id": "q26", "repeat": 1, "text": "```sql\nSELECT DISTINCT t.name \nFROM tools t \nWHERE t.id NOT IN (SELECT tool_id FROM loans WHERE returned_on IS NULL);\n```", "in": 317, "out": 31, "finished": true}
+{"id": "q26", "repeat": 2, "text": "```sql\nSELECT DISTINCT T.name\nFROM tools T\nLEFT JOIN loans L ON T.id = L.tool_id\nWHERE L.returned_on IS NULL;\n```", "in": 317, "out": 34, "finished": true}
+{"id": "q26", "repeat": 3, "text": "```sql\nSELECT DISTINCT t.name\nFROM tools t\nLEFT JOIN loans l ON t.id = l.tool_id\nWHERE l.returned_on IS NULL\n```", "in": 317, "out": 34, "finished": true}
+{"id": "q26", "repeat": 4, "text": "```sql\nSELECT DISTINCT T1.name FROM tools AS T1\nLEFT JOIN loans AS T2 ON T1.id = T2.tool_id\nWHERE T2.returned_on IS NULL;\n```", "in": 317, "out": 41, "finished": true}
+{"id": "q27", "repeat": 0, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE member_id = (SELECT id FROM members WHERE name = 'Kaja');\n```", "in": 306, "out": 26, "finished": true}
+{"id": "q27", "repeat": 1, "text": "```sql\nSELECT COUNT(id) FROM loans WHERE member_id = (SELECT id FROM members WHERE name = 'Kaja');\n```", "in": 306, "out": 27, "finished": true}
+{"id": "q27", "repeat": 2, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE member_id = (SELECT id FROM members WHERE name = 'Kaja');\n```", "in": 306, "out": 26, "finished": true}
+{"id": "q27", "repeat": 3, "text": "```sql\nSELECT COUNT(id) FROM loans WHERE member_id = (SELECT id FROM members WHERE name = 'Kaja');\n```", "in": 306, "out": 27, "finished": true}
+{"id": "q27", "repeat": 4, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE member_id = (SELECT id FROM members WHERE name = 'Kaja');\n```", "in": 306, "out": 26, "finished": true}
+{"id": "q28", "repeat": 0, "text": "```sql\nSELECT DISTINCT T1.category\nFROM loans AS T1\nJOIN members AS T2 ON T1.member_id = T2.id\nWHERE T2.name = 'Leon';\n```", "in": 306, "out": 40, "finished": true}
+{"id": "q28", "repeat": 1, "text": "```sql\nSELECT DISTINCT category FROM loans WHERE member_id = (SELECT id FROM members WHERE name = 'Leon');\n```", "in": 306, "out": 25, "finished": true}
+{"id": "q28", "repeat": 2, "text": "```sql\nSELECT DISTINCT T2.category FROM tools AS T1 INNER JOIN loans AS T2 ON T1.id = T2.tool_id INNER JOIN members AS T3 ON T2.member_id = T3.id WHERE T3.name = 'Leon';\n```", "in": 306, "out": 53, "finished": true}
+{"id": "q28", "repeat": 3, "text": "```sql\nSELECT DISTINCT category FROM loans WHERE member_id = (SELECT id FROM members WHERE name = 'Leon');\n```", "in": 306, "out": 25, "finished": true}
+{"id": "q28", "repeat": 4, "text": "```sql\nSELECT DISTINCT category \nFROM tools \nWHERE id IN (\n  SELECT tool_id \n  FROM loans \n  WHERE member_id = (\n    SELECT id \n    FROM members \n    WHERE name = 'Leon'\n  )\n);\n```", "in": 306, "out": 49, "finished": true}
+{"id": "q29", "repeat": 0, "text": "```sql\nSELECT m.name FROM members m\nJOIN loans l ON m.id = l.member_id\nGROUP BY m.name\nORDER BY COUNT(l.id) DESC\nLIMIT 1;\n```", "in": 310, "out": 40, "finished": true}
+{"id": "q29", "repeat": 1, "text": "```sql\nSELECT m.name FROM members m\nJOIN loans l ON m.id = l.member_id\nGROUP BY m.name\nORDER BY count(*) DESC\nLIMIT 1;\n```", "in": 310, "out": 38, "finished": true}
+{"id": "q29", "repeat": 2, "text": "```sql\nSELECT m.name FROM members m\nJOIN loans l ON m.id = l.member_id\nGROUP BY m.id\nORDER BY COUNT(l.id) DESC\nLIMIT 1;\n```", "in": 310, "out": 40, "finished": true}
+{"id": "q29", "repeat": 3, "text": "```sql\nSELECT M.name FROM members M\nJOIN loans L ON M.id = L.member_id\nGROUP BY M.id\nORDER BY COUNT(L.id) DESC\nLIMIT 1;\n```", "in": 310, "out": 40, "finished": true}
+{"id": "q29", "repeat": 4, "text": "```sql\nSELECT T2.name FROM loans AS T1 INNER JOIN members AS T2 ON T1.member_id = T2.id GROUP BY T2.name ORDER BY COUNT(*) DESC LIMIT 1;\n```", "in": 310, "out": 43, "finished": true}
+{"id": "q30", "repeat": 0, "text": "```sql\nSELECT COUNT(DISTINCT T1.tool_id) \nFROM tools AS T1 \nJOIN loans AS T2 ON T1.id = T2.tool_id \nJOIN repairs AS T3 ON T1.id = T3.tool_id;\n```", "in": 308, "out": 52, "finished": true}
+{"id": "q30", "repeat": 1, "text": "```sql\nSELECT COUNT(DISTINCT T1.id) \nFROM tools AS T1 \nJOIN loans AS T2 ON T1.id = T2.tool_id \nJOIN repairs AS T3 ON T1.id = T3.tool_id;\n```", "in": 308, "out": 51, "finished": true}
+{"id": "q30", "repeat": 2, "text": "```sql\nSELECT COUNT(DISTINCT T1.id) FROM tools AS T1 INNER JOIN loans AS T2 ON T1.id = T2.tool_id INNER JOIN repairs AS T3 ON T1.id = T3.tool_id WHERE T3.cost IS NOT NULL;\n```", "in": 308, "out": 57, "finished": true}
+{"id": "q30", "repeat": 3, "text": "```sql\nSELECT COUNT(DISTINCT t.id) FROM tools AS t \nJOIN loans AS l ON t.id = l.tool_id \nJOIN repairs AS r ON t.id = r.tool_id;\n```", "in": 308, "out": 42, "finished": true}
+{"id": "q30", "repeat": 4, "text": "```sql\nSELECT COUNT(t.id) FROM tools t\nJOIN loans l ON t.id = l.tool_id\nJOIN repairs r ON t.id = r.tool_id;\n```", "in": 308, "out": 36, "finished": true}
+{"id": "q31", "repeat": 0, "text": "```sql\nSELECT AVG(CASE WHEN returned_on IS NULL THEN 1 ELSE 0 END) as average_loans_per_tool, name \nFROM tools \nGROUP BY name \nUNION ALL \nSELECT AVG(CASE WHEN returned_on IS NULL THEN 1 ELSE 0 END) as average_loans_per_tool, 'Tools that were never borrowed' as name \nFROM tools \nWHERE id NOT IN (SELECT tool_id FROM loans);\n```", "in": 317, "out": 90, "finished": true}
+{"id": "q31", "repeat": 1, "text": "```sql\nSELECT AVG(CASE WHEN COUNT(*) > 0 THEN COUNT(*) ELSE 0 END) AS average_loans_per_tool\nFROM (\n  SELECT tool_id, COUNT(*) AS loan_count\n  FROM loans\n  GROUP BY tool_id\n) AS loan_counts;\n```", "in": 317, "out": 58, "finished": true}
+{"id": "q31", "repeat": 2, "text": "```sql\nSELECT AVG(CASE WHEN returned_on IS NULL THEN 1 ELSE 0 END) * 100 / COUNT(tool_id) AS average_loans_per_tool\nFROM tools\nLEFT JOIN loans ON tools.id = loans.tool_id\n```", "in": 317, "out": 53, "finished": true}
+{"id": "q31", "repeat": 3, "text": "```sql\nSELECT AVG(CASE WHEN returned_on IS NULL THEN 1 ELSE 0 END) AS average_loans_per_tool\nFROM loans\n```", "in": 317, "out": 32, "finished": true}
+{"id": "q31", "repeat": 4, "text": "```sql\nSELECT AVG(CASE WHEN returned_on IS NULL THEN 0 ELSE 1 END) AS average_loans_per_tool\nFROM loans;\n```", "in": 317, "out": 32, "finished": true}
+{"id": "q32", "repeat": 0, "text": "```sql\nSELECT category, COUNT(*) FROM tools WHERE id NOT IN (SELECT tool_id FROM repairs) GROUP BY category\n```", "in": 326, "out": 27, "finished": true}
+{"id": "q32", "repeat": 1, "text": "```sql\nSELECT t.category, COUNT(*) AS count_of_tools\nFROM tools t\nLEFT JOIN repairs r ON t.id = r.tool_id\nWHERE r.id IS NULL\nGROUP BY t.category\nHAVING count(*) > 0;\n```", "in": 326, "out": 51, "finished": true}
+{"id": "q32", "repeat": 2, "text": "```sql\nSELECT T1.category, COUNT(T1.id) AS number_of_tools\nFROM tools AS T1\nLEFT OUTER JOIN repairs AS T2 ON T1.id = T2.tool_id\nWHERE T2.id IS NULL\nGROUP BY T1.category\nHAVING COUNT(T1.id) > 0;\n```", "in": 326, "out": 67, "finished": true}
+{"id": "q32", "repeat": 3, "text": "```sql\nSELECT category, COUNT(*) AS tool_count\nFROM tools\nWHERE id NOT IN (SELECT tool_id FROM repairs)\nGROUP BY category\nHAVING tool_count = 0;\n```", "in": 326, "out": 40, "finished": true}
+{"id": "q32", "repeat": 4, "text": "```sql\nSELECT t.category, COUNT(t.id) AS tool_count\nFROM tools t\nWHERE t.id NOT IN (\n  SELECT tool_id\n  FROM repairs\n)\nGROUP BY t.category\nHAVING COUNT(t.id) = 0;\n```", "in": 326, "out": 52, "finished": true}
+{"id": "q33", "repeat": 0, "text": "```sql\nSELECT COUNT(id) FROM tools WHERE bought_on LIKE '2024-%';\n```", "in": 310, "out": 22, "finished": true}
+{"id": "q33", "repeat": 1, "text": "Here's the SQL query to answer the question:\n\n```sql\nSELECT COUNT(*) FROM tools WHERE bought_on LIKE '2024-%'\n```", "in": 310, "out": 31, "finished": true}
+{"id": "q33", "repeat": 2, "text": "```sql\nSELECT COUNT(*) FROM tools WHERE bought_on LIKE '2024-%';\n```", "in": 310, "out": 21, "finished": true}
+{"id": "q33", "repeat": 3, "text": "```sql\nSELECT COUNT(id) FROM tools WHERE bought_on LIKE '2024-%';\n```", "in": 310, "out": 22, "finished": true}
+{"id": "q33", "repeat": 4, "text": "```sql\nSELECT COUNT(*) FROM tools WHERE bought_on LIKE '2024-%';\n```", "in": 310, "out": 21, "finished": true}
+{"id": "q34", "repeat": 0, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE lent_on LIKE '2026-03-%';\n```", "in": 310, "out": 24, "finished": true}
+{"id": "q34", "repeat": 1, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE lent_on LIKE '2026-03-%';\n```", "in": 310, "out": 24, "finished": true}
+{"id": "q34", "repeat": 2, "text": "```sql\nSELECT COUNT(id) FROM loans WHERE YEAR(lent_on) = 2026 AND MONTH(lent_on) = 3;\n```", "in": 310, "out": 33, "finished": true}
+{"id": "q34", "repeat": 3, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE lent_on LIKE '2026-03-%';\n```", "in": 310, "out": 24, "finished": true}
+{"id": "q34", "repeat": 4, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE lent_on LIKE '2026-03-%';\n```", "in": 310, "out": 24, "finished": true}
+{"id": "q35", "repeat": 0, "text": "```sql\nSELECT COUNT(tool_id) FROM loans WHERE returned_on > due_on;\n```", "in": 308, "out": 19, "finished": true}
+{"id": "q35", "repeat": 1, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE returned_on IS NOT NULL AND due_on < CURRENT_DATE;\n```", "in": 308, "out": 23, "finished": true}
+{"id": "q35", "repeat": 2, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE returned_on IS NOT NULL AND due_on < '2023-01-01';\n```", "in": 308, "out": 32, "finished": true}
+{"id": "q35", "repeat": 3, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE returned_on IS NULL;\n```", "in": 308, "out": 16, "finished": true}
+{"id": "q35", "repeat": 4, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE due_on < returned_on;\n```", "in": 308, "out": 17, "finished": true}
+{"id": "q36", "repeat": 0, "text": "```sql\nSELECT AVG(DATEDIFF(returned_on, lent_on)) / 1000 AS avg_days\nFROM loans\nWHERE returned_on IS NOT NULL;\n```", "in": 309, "out": 37, "finished": true}
+{"id": "q36", "repeat": 1, "text": "```sql\nSELECT AVG(due_on - lent_on) AS average_days FROM loans WHERE returned_on IS NOT NULL;\n```", "in": 309, "out": 26, "finished": true}
+{"id": "q36", "repeat": 2, "text": "```sql\nSELECT AVG(CAST(DATEDIFF(day, lent_on, returned_on) AS REAL)) FROM loans WHERE returned_on IS NOT NULL;\n```", "in": 309, "out": 32, "finished": true}
+{"id": "q36", "repeat": 3, "text": "```sql\nSELECT AVG(julianday(due_on) - julianday(returned_on)) AS average_return_period\nFROM loans\nWHERE returned_on IS NOT NULL;\n```", "in": 309, "out": 39, "finished": true}
+{"id": "q36", "repeat": 4, "text": "```sql\nSELECT AVG(due_on - lent_on) AS average_days\nFROM loans\nWHERE returned_on IS NOT NULL;\n```", "in": 309, "out": 28, "finished": true}
+{"id": "q37", "repeat": 0, "text": "```sql\nSELECT due_on - lent_on AS duration\nFROM loans\nORDER BY duration DESC\nLIMIT 1;\n```", "in": 308, "out": 26, "finished": true}
+{"id": "q37", "repeat": 1, "text": "```sql\nSELECT DATEDIFF(day, due_on, returned_on) AS longest_loan_days\nFROM loans\nORDER BY DATEDIFF(day, due_on, returned_on) DESC\nLIMIT 1;\n```", "in": 308, "out": 44, "finished": true}
+{"id": "q37", "repeat": 2, "text": "```sql\nSELECT DATEDIFF(due_on, lent_on) as days_last\nFROM loans\nORDER BY days_last DESC\nLIMIT 1;\n```", "in": 308, "out": 33, "finished": true}
+{"id": "q37", "repeat": 3, "text": "```sql\nSELECT DATEDIFF(T2.returned_on, T2.lent_on) AS days_from_lent_to_return\nFROM loans AS T1\nJOIN members AS T2 ON T1.member_id = T2.id\nORDER BY days_from_lent_to_return DESC\nLIMIT 1;\n```", "in": 308, "out": 64, "finished": true}
+{"id": "q37", "repeat": 4, "text": "```sql\nSELECT DATEDIFF(returned_on, lent_on) AS 'Days of Loan'\nFROM loans\nORDER BY DATEDIFF(returned_on, lent_on) DESC\nLIMIT 1;\n```", "in": 308, "out": 43, "finished": true}
+{"id": "q38", "repeat": 0, "text": "```sql\nSELECT strftime('%m', lent_on) AS month, COUNT(*) FROM loans WHEREstrftime('%Y', lent_on) = '2026' GROUP BY strftime('%m', lent_on);\n```", "in": 330, "out": 44, "finished": true}
+{"id": "q38", "repeat": 1, "text": "```sql\nSELECT strftime('%m', lent_on) AS month, COUNT(*) AS loan_count\nFROM loans\nWHERE YEAR(lent_on) = 2026\nGROUP BY month\nORDER BY month;\n```", "in": 330, "out": 46, "finished": true}
+{"id": "q38", "repeat": 2, "text": "```sql\nSELECT strftime('%m', lent_on) AS month, COUNT(*) AS loan_count\nFROM loans\nWHERE YEAR(lent_on) = 2026\nGROUP BY strftime('%m', lent_on);\n```", "in": 330, "out": 47, "finished": true}
+{"id": "q38", "repeat": 3, "text": "```sql\nSELECT strftime('%m', lent_on) AS month, COUNT(*) AS loan_count\nFROM loans\nWHERE YEAR(lent_on) = 2026\nGROUP BY strftime('%m', lent_on)\nORDER BY month;\n```", "in": 330, "out": 51, "finished": true}
+{"id": "q38", "repeat": 4, "text": "```sql\nSELECT strftime('%m', lent_on) AS month, COUNT(*) AS loan_count\nFROM loans\nWHERE YEAR(lent_on) = 2026\nGROUP BY strftime('%m', lent_on)\nORDER BY month;\n```", "in": 330, "out": 51, "finished": true}
+{"id": "q39", "repeat": 0, "text": "```sql\nSELECT T2.joined_on AS year\nFROM members AS T1\nJOIN loans AS T2 ON T1.id = T2.member_id\nGROUP BY YEAR(T1.joined_on)\nORDER BY COUNT(T1.id) DESC\nLIMIT 1;\n```", "in": 307, "out": 57, "finished": true}
+{"id": "q39", "repeat": 1, "text": "```sql\nSELECT YEAR(joined_on) FROM members GROUP BY YEAR(joined_on) ORDER BY COUNT(*) DESC LIMIT 1;\n```", "in": 307, "out": 29, "finished": true}
+{"id": "q39", "repeat": 2, "text": "```sql\nSELECT YEAR(joined_on) AS year JOIN members ON members.joined_on = loans.joined_on GROUP BY YEAR(joined_on) ORDER BY COUNT(*) DESC LIMIT 1;\n```", "in": 307, "out": 41, "finished": true}
+{"id": "q39", "repeat": 3, "text": "```sql\nSELECT YEAR(joined_on) as year FROM members GROUP BY YEAR(joined_on) ORDER BY COUNT(id) DESC LIMIT 1\n```", "in": 307, "out": 32, "finished": true}
+{"id": "q39", "repeat": 4, "text": "```sql\nSELECT YEAR(joined_on) AS year, COUNT(*) AS member_count\nFROM members\nGROUP BY YEAR(joined_on)\nORDER BY member_count DESC\nLIMIT 1;\n```", "in": 307, "out": 40, "finished": true}
+{"id": "q40", "repeat": 0, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE lent_on LIKE '2023-04-01' OR lent_on LIKE '2023-04-02' OR lent_on LIKE '2023-04-03' OR lent_on LIKE '2023-04-04' OR lent_on LIKE '2023-04-05' OR lent_on LIKE '2023-04-06' OR lent_on LIKE '2023-04-07' OR lent_on LIKE '2023-04-08' OR lent_on LIKE '2023-04-09' OR lent_on LIKE '2023-04-10' OR lent_on LIKE '2023-04-11' OR lent_on LIKE '2023-04-12' OR lent_on LIKE '2023-04-13' OR lent_on LIKE '2023-04-14' OR lent_on LIKE '2023-04-15' OR lent_on LIKE '2023-04-16' OR lent_on LIKE '2023-04-17' OR lent_on LIKE '2023-04-18' OR lent_on LIKE '2023-04-19' OR lent_on LIKE '2023-04-20' OR lent_on LIKE '2023-04-21' OR lent_on LIKE '2023-04-22' OR lent_on LIKE '2023-04-23' OR lent_on LIKE '2023-04-24' OR lent_on LIKE '202", "in": 309, "out": 400, "finished": false}
+{"id": "q40", "repeat": 1, "text": "```sql\nSELECT COUNT(id) FROM loans WHERE lent_on LIKE '2023-07-%' AND DATEpart(dw, lent_on) IN (6, 7);\n```", "in": 309, "out": 40, "finished": true}
+{"id": "q40", "repeat": 2, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE STRFTIME('%A', lent_on) IN ('Saturday', 'Sunday');\n```", "in": 309, "out": 27, "finished": true}
+{"id": "q40", "repeat": 3, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE DATE(lent_on) IN ('2023-01-01', '2023-01-02', '2023-01-03', '2023-01-04', '2023-01-05', '2023-01-06', '2023-01-07', '2023-01-08', '2023-01-09', '2023-01-10', '2023-01-11', '2023-01-12', '2023-01-13')\n```", "in": 309, "out": 173, "finished": true}
+{"id": "q40", "repeat": 4, "text": "```sql\nSELECT COUNT(id) AS count FROM loans WHERE lent_on LIKE '2023-04-%' OR lent_on LIKE '2023-05-%'\n```", "in": 309, "out": 41, "finished": true}
+{"id": "q41", "repeat": 0, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE returned_on IS NULL AND due_on < '2026-06-30';\n```", "in": 325, "out": 31, "finished": true}
+{"id": "q41", "repeat": 1, "text": "```sql\nSELECT COUNT(t1.id) \nFROM loans AS t1 \nJOIN tools AS t2 ON t1.tool_id = t2.id \nWHERE t2.price > 0 AND t1.due_on < '2026-06-30' AND t1.returned_on IS NULL;\n```", "in": 325, "out": 68, "finished": true}
+{"id": "q41", "repeat": 2, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE due_on < '2026-06-30' AND returned_on IS NULL AND lent_on < due_on;\n```", "in": 325, "out": 38, "finished": true}
+{"id": "q41", "repeat": 3, "text": "```sql\nSELECT COUNT(*) \nFROM loans \nWHERE returned_on IS NULL AND due_on < '2026-06-30';\n```", "in": 325, "out": 33, "finished": true}
+{"id": "q41", "repeat": 4, "text": "```sql\nSELECT COUNT(*) \nFROM loans \nWHERE lent_on <= '2026-06-30' \n  AND due_on < '2026-06-30' \n  AND returned_on IS NULL;\n```", "in": 325, "out": 54, "finished": true}
+{"id": "q42", "repeat": 0, "text": "```sql\nSELECT SUM(cost) AS total_repairs_cost\nFROM repairs\nWHERE YEAR(repaired_on) = 2026 AND MONTH(repaired_on) BETWEEN 1 AND 3;\n```", "in": 316, "out": 43, "finished": true}
+{"id": "q42", "repeat": 1, "text": "```sql\nSELECT SUM(cost) AS total_cost\nFROM repairs\nWHERE due_on >= '2026-01-01' AND due_on < '2026-04-01';\n```", "in": 316, "out": 48, "finished": true}
+{"id": "q42", "repeat": 2, "text": "```sql\nSELECT SUM(cost) AS total_cost FROM repairs WHERE repaired_on BETWEEN '2026-01-01' AND '2026-03-31';\n```", "in": 316, "out": 43, "finished": true}
+{"id": "q42", "repeat": 3, "text": "```sql\nSELECT SUM(cost) AS total_repair_cost\nFROM repairs\nWHERE YEAR(repaired_on) = 2026 AND MONTH(repaired_on) BETWEEN 1 AND 3;\n```", "in": 316, "out": 43, "finished": true}
+{"id": "q42", "repeat": 4, "text": "```sql\nSELECT SUM(repaired_on) FROM repairs WHERE LEFT(repaired_on, 7) = '2026-01';\n```", "in": 316, "out": 32, "finished": true}
+{"id": "q43", "repeat": 0, "text": "```sql\nSELECT COUNT(*) \nFROM loans \nWHERE returned_on IS NOT NULL \nAND (due_on - lent_on) <= 7;\n```", "in": 313, "out": 31, "finished": true}
+{"id": "q43", "repeat": 1, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE returned_on IS NOT NULL AND returned_on >= SUBSTR(returned_on, 1, 10) + INTERVAL 7 DAY;\n```", "in": 313, "out": 39, "finished": true}
+{"id": "q43", "repeat": 2, "text": "```sql\nSELECT COUNT(tool_id) FROM loans WHERE due_on >= DATE('now','-7 days')\n```", "in": 313, "out": 23, "finished": true}
+{"id": "q43", "repeat": 3, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE returned_on IS NOT NULL AND DATEDIFF(returned_on, lent_on) <= 7\n```", "in": 313, "out": 31, "finished": true}
+{"id": "q43", "repeat": 4, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE returned_on >= DATE('now', '-7 days')\n```", "in": 313, "out": 22, "finished": true}
+{"id": "q44", "repeat": 0, "text": "```sql\nSELECT name FROM members ORDER BY joined_on DESC LIMIT 1;\n```", "in": 310, "out": 18, "finished": true}
+{"id": "q44", "repeat": 1, "text": "```sql\nSELECT name FROM members ORDER BY joined_on DESC LIMIT 1\n```", "in": 310, "out": 18, "finished": true}
+{"id": "q44", "repeat": 2, "text": "```sql\nSELECT name FROM members ORDER BY joined_on DESC LIMIT 1;\n```", "in": 310, "out": 18, "finished": true}
+{"id": "q44", "repeat": 3, "text": "```sql\nSELECT name FROM members ORDER BY joined_on DESC LIMIT 1\n```", "in": 310, "out": 18, "finished": true}
+{"id": "q44", "repeat": 4, "text": "```sql\nSELECT name FROM members ORDER BY joined_on DESC LIMIT 1;\n```", "in": 310, "out": 18, "finished": true}
+{"id": "q45", "repeat": 0, "text": "```sql\nSELECT strftime('%Y-%m', repaired_on) as month, SUM(cost) as total_spent\nFROM repairs\nGROUP BY strftime('%Y-%m', repaired_on)\nORDER BY total_spent DESC\nLIMIT 1;\n```", "in": 315, "out": 51, "finished": true}
+{"id": "q45", "repeat": 1, "text": "```sql\nSELECT strftime('%Y-%m', repaired_on) AS month, SUM(cost) AS total_spent\nFROM repairs\nGROUP BY strftime('%Y-%m', repaired_on)\nORDER BY total_spent DESC\nLIMIT 1;\n```", "in": 315, "out": 51, "finished": true}
+{"id": "q45", "repeat": 2, "text": "```sql\nSELECT DATE_FORMAT(repaired_on, '%Y-%m') AS month, SUM(cost) AS total_cost\nFROM repairs\nGROUP BY DATE_FORMAT(repaired_on, '%Y-%m')\nORDER BY total_cost DESC\nLIMIT 1;\n```", "in": 315, "out": 53, "finished": true}
+{"id": "q45", "repeat": 3, "text": "```sql\nSELECT T3.due_on AS month, SUM(T1.cost) AS total_spent\nFROM tools AS T1\nJOIN repairs AS T2 ON T1.id = T2.tool_id\nJOIN loans AS T3 ON T2.member_id = T3.member_id\nWHERE T3.returned_on IS NULL\nGROUP BY DATE(T3.due_on)\nORDER BY total_spent DESC\nLIMIT 1;\n```", "in": 315, "out": 90, "finished": true}
+{"id": "q45", "repeat": 4, "text": "Here's the SQL query:\n\n```sql\nSELECT EXTRACT(MONTH FROM repaired_on) AS month, SUM(price * cost) AS total_spent\nFROM repairs\nGROUP BY EXTRACT(MONTH FROM repaired_on)\nORDER BY total_spent DESC\nLIMIT 1;\n```", "in": 315, "out": 59, "finished": true}
+{"id": "q46", "repeat": 0, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE due_on > DATE('now', '-30 days') AND returned_on IS NULL;\n```", "in": 313, "out": 29, "finished": true}
+{"id": "q46", "repeat": 1, "text": "```sql\nSELECT COUNT(*) \nFROM loans l \nJOIN members m ON l.member_id = m.id \nWHERE (l.lent_on - m.joined_on) < 30;\n```", "in": 313, "out": 41, "finished": true}
+{"id": "q46", "repeat": 2, "text": "```sql\nSELECT COUNT(*) \nFROM loans \nWHERE due_on > DATE('now','-30 days') AND returned_on IS NULL;\n```", "in": 313, "out": 30, "finished": true}
+{"id": "q46", "repeat": 3, "text": "```sql\nSELECT COUNT(id) FROM loans WHERE lent_on > DATE(joined_on, INTERVAL 30 DAY);\n```", "in": 313, "out": 26, "finished": true}
+{"id": "q46", "repeat": 4, "text": "```sql\nSELECT COUNT(*) FROM loans WHERE lent_on > DATE('now','-30 days') AND member_id IN (SELECT id FROM members WHERE joined_on < DATE('now','-30 days'));\n```", "in": 313, "out": 43, "finished": true}
+{"id": "q47", "repeat": 0, "text": "```sql\nSELECT CAST(COUNT(CASE WHEN returned_on IS NOT NULL THEN tool_id ELSE NULL END) AS REAL) * 100 / COUNT(tool_id) FROM loans WHERE due_on IS NOT NULL\n```", "in": 310, "out": 46, "finished": true}
+{"id": "q47", "repeat": 1, "text": "```sql\nSELECT \n  CAST(SUM(CASE WHEN returned_on IS NOT NULL THEN 1 ELSE 0 END) AS REAL) * 100 / COUNT(*) as percentage_of_returned_loans\nFROM \n  loans\nWHERE \n  returned_on IS NOT NULL;\n```", "in": 310, "out": 60, "finished": true}
+{"id": "q47", "repeat": 2, "text": "```sql\nSELECT CAST(SUM(CASE WHEN T2.returned_on IS NULL THEN 1 ELSE 0 END) AS REAL) * 100 / COUNT(T1.id) FROM loans AS T1 INNER JOIN members AS T2 ON T1.member_id = T2.id WHERE T1.due_on < T2.returned_on;\n```", "in": 310, "out": 74, "finished": true}
+{"id": "q47", "repeat": 3, "text": "```sql\nSELECT CAST(COUNT(CASE WHEN returned_on IS NOT NULL THEN 1 ELSE NULL END) AS REAL) * 100 / COUNT(tool_id) FROM loans\n```", "in": 310, "out": 40, "finished": true}
+{"id": "q47", "repeat": 4, "text": "```sql\nSELECT CAST(COUNT(CASE WHEN returned_on IS NOT NULL THEN tool_id END) AS REAL) * 100 / COUNT(tool_id) \nFROM loans;\n```", "in": 310, "out": 39, "finished": true}
+{"id": "q48", "repeat": 0, "text": "```sql\nSELECT DATEDIFF(day, MIN(due_on), MAX(due_on)) FROM loans;\n```", "in": 310, "out": 24, "finished": true}
+{"id": "q48", "repeat": 1, "text": "```sql\nSELECT julianday(due_on) - julianday(lent_on) AS days_passed\nFROM loans;\n```", "in": 310, "out": 30, "finished": true}
+{"id": "q48", "repeat": 2, "text": "```sql\nSELECT CAST((julianday(returned_on) - julianday(lent_on)) AS REAL) AS days_passed\nFROM loans\nWHERE returned_on IS NOT NULL;\n```", "in": 310, "out": 42, "finished": true}
+{"id": "q48", "repeat": 3, "text": "```sql\nSELECTjulianday(due_on) - julianday(lent_on) AS days_passed\nFROM loans\nORDER BY due_on\nLIMIT 1;\n```", "in": 310, "out": 39, "finished": true}
+{"id": "q48", "repeat": 4, "text": "```sql\nSELECT DATEDIFF(returned_on, lent_on) AS days_passed FROM loans ORDER BY lent_on DESC LIMIT 1;\n```", "in": 310, "out": 30, "finished": true}
