@@ -3,6 +3,7 @@
 streamlit run labs/12_review_pipeline/app.py
 """
 
+import contextlib
 import csv
 import io
 
@@ -14,6 +15,13 @@ st.set_page_config(page_title="Review sorter", page_icon=":material/inbox:", lay
 state = st.session_state
 state.setdefault("done", {})  # results by id: a run that was stopped goes on from here
 state.setdefault("decided", {})  # what a person has chosen
+state.setdefault("trouble", "")  # why the last run stopped
+
+IN_A_ROW = 3  # after so many reviews without any answer the run stops
+
+
+class Stopped(Exception):
+    """The model does not answer any more."""
 
 
 def example() -> str:
@@ -36,7 +44,7 @@ with st.sidebar:
     file = st.file_uploader("CSV file with the columns id and review", type=["csv"])
     st.download_button("Example file", example(), "reviews.csv", "text/csv", width="stretch")
     if st.button("Start again", width="stretch"):
-        state.done, state.decided = {}, {}
+        state.done, state.decided, state.trouble = {}, {}, ""
         st.rerun()
 
 st.title("Review sorter")
@@ -49,15 +57,29 @@ except (ValueError, UnicodeDecodeError) as error:
 waiting = [row for row in rows if row[0] not in state.done]
 st.caption(f"{len(rows)} reviews, {len(rows) - len(waiting)} sorted" + ("" if file else ", example file"))
 if waiting and st.button("Sort the reviews" if len(waiting) == len(rows) else "Go on", type="primary"):
-    bar = st.progress(0.0)
+    bar, lost = st.progress(0.0), []
+    state.trouble = ""
 
     def after(result: reviews.Result) -> None:
+        if result.lost:  # it stays unsorted, so "Go on" sends it again
+            lost.append(result)
+            state.trouble = result.error
+            if len(lost) == IN_A_ROW:
+                raise Stopped
+            return
+        lost.clear()
         state.done[result.id] = result
         ready = sum(row[0] in state.done for row in rows)
         bar.progress(ready / len(rows), f"{ready} of {len(rows)}: {result.text[:80]}")
 
-    reviews.process(rows, chat.ChatModel(name), repeats, list(state.done.values()), after)
+    with contextlib.suppress(Stopped):
+        reviews.process(rows, chat.ChatModel(name), repeats, list(state.done.values()), after)
     st.rerun()
+if waiting and state.trouble:
+    st.error(
+        f"The model did not answer ({state.trouble}). Sorted and kept: {len(rows) - len(waiting)} reviews. "
+        "Check that Ollama is running and press the button again to go on."
+    )
 
 results = [state.done[row[0]] for row in rows if row[0] in state.done]
 if results:

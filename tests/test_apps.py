@@ -104,6 +104,28 @@ def test_review_sorter_leaves_doubtful_cases_to_a_person(monkeypatch):
     assert list(table["decided by"]) == ["program", "person", "waiting"]
 
 
+def test_review_sorter_goes_on_after_a_broken_connection(monkeypatch):
+    working = True
+
+    def reply(chat, settings):
+        if not working and "late" not in chat[-1]["content"]:
+            raise ConnectionError("Ollama is gone")
+        return json.dumps({"topic": "delivery", "sentiment": "negative", "urgent": False, "confidence": 95})
+
+    app, model = open_app("12_review_pipeline", monkeypatch, reply)
+    table = "id,review\n" + "".join(f"{i},{'late' if i in (1, 3) else 'box'} {i}\n" for i in range(1, 11))
+    app.file_uploader[0].set_value(("r.csv", table.encode(), "text/csv")).run()
+    working = False
+    by_label(app.button, "Sort the reviews").click().run()
+    assert any("10 reviews, 2 sorted" in caption.value for caption in app.caption)
+    assert "Ollama is gone" in app.error[0].value and "Sorted and kept: 2 reviews" in app.error[0].value
+    assert list(app.dataframe[0].value["id"]) == ["1", "3"]
+    working, asked = True, len(model.asked)
+    by_label(app.button, "Go on").click().run()
+    assert not app.error and len(app.dataframe[0].value) == 10
+    assert len(model.asked) - asked == 3 * 8  # the two sorted reviews are not sent again
+
+
 def test_review_sorter_refuses_another_file(monkeypatch):
     app, _ = open_app("12_review_pipeline", monkeypatch, lambda chat, settings: "")
     app.file_uploader[0].set_value(("r.csv", b"name\nx\n", "text/csv")).run()

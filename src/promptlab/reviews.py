@@ -195,6 +195,7 @@ class Result:
     error: str = ""
     agreement: float = 0.0  # share of repeats with the same record
     person: bool = False  # a person has to look at it
+    lost: bool = False  # the model did not answer at all, so the review can be sent again
 
 
 @dataclass
@@ -246,7 +247,7 @@ def _one(name: str, text: str, model: Model, repeats: int) -> Result:
     try:
         answers = model.ask([chat(text, fenced=True)] * repeats, settings("schema"))
     except Exception as error:  # a broken connection is written down and the batch goes on
-        return Result(name, text, error=f"{type(error).__name__}: {error}", person=True)
+        return Result(name, text, error=f"{type(error).__name__}: {error}", person=True, lost=True)
     record, agreement, error = vote([answer.text for answer in answers])
     doubtful = record is None or agreement < 1
     return Result(name, text, record, error if record is None else "", agreement, doubtful)
