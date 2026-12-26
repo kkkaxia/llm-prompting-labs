@@ -23,9 +23,11 @@ MODULES = {
     "math", "operator", "re", "statistics", "string", "textwrap", "typing", "__future__",
 }  # fmt: skip
 FORBIDDEN = {
-    "__import__", "breakpoint", "compile", "delattr", "eval", "exec", "exit", "getattr", "globals", "help", "input",
-    "locals", "memoryview", "open", "quit", "setattr", "vars",
+    "__builtins__", "__import__", "breakpoint", "compile", "delattr", "eval", "exec", "exit", "getattr", "globals",
+    "help", "input", "locals", "memoryview", "open", "quit", "setattr", "vars",
 }  # fmt: skip
+
+INSIDE = {"sys", "_sys", "os", "_os", "modules", "builtins"}  # allowed modules hold these, statistics.sys for example
 
 _RUNNER = """
 import json, sys
@@ -75,13 +77,14 @@ def check(code: str, function: str) -> None:
         if isinstance(node, ast.Import):
             names = [alias.name.split(".")[0] for alias in node.names]
         elif isinstance(node, ast.ImportFrom):
-            names = [(node.module or ".").split(".")[0]]
+            names = [(node.module or ".").split(".")[0], *(alias.name for alias in node.names if alias.name in INSIDE)]
         for name in names:
             if name not in MODULES:
                 raise Refused(f"module {name} is not allowed")
         if isinstance(node, ast.Name) and node.id in FORBIDDEN:
             raise Refused(f"{node.id} is not allowed")
-        if isinstance(node, ast.Attribute) and node.attr.startswith("__") and node.attr != "__name__":
+        hidden = isinstance(node, ast.Attribute) and node.attr.startswith("__") and node.attr != "__name__"
+        if hidden or isinstance(node, ast.Attribute) and node.attr in INSIDE:
             raise Refused(f"attribute {node.attr} is not allowed")
     if not any(isinstance(node, ast.FunctionDef) and node.name == function for node in tree.body):
         raise Refused(f"there is no function {function}")

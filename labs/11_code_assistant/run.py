@@ -30,6 +30,7 @@ def measure_writing(first: list[dict], second: list[dict]) -> dict:
         "functions": len(first),
         "all tests passed": groups.interval(first, "task", good).as_dict(),
         "shown tests passed": len(first) - len(failed),
+        "all tests passed, functions": sum(map(good, first)),
         "shown tests passed, hidden failed": sum(row["shown"] == 0 and row["hidden"] > 0 for row in first),
         "by task": by_task,
         "tasks always solved": sum(count == coding.REPEATS for count in by_task.values()),

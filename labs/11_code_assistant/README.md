@@ -67,11 +67,11 @@ the failed ones back to the model. The second talks about a pasted fragment or a
 
 ## Is it safe to run code from a model?
 
-Before a run, [`src/promptlab/sandbox.py`](../../src/promptlab/sandbox.py) reads the code and refuses modules such as `os`, calls such as `open`
-and `eval`, and a program without the asked function. Then the code runs in a separate process, in an empty folder, with at most
-5 seconds of processor time. This stops accidents such as an endless loop. It does not stop somebody who writes harmful code on purpose, so the
-page asks to read the code first.
-All functions saved here were read before they were run.
+Before a run, [`src/promptlab/sandbox.py`](../../src/promptlab/sandbox.py) reads the code and refuses modules such as `os`, also when
+another module leads to them, calls such as `open` and `eval`, and a program without the asked function. Then the code runs in a separate
+process, in an empty folder, with at most 5 seconds of processor time. This stops accidents such as an endless loop. It does not stop
+somebody who writes harmful code on purpose, so the page asks to read the code first. All functions saved here were read before they were
+run.
 
 ## How it was checked
 
