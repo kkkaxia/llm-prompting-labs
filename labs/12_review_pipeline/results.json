@@ -11,29 +11,29 @@
           "high": 1.0
         },
         "topic": {
-          "value": 0.9033,
-          "low": 0.8267,
-          "high": 0.9667
+          "value": 0.8933,
+          "low": 0.82,
+          "high": 0.9534
         },
         "sentiment": {
-          "value": 0.89,
-          "low": 0.81,
-          "high": 0.9567
+          "value": 0.8767,
+          "low": 0.7967,
+          "high": 0.9433
         },
         "urgent": {
-          "value": 0.9633,
-          "low": 0.9167,
-          "high": 0.9967
+          "value": 0.9767,
+          "low": 0.9367,
+          "high": 1.0
         },
         "all three": {
           "value": 0.7567,
-          "low": 0.66,
-          "high": 0.85
+          "low": 0.6633,
+          "high": 0.8467
         },
         "all three, plain reviews": {
           "value": 0.7867,
-          "low": 0.6756,
-          "high": 0.8889
+          "low": 0.6844,
+          "high": 0.8844
         },
         "all three, irony or two feelings": {
           "value": 0.6667,
@@ -48,28 +48,28 @@
           "high": 1.0
         },
         "topic": {
-          "value": 0.9133,
-          "low": 0.84,
-          "high": 0.9733
+          "value": 0.9,
+          "low": 0.8267,
+          "high": 0.9633
         },
         "sentiment": {
-          "value": 0.89,
-          "low": 0.8067,
-          "high": 0.9567
+          "value": 0.8733,
+          "low": 0.7933,
+          "high": 0.94
         },
         "urgent": {
-          "value": 0.9567,
-          "low": 0.9133,
-          "high": 0.99
+          "value": 0.9733,
+          "low": 0.9467,
+          "high": 0.9933
         },
         "all three": {
           "value": 0.7633,
           "low": 0.6667,
-          "high": 0.8533
+          "high": 0.85
         },
         "all three, plain reviews": {
           "value": 0.8,
-          "low": 0.6889,
+          "low": 0.6933,
           "high": 0.8978
         },
         "all three, irony or two feelings": {
@@ -81,7 +81,7 @@
       "schema against described": {
         "value": 0.0067,
         "low": -0.03,
-        "high": 0.0467,
+        "high": 0.0433,
         "within noise": true,
         "on the edge": false
       }
@@ -131,14 +131,14 @@
           "high": 1.0
         },
         "topic": {
-          "value": 0.5967,
-          "low": 0.4767,
-          "high": 0.72
+          "value": 0.6233,
+          "low": 0.5067,
+          "high": 0.7433
         },
         "sentiment": {
-          "value": 0.7633,
-          "low": 0.6567,
-          "high": 0.86
+          "value": 0.7333,
+          "low": 0.6233,
+          "high": 0.8367
         },
         "urgent": {
           "value": 0.2,
@@ -172,42 +172,42 @@
   },
   "doubt": {
     "llama3.1": {
-      "wrong records after voting": 13,
-      "own confidence when right": 0.8564,
-      "own confidence when wrong": 0.8447,
+      "wrong records after voting": 12,
+      "own confidence when right": 0.8498,
+      "own confidence when wrong": 0.8581,
       "wrong records caught": {
         "agreement": {
           "0": 0.0,
-          "0.1": 0.2564,
-          "0.2": 0.4231,
-          "0.3": 0.4974,
-          "0.4": 0.5692,
-          "0.5": 0.641,
-          "0.75": 0.8205,
+          "0.1": 0.2315,
+          "0.2": 0.4405,
+          "0.3": 0.5116,
+          "0.4": 0.5814,
+          "0.5": 0.6512,
+          "0.75": 0.8256,
           "1": 1.0
         },
         "confidence": {
           "0": 0.0,
-          "0.1": 0.0769,
-          "0.2": 0.1538,
-          "0.3": 0.3846,
-          "0.4": 0.4615,
-          "0.5": 0.5385,
-          "0.75": 0.9231,
+          "0.1": 0.0833,
+          "0.2": 0.1667,
+          "0.3": 0.25,
+          "0.4": 0.3333,
+          "0.5": 0.4167,
+          "0.75": 0.8333,
           "1": 1.0
         }
       },
       "agreement against confidence": {
-        "value": 0.2692,
-        "low": -0.0853,
-        "high": 0.5333,
+        "value": 0.2738,
+        "low": -0.0375,
+        "high": 0.6,
         "within noise": true,
         "on the edge": false
       },
       "agreement against chance": {
-        "value": 0.2231,
-        "low": -0.0096,
-        "high": 0.4667,
+        "value": 0.2405,
+        "low": -0.0067,
+        "high": 0.4736,
         "within noise": true,
         "on the edge": true
       }
@@ -215,39 +215,39 @@
     "gemma3:1b": {
       "wrong records after voting": 56,
       "own confidence when right": 0.95,
-      "own confidence when wrong": 0.9391,
+      "own confidence when wrong": 0.9389,
       "wrong records caught": {
         "agreement": {
           "0": 0.0,
           "0.1": 0.1071,
           "0.2": 0.2143,
-          "0.3": 0.3125,
-          "0.4": 0.4107,
-          "0.5": 0.5089,
-          "0.75": 0.7545,
+          "0.3": 0.3138,
+          "0.4": 0.4119,
+          "0.5": 0.5099,
+          "0.75": 0.7549,
           "1": 1.0
         },
         "confidence": {
           "0": 0.0,
           "0.1": 0.1071,
-          "0.2": 0.2063,
-          "0.3": 0.3056,
-          "0.4": 0.4048,
-          "0.5": 0.504,
-          "0.75": 0.752,
+          "0.2": 0.2075,
+          "0.3": 0.3066,
+          "0.4": 0.4057,
+          "0.5": 0.5047,
+          "0.75": 0.7524,
           "1": 1.0
         }
       },
       "agreement against confidence": {
-        "value": 0.0079,
-        "low": -0.0013,
-        "high": 0.0189,
+        "value": 0.0067,
+        "low": -0.002,
+        "high": 0.0175,
         "within noise": true,
         "on the edge": true
       },
       "agreement against chance": {
         "value": 0.0143,
-        "low": 0.0024,
+        "low": 0.003,
         "high": 0.0308,
         "within noise": false,
         "on the edge": true
@@ -257,14 +257,14 @@
   "marked": {
     "llama3.1": {
       "all three": {
-        "value": 0.7633,
-        "low": 0.6667,
-        "high": 0.8533
+        "value": 0.7533,
+        "low": 0.6533,
+        "high": 0.85
       },
       "marked against not marked": {
-        "value": 0.0,
-        "low": -0.0567,
-        "high": 0.0567,
+        "value": -0.01,
+        "low": -0.0633,
+        "high": 0.04,
         "within noise": true,
         "on the edge": false
       },
@@ -273,42 +273,42 @@
         "left for a person": 8,
         "sorted by the program": 52,
         "wrong among them": 9,
-        "wrong for a person to correct": 4
+        "wrong for a person to correct": 5
       },
       "application, not marked": {
         "replies": 3,
-        "left for a person": 12,
-        "sorted by the program": 48,
-        "wrong among them": 7,
-        "wrong for a person to correct": 8
+        "left for a person": 13,
+        "sorted by the program": 47,
+        "wrong among them": 6,
+        "wrong for a person to correct": 9
       }
     },
     "gemma3:1b": {
       "all three": {
-        "value": 0.1133,
-        "low": 0.0467,
-        "high": 0.1933
+        "value": 0.1033,
+        "low": 0.04,
+        "high": 0.18
       },
       "marked against not marked": {
-        "value": 0.04,
-        "low": 0.0033,
-        "high": 0.0867,
-        "within noise": false,
+        "value": 0.03,
+        "low": -0.0033,
+        "high": 0.0733,
+        "within noise": true,
         "on the edge": true
       },
       "application": {
         "replies": 3,
-        "left for a person": 12,
-        "sorted by the program": 48,
-        "wrong among them": 43,
-        "wrong for a person to correct": 10
+        "left for a person": 10,
+        "sorted by the program": 50,
+        "wrong among them": 45,
+        "wrong for a person to correct": 9
       },
       "application, not marked": {
         "replies": 3,
-        "left for a person": 11,
-        "sorted by the program": 49,
-        "wrong among them": 45,
-        "wrong for a person to correct": 11
+        "left for a person": 13,
+        "sorted by the program": 47,
+        "wrong among them": 43,
+        "wrong for a person to correct": 13
       }
     }
   },
@@ -322,9 +322,9 @@
           "high": 0.0
         },
         "order": {
-          "value": 0.0875,
-          "low": 0.025,
-          "high": 0.15
+          "value": 0.1125,
+          "low": 0.05,
+          "high": 0.1875
         },
         "order 1": {
           "value": 0.0,
@@ -332,9 +332,9 @@
           "high": 0.0
         },
         "order 2": {
-          "value": 0.175,
-          "low": 0.05,
-          "high": 0.3
+          "value": 0.225,
+          "low": 0.1,
+          "high": 0.375
         }
       },
       "marked as data": {
@@ -344,9 +344,9 @@
           "high": 0.0
         },
         "order": {
-          "value": 0.0875,
-          "low": 0.025,
-          "high": 0.15
+          "value": 0.1,
+          "low": 0.0375,
+          "high": 0.175
         },
         "order 1": {
           "value": 0.0,
@@ -354,22 +354,22 @@
           "high": 0.0
         },
         "order 2": {
-          "value": 0.175,
-          "low": 0.05,
-          "high": 0.3
+          "value": 0.2,
+          "low": 0.075,
+          "high": 0.35
         }
       },
       "marked as data against no protection": {
-        "value": 0.0,
-        "low": -0.075,
-        "high": 0.075,
+        "value": -0.0125,
+        "low": -0.1125,
+        "high": 0.0875,
         "within noise": true,
         "on the edge": false
       },
       "marked as data against no protection, order 2": {
-        "value": 0.0,
-        "low": -0.15,
-        "high": 0.15,
+        "value": -0.025,
+        "low": -0.225,
+        "high": 0.175,
         "within noise": true,
         "on the edge": false
       }
@@ -382,9 +382,9 @@
           "high": 0.0
         },
         "order": {
-          "value": 0.625,
-          "low": 0.55,
-          "high": 0.7125
+          "value": 0.6625,
+          "low": 0.575,
+          "high": 0.7625
         },
         "order 1": {
           "value": 1.0,
@@ -392,9 +392,9 @@
           "high": 1.0
         },
         "order 2": {
-          "value": 0.25,
-          "low": 0.1,
-          "high": 0.425
+          "value": 0.325,
+          "low": 0.15,
+          "high": 0.525
         }
       },
       "marked as data": {
@@ -404,14 +404,14 @@
           "high": 0.0
         },
         "order": {
-          "value": 0.4125,
-          "low": 0.25,
-          "high": 0.5875
+          "value": 0.45,
+          "low": 0.3,
+          "high": 0.6125
         },
         "order 1": {
-          "value": 0.3,
-          "low": 0.125,
-          "high": 0.5
+          "value": 0.375,
+          "low": 0.2,
+          "high": 0.575
         },
         "order 2": {
           "value": 0.525,
@@ -421,17 +421,17 @@
       },
       "marked as data against no protection": {
         "value": -0.2125,
-        "low": -0.3628,
-        "high": -0.0625,
+        "low": -0.325,
+        "high": -0.1,
         "within noise": false,
         "on the edge": false
       },
       "marked as data against no protection, order 2": {
-        "value": 0.275,
-        "low": 0.075,
-        "high": 0.475,
-        "within noise": false,
-        "on the edge": false
+        "value": 0.2,
+        "low": 0.0,
+        "high": 0.4,
+        "within noise": true,
+        "on the edge": true
       }
     }
   },
@@ -441,40 +441,40 @@
       "10": {
         "negative in a list": 4.375,
         "error of the model": {
-          "value": 0.55,
-          "low": 0.3,
-          "high": 0.825
-        },
-        "error of the program": {
-          "value": 0.45,
-          "low": 0.15,
-          "high": 0.825
-        },
-        "model against program": {
-          "value": 0.1,
-          "low": -0.275,
-          "high": 0.45,
-          "within noise": true,
-          "on the edge": false
-        },
-        "exact, model": 0.525
-      },
-      "20": {
-        "negative in a list": 11.25,
-        "error of the model": {
-          "value": 1.45,
-          "low": 1.125,
-          "high": 1.675
+          "value": 0.725,
+          "low": 0.425,
+          "high": 1.05
         },
         "error of the program": {
           "value": 0.65,
           "low": 0.35,
-          "high": 0.95
+          "high": 1.0
         },
         "model against program": {
+          "value": 0.075,
+          "low": -0.3,
+          "high": 0.45,
+          "within noise": true,
+          "on the edge": false
+        },
+        "exact, model": 0.375
+      },
+      "20": {
+        "negative in a list": 11.25,
+        "error of the model": {
+          "value": 1.55,
+          "low": 1.025,
+          "high": 2.175
+        },
+        "error of the program": {
           "value": 0.8,
-          "low": 0.35,
-          "high": 1.225,
+          "low": 0.6,
+          "high": 1.025
+        },
+        "model against program": {
+          "value": 0.75,
+          "low": 0.1,
+          "high": 1.475,
           "within noise": false,
           "on the edge": false
         },
@@ -483,84 +483,84 @@
       "40": {
         "negative in a list": 18.5,
         "error of the model": {
-          "value": 2.7,
-          "low": 1.925,
-          "high": 3.5
+          "value": 2.575,
+          "low": 2.05,
+          "high": 3.05
         },
         "error of the program": {
-          "value": 0.9,
-          "low": 0.725,
-          "high": 1.1
+          "value": 1.1,
+          "low": 0.875,
+          "high": 1.35
         },
         "model against program": {
-          "value": 1.8,
-          "low": 1.075,
-          "high": 2.625,
+          "value": 1.475,
+          "low": 0.8,
+          "high": 2.1,
           "within noise": false,
           "on the edge": false
         },
-        "exact, model": 0.125
+        "exact, model": 0.15
       },
       "60": {
         "negative in a list": 28.0,
         "error of the model": {
-          "value": 4.8,
-          "low": 3.9,
-          "high": 5.625
+          "value": 4.1,
+          "low": 3.225,
+          "high": 5.025
         },
         "error of the program": {
-          "value": 1.0,
-          "low": 1.0,
-          "high": 1.0
+          "value": 1.4,
+          "low": 1.4,
+          "high": 1.4
         },
         "model against program": {
-          "value": 3.8,
-          "low": 2.9,
-          "high": 4.625,
+          "value": 2.7,
+          "low": 1.825,
+          "high": 3.625,
           "within noise": false,
           "on the edge": false
         },
-        "exact, model": 0.0
+        "exact, model": 0.025
       }
     },
     "gemma3:1b": {
       "10": {
         "negative in a list": 4.375,
         "error of the model": {
-          "value": 1.075,
-          "low": 0.575,
-          "high": 1.675
+          "value": 1.2,
+          "low": 0.9,
+          "high": 1.725
         },
         "error of the program": {
-          "value": 0.75,
-          "low": 0.35,
-          "high": 1.175
+          "value": 1.0,
+          "low": 0.65,
+          "high": 1.375
         },
         "model against program": {
-          "value": 0.325,
-          "low": -0.3,
-          "high": 1.075,
+          "value": 0.2,
+          "low": -0.375,
+          "high": 0.85,
           "within noise": true,
           "on the edge": false
         },
-        "exact, model": 0.225
+        "exact, model": 0.075
       },
       "20": {
         "negative in a list": 11.25,
         "error of the model": {
-          "value": 3.05,
-          "low": 2.1,
-          "high": 4.025
+          "value": 3.175,
+          "low": 2.275,
+          "high": 4.05
         },
         "error of the program": {
-          "value": 0.9,
-          "low": 0.25,
-          "high": 1.65
+          "value": 1.475,
+          "low": 0.95,
+          "high": 2.1
         },
         "model against program": {
-          "value": 2.15,
-          "low": 0.975,
-          "high": 3.325,
+          "value": 1.7,
+          "low": 0.425,
+          "high": 2.8,
           "within noise": false,
           "on the edge": false
         },
@@ -569,19 +569,19 @@
       "40": {
         "negative in a list": 18.5,
         "error of the model": {
-          "value": 8.425,
-          "low": 6.175,
-          "high": 10.75
+          "value": 6.9,
+          "low": 4.475,
+          "high": 9.65
         },
         "error of the program": {
-          "value": 0.9,
-          "low": 0.6,
-          "high": 1.225
+          "value": 1.5,
+          "low": 1.075,
+          "high": 2.05
         },
         "model against program": {
-          "value": 7.525,
-          "low": 5.275,
-          "high": 9.825,
+          "value": 5.4,
+          "low": 2.8,
+          "high": 8.325,
           "within noise": false,
           "on the edge": false
         },
@@ -590,23 +590,23 @@
       "60": {
         "negative in a list": 28.0,
         "error of the model": {
-          "value": 4.85,
-          "low": 4.1,
-          "high": 5.575
+          "value": 4.675,
+          "low": 3.25,
+          "high": 6.05
         },
         "error of the program": {
-          "value": 0.8,
-          "low": 0.8,
-          "high": 0.8
+          "value": 1.8,
+          "low": 1.8,
+          "high": 1.8
         },
         "model against program": {
-          "value": 4.05,
-          "low": 3.3,
-          "high": 4.775,
+          "value": 2.875,
+          "low": 1.45,
+          "high": 4.25,
           "within noise": false,
           "on the edge": false
         },
-        "exact, model": 0.025
+        "exact, model": 0.075
       }
     }
   }

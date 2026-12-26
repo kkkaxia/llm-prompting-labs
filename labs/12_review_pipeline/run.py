@@ -286,7 +286,7 @@ def draw(results: dict) -> None:
 
 
 PLACES = {
-    "error of the model": (10, 5.2),
+    "error of the model": (10, 4.45),
     "error of the program": (20, 0.15),
     "agreement": (10, 76),
     "confidence": (36, 24),

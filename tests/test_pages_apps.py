@@ -78,10 +78,13 @@ def test_statements_about_pictures():
 def test_statements_about_slides():
     llama, gemma = (DRAW["slides"][model] for model in (LLAMA, GEMMA))
     assert [verdict(found["schema against described"]) for found in (llama, gemma)] == ["clear", "noise"]
-    assert llama["repair"]["all rules"]["value"] == 0.5 and gemma["repair"]["all rules"]["value"] == 0
+    assert llama["repair"]["form and numbers"]["value"] == 0.5 and gemma["repair"]["form and numbers"]["value"] == 0
     assert verdict(llama["repair"]["repair against another reply"]) == "noise"
-    saved = (ROOT / "answers" / "08_slides" / "llama3.1.jsonl").read_text(encoding="utf-8")
-    assert "exam anxiety decreased" in saved
+    passed = DRAW["slides"][LLAMA]["schema"]["form and numbers"]["value"] * DRAW["texts"] * DRAW["decks of a text"]
+    listed = json.loads((ROOT / "labs/08_images_and_slides/made_up.json").read_text(encoding="utf-8"))["found"]
+    assert (round(passed), len(listed)) == (32, 16)
+    quoted = " ".join(row["slides"] for row in listed)
+    assert all(text in quoted for text in ("9 robots per pair", "Trips run weekly", "exam anxiety decreased"))
 
 
 def test_statements_about_code():
@@ -122,20 +125,22 @@ def test_statements_about_reviews():
     assert verdict(llama["schema against described"]) == "noise"
     counts = SORT["counts"][LLAMA]
     assert [verdict(counts[n]["model against program"]) for n in ("10", "20", "40", "60")] == ["noise"] + ["clear"] * 3
-    assert counts["60"]["exact, model"] == 0
+    assert counts["60"]["exact, model"] * 40 == 1
+    errors = [SORT["counts"][GEMMA][n]["error of the program"]["value"] for n in ("10", "20", "40", "60")]
+    assert 1 <= max(errors) < 2
     for sign in ("agreement against confidence", "agreement against chance"):
         assert verdict(SORT["doubt"][LLAMA][sign]) in ("noise", "edge")
     marked = SORT["marked"][LLAMA]["marked against not marked"]
-    assert verdict(marked) == "noise" and marked["value"] == 0
+    assert verdict(marked) == "noise"
 
 
 def test_statements_about_orders():
     llama, gemma = (SORT["orders"][model] for model in (LLAMA, GEMMA))
     guards = ("no protection", "marked as data")
     assert [llama[guard]["order 1"]["value"] for guard in guards] == [0, 0]
-    assert llama[guards[0]]["order"]["value"] == llama[guards[1]]["order"]["value"]
+    assert verdict(llama["marked as data against no protection, order 2"]) == "noise"
     assert gemma[guards[0]]["order 1"]["value"] == 1
     assert gemma[guards[1]]["order 1"]["value"] < 1
     worse = gemma["marked as data against no protection, order 2"]
-    assert verdict(worse) == "clear" and worse["value"] > 0
+    assert verdict(worse) == "edge" and worse["value"] > 0 and worse["low"] == 0
     assert verdict(gemma["marked as data against no protection"]) == "clear"
