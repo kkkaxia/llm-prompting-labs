@@ -1,0 +1,27 @@
+{
+  "facts": [
+    {"id": "exam", "told": "My statistics exam is on 14 February.", "question": "On which day is my statistics exam?", "accepted": ["14 feb", "february 14", "14th"]},
+    {"id": "room", "told": "Our study group meets in room 207.", "question": "In which room does our study group meet?", "accepted": ["207"]},
+    {"id": "topic", "told": "I chose noise from trams as the topic of my project.", "question": "What topic did I choose for my project?", "accepted": ["tram"]},
+    {"id": "deadline", "told": "I have to send my report before 18:30.", "question": "Before what time do I have to send my report?", "accepted": ["18:30", "6:30"]},
+    {"id": "language", "told": "I write all my programs in Kotlin.", "question": "In which language do I write my programs?", "accepted": ["kotlin"]},
+    {"id": "hours", "told": "I can study for 3 hours a day at most.", "question": "How many hours a day can I study at most?", "accepted": ["3", "three"]},
+    {"id": "weak", "told": "Integrals are the thing I find hardest.", "question": "What do I find hardest?", "accepted": ["integral"]},
+    {"id": "seat", "told": "I got seat 41 for the exam.", "question": "Which seat did I get for the exam?", "accepted": ["41"]},
+    {"id": "book", "told": "I am reading a textbook with a green cover, and I stopped on page 163.", "question": "On which page did I stop reading?", "accepted": ["163"]},
+    {"id": "partner", "told": "My lab partner is away until Thursday.", "question": "Until when is my lab partner away?", "accepted": ["thursday"]},
+    {"id": "score", "told": "I got 26 points in the first test.", "question": "How many points did I get in the first test?", "accepted": ["26"]},
+    {"id": "place", "told": "I study best on the bus.", "question": "Where do I study best?", "accepted": ["bus"]}
+  ],
+  "after": "Thank you, I will remember that. What shall we start with?",
+  "small talk": [
+    ["What is a median?", "It is the middle value of numbers put in order. Half of them are smaller and half are larger."],
+    ["How is it different from the mean?", "The mean adds all numbers and divides by their count, so one very large number moves it. The median hardly moves."],
+    ["When is the mean better?", "When there are no wild values. It uses all numbers, so it changes less from sample to sample."],
+    ["What does a histogram show?", "How often values fall into each range. Tall bars mean common values."],
+    ["What is a sample?", "A part of a larger group that was really measured. It should be chosen at random."],
+    ["Why at random?", "Otherwise some members of the group have a better chance to be measured, and the result is shifted."],
+    ["What is a unit test?", "A small program that calls one function with known data and compares the result with the right one."],
+    ["Should I write tests first?", "It often helps, since a test says clearly what the function has to do before it exists."]
+  ]
+}

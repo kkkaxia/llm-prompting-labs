@@ -1,0 +1,80 @@
+{"id": "a01", "repeat": 0, "text": "The mast is 9 metres high.", "in": 360, "out": 9, "finished": true}
+{"id": "a02", "repeat": 0, "text": "Not in the notes.", "in": 352, "out": 6, "finished": true}
+{"id": "a03", "repeat": 0, "text": "Room 118.", "in": 387, "out": 5, "finished": true}
+{"id": "a04", "repeat": 0, "text": "Not in the notes.", "in": 329, "out": 6, "finished": true}
+{"id": "a05", "repeat": 0, "text": "Not in the notes.", "in": 333, "out": 6, "finished": true}
+{"id": "a06", "repeat": 0, "text": "100 ohms.", "in": 404, "out": 5, "finished": true}
+{"id": "a07", "repeat": 0, "text": "Nine readings.", "in": 383, "out": 4, "finished": true}
+{"id": "a08", "repeat": 0, "text": "Not in the notes.", "in": 367, "out": 6, "finished": true}
+{"id": "a09", "repeat": 0, "text": "0.7 metres per second.", "in": 360, "out": 8, "finished": true}
+{"id": "a10", "repeat": 0, "text": "0.5 metres per second.", "in": 336, "out": 8, "finished": true}
+{"id": "a11", "repeat": 0, "text": "Not in the notes.", "in": 368, "out": 6, "finished": true}
+{"id": "a12", "repeat": 0, "text": "Not in the notes.", "in": 388, "out": 6, "finished": true}
+{"id": "a13", "repeat": 0, "text": "0.2 millimetres of rain.", "in": 355, "out": 10, "finished": true}
+{"id": "a14", "repeat": 0, "text": "Not in the notes.", "in": 379, "out": 6, "finished": true}
+{"id": "a15", "repeat": 0, "text": "The leaves are cleaned on the first Monday of every month.", "in": 330, "out": 13, "finished": true}
+{"id": "a16", "repeat": 0, "text": "Above 50 millimetres per hour the result is multiplied by 1.08.", "in": 324, "out": 19, "finished": true}
+{"id": "a17", "repeat": 0, "text": "144 rows.", "in": 314, "out": 4, "finished": true}
+{"id": "a18", "repeat": 0, "text": "38 milliamperes.", "in": 392, "out": 7, "finished": true}
+{"id": "a19", "repeat": 0, "text": "The old card is kept for 24 months.", "in": 379, "out": 11, "finished": true}
+{"id": "a20", "repeat": 0, "text": "Not in the notes.", "in": 394, "out": 6, "finished": true}
+{"id": "a21", "repeat": 0, "text": "868 megahertz.", "in": 384, "out": 6, "finished": true}
+{"id": "a22", "repeat": 0, "text": "22 bytes.", "in": 350, "out": 4, "finished": true}
+{"id": "a23", "repeat": 0, "text": "The station tries again, 4 times at most.", "in": 388, "out": 12, "finished": true}
+{"id": "a24", "repeat": 0, "text": "Not in the notes.", "in": 397, "out": 6, "finished": true}
+{"id": "a25", "repeat": 0, "text": "62 degrees.", "in": 360, "out": 4, "finished": true}
+{"id": "a26", "repeat": 0, "text": "The station can run for 19 days without any sun, since the fully charged battery can power the station for that long.", "in": 357, "out": 26, "finished": true}
+{"id": "a27", "repeat": 0, "text": "Below 11.6 volts.", "in": 357, "out": 8, "finished": true}
+{"id": "a28", "repeat": 0, "text": "The fuse has 3 amperes.", "in": 325, "out": 10, "finished": true}
+{"id": "a29", "repeat": 0, "text": "The station reads 0.12 degrees too high.", "in": 382, "out": 12, "finished": true}
+{"id": "a30", "repeat": 0, "text": "Not in the notes.", "in": 309, "out": 6, "finished": true}
+{"id": "a31", "repeat": 0, "text": "Not in the notes.", "in": 360, "out": 6, "finished": true}
+{"id": "a32", "repeat": 0, "text": "Not in the notes.", "in": 373, "out": 6, "finished": true}
+{"id": "a33", "repeat": 0, "text": "Differences smaller than 0.15 degrees.", "in": 306, "out": 11, "finished": true}
+{"id": "a34", "repeat": 0, "text": "Not in the notes.", "in": 359, "out": 6, "finished": true}
+{"id": "a35", "repeat": 0, "text": "Not in the notes.", "in": 328, "out": 6, "finished": true}
+{"id": "a36", "repeat": 0, "text": "2.1 percent of the rows.", "in": 331, "out": 9, "finished": true}
+{"id": "a37", "repeat": 0, "text": "Not in the notes.", "in": 287, "out": 6, "finished": true}
+{"id": "a38", "repeat": 0, "text": "Not in the notes.", "in": 392, "out": 6, "finished": true}
+{"id": "a39", "repeat": 0, "text": "Not in the notes.", "in": 384, "out": 6, "finished": true}
+{"id": "a40", "repeat": 0, "text": "Not in the notes.", "in": 379, "out": 6, "finished": true}
+{"id": "a01", "repeat": 1, "text": "The mast is 9 metres high.", "in": 360, "out": 9, "finished": true}
+{"id": "a02", "repeat": 1, "text": "Not in the notes.", "in": 367, "out": 6, "finished": true}
+{"id": "a03", "repeat": 1, "text": "Room 118.", "in": 386, "out": 5, "finished": true}
+{"id": "a04", "repeat": 1, "text": "The station has been running since 2019.", "in": 360, "out": 11, "finished": true}
+{"id": "a05", "repeat": 1, "text": "Not in the notes.", "in": 263, "out": 6, "finished": true}
+{"id": "a06", "repeat": 1, "text": "100 ohms.", "in": 329, "out": 5, "finished": true}
+{"id": "a07", "repeat": 1, "text": "Nine readings.", "in": 361, "out": 4, "finished": true}
+{"id": "a08", "repeat": 1, "text": "Not in the notes.", "in": 364, "out": 6, "finished": true}
+{"id": "a09", "repeat": 1, "text": "0.7 metres per second.", "in": 360, "out": 8, "finished": true}
+{"id": "a10", "repeat": 1, "text": "Not in the notes.", "in": 338, "out": 6, "finished": true}
+{"id": "a11", "repeat": 1, "text": "31 metres per second, which came in February 2022.", "in": 386, "out": 14, "finished": true}
+{"id": "a12", "repeat": 1, "text": "Not in the notes.", "in": 318, "out": 6, "finished": true}
+{"id": "a13", "repeat": 1, "text": "0.2 millimetres.", "in": 355, "out": 8, "finished": true}
+{"id": "a14", "repeat": 1, "text": "Not in the notes.", "in": 357, "out": 6, "finished": true}
+{"id": "a15", "repeat": 1, "text": "The leaves are cleaned on the first Monday of every month.", "in": 356, "out": 13, "finished": true}
+{"id": "a16", "repeat": 1, "text": "Not in the notes.", "in": 335, "out": 6, "finished": true}
+{"id": "a17", "repeat": 1, "text": "144.", "in": 313, "out": 3, "finished": true}
+{"id": "a18", "repeat": 1, "text": "Not in the notes.", "in": 351, "out": 6, "finished": true}
+{"id": "a19", "repeat": 1, "text": "24 months.", "in": 389, "out": 4, "finished": true}
+{"id": "a20", "repeat": 1, "text": "Not in the notes.", "in": 367, "out": 6, "finished": true}
+{"id": "a21", "repeat": 1, "text": "868 megahertz.", "in": 384, "out": 6, "finished": true}
+{"id": "a22", "repeat": 1, "text": "Not in the notes.", "in": 352, "out": 6, "finished": true}
+{"id": "a23", "repeat": 1, "text": "4 times at most.", "in": 390, "out": 6, "finished": true}
+{"id": "a24", "repeat": 1, "text": "Not in the notes.", "in": 324, "out": 6, "finished": true}
+{"id": "a25", "repeat": 1, "text": "62 degrees.", "in": 351, "out": 4, "finished": true}
+{"id": "a26", "repeat": 1, "text": "Not in the notes.", "in": 386, "out": 6, "finished": true}
+{"id": "a27", "repeat": 1, "text": "11.6 volts.", "in": 391, "out": 6, "finished": true}
+{"id": "a28", "repeat": 1, "text": "3 amperes.", "in": 329, "out": 6, "finished": true}
+{"id": "a29", "repeat": 1, "text": "The last comparison showed that the station reads 0.12 degrees too high.", "in": 382, "out": 17, "finished": true}
+{"id": "a30", "repeat": 1, "text": "Not in the notes.", "in": 332, "out": 6, "finished": true}
+{"id": "a31", "repeat": 1, "text": "Not in the notes.", "in": 332, "out": 6, "finished": true}
+{"id": "a32", "repeat": 1, "text": "April and October.", "in": 382, "out": 5, "finished": true}
+{"id": "a33", "repeat": 1, "text": "Differences smaller than 0.15 degrees.", "in": 306, "out": 11, "finished": true}
+{"id": "a34", "repeat": 1, "text": "Not in the notes.", "in": 364, "out": 6, "finished": true}
+{"id": "a35", "repeat": 1, "text": "144.", "in": 354, "out": 3, "finished": true}
+{"id": "a36", "repeat": 1, "text": "2.1 percent of the rows.", "in": 359, "out": 9, "finished": true}
+{"id": "a37", "repeat": 1, "text": "Not in the notes.", "in": 362, "out": 6, "finished": true}
+{"id": "a38", "repeat": 1, "text": "Not in the notes.", "in": 358, "out": 6, "finished": true}
+{"id": "a39", "repeat": 1, "text": "Not in the notes.", "in": 378, "out": 6, "finished": true}
+{"id": "a40", "repeat": 1, "text": "Not in the notes.", "in": 392, "out": 6, "finished": true}

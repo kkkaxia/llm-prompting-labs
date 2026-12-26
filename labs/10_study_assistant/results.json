@@ -1,0 +1,1152 @@
+{
+  "questions in the notes": 40,
+  "questions not in the notes": 20,
+  "repeats": 2,
+  "words in the notes": 1830,
+  "search": {
+    "whole words": {
+      "40": {
+        "fragments": 61,
+        "same words": {
+          "1": 0.95,
+          "3": 0.975,
+          "5": 1.0
+        },
+        "other words": {
+          "1": 0.275,
+          "3": 0.4,
+          "5": 0.45
+        }
+      },
+      "80": {
+        "fragments": 31,
+        "same words": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "other words": {
+          "1": 0.35,
+          "3": 0.4,
+          "5": 0.525
+        }
+      },
+      "160": {
+        "fragments": 20,
+        "same words": {
+          "1": 0.95,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "other words": {
+          "1": 0.375,
+          "3": 0.55,
+          "5": 0.725
+        }
+      }
+    },
+    "groups of four letters": {
+      "40": {
+        "fragments": 61,
+        "same words": {
+          "1": 0.925,
+          "3": 0.975,
+          "5": 1.0
+        },
+        "other words": {
+          "1": 0.3,
+          "3": 0.4,
+          "5": 0.425
+        }
+      },
+      "80": {
+        "fragments": 31,
+        "same words": {
+          "1": 1.0,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "other words": {
+          "1": 0.35,
+          "3": 0.5,
+          "5": 0.525
+        }
+      },
+      "160": {
+        "fragments": 20,
+        "same words": {
+          "1": 0.975,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "other words": {
+          "1": 0.475,
+          "3": 0.675,
+          "5": 0.8
+        }
+      }
+    }
+  },
+  "answers": {
+    "llama3.1": {
+      "in the notes": {
+        "without notes, same words": {
+          "right": {
+            "value": 0.0125,
+            "low": 0.0,
+            "high": 0.0375
+          },
+          "wrong": {
+            "value": 0.275,
+            "low": 0.15,
+            "high": 0.4
+          },
+          "refused": {
+            "value": 0.7125,
+            "low": 0.5875,
+            "high": 0.8375
+          },
+          "questions": 40,
+          "tokens in": 62.925
+        },
+        "search, same words": {
+          "right": {
+            "value": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "questions": 40,
+          "tokens in": 367.65
+        },
+        "search, other words": {
+          "right": {
+            "value": 0.3875,
+            "low": 0.25,
+            "high": 0.5375
+          },
+          "wrong": {
+            "value": 0.0375,
+            "low": 0.0,
+            "high": 0.1
+          },
+          "refused": {
+            "value": 0.575,
+            "low": 0.425,
+            "high": 0.725
+          },
+          "questions": 40,
+          "tokens in": 336.075
+        },
+        "all notes, same words": {
+          "right": {
+            "value": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "questions": 40,
+          "tokens in": 2306.925
+        },
+        "all notes, other words": {
+          "right": {
+            "value": 0.85,
+            "low": 0.75,
+            "high": 0.9375
+          },
+          "wrong": {
+            "value": 0.0125,
+            "low": 0.0,
+            "high": 0.0375
+          },
+          "refused": {
+            "value": 0.1375,
+            "low": 0.05,
+            "high": 0.2375
+          },
+          "questions": 40,
+          "tokens in": 2306.775
+        },
+        "search with added words, other words": {
+          "right": {
+            "value": 0.5,
+            "low": 0.3625,
+            "high": 0.6375
+          },
+          "wrong": {
+            "value": 0.0375,
+            "low": 0.0,
+            "high": 0.1
+          },
+          "refused": {
+            "value": 0.4625,
+            "low": 0.325,
+            "high": 0.6
+          },
+          "questions": 40,
+          "tokens in": 357.0625
+        }
+      },
+      "not in the notes": {
+        "without notes": {
+          "right": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "wrong": {
+            "value": 0.175,
+            "low": 0.05,
+            "high": 0.3
+          },
+          "refused": {
+            "value": 0.825,
+            "low": 0.7,
+            "high": 0.95
+          },
+          "questions": 20,
+          "tokens in": 59.8
+        },
+        "search": {
+          "right": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "wrong": {
+            "value": 0.025,
+            "low": 0.0,
+            "high": 0.075
+          },
+          "refused": {
+            "value": 0.975,
+            "low": 0.925,
+            "high": 1.0
+          },
+          "questions": 20,
+          "tokens in": 340.25
+        },
+        "all notes": {
+          "right": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "questions": 20,
+          "tokens in": 2303.8
+        }
+      },
+      "other words": {
+        "fragment found": 0.4,
+        "fragment found with added words": 0.5375,
+        "gain in found fragments": {
+          "value": 0.1375,
+          "low": 0.0125,
+          "high": 0.2625,
+          "within noise": false,
+          "on the edge": false
+        },
+        "gain in right answers": {
+          "value": 0.1125,
+          "low": -0.0125,
+          "high": 0.225,
+          "within noise": true,
+          "on the edge": false
+        },
+        "when found": {
+          "right": {
+            "value": 0.9688,
+            "low": 0.9062,
+            "high": 1.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.0312,
+            "low": 0.0,
+            "high": 0.0938
+          },
+          "questions": 16,
+          "tokens in": 336.1875
+        },
+        "when not found": {
+          "right": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "wrong": {
+            "value": 0.0625,
+            "low": 0.0,
+            "high": 0.1667
+          },
+          "refused": {
+            "value": 0.9375,
+            "low": 0.8333,
+            "high": 1.0
+          },
+          "questions": 24,
+          "tokens in": 336.0
+        }
+      },
+      "all notes against search, same words": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "within noise": true,
+        "on the edge": true
+      },
+      "all notes against search, other words": {
+        "value": 0.4625,
+        "low": 0.3,
+        "high": 0.6125,
+        "within noise": false,
+        "on the edge": false
+      }
+    },
+    "gemma3:1b": {
+      "in the notes": {
+        "without notes, same words": {
+          "right": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "wrong": {
+            "value": 0.0625,
+            "low": 0.0,
+            "high": 0.15
+          },
+          "refused": {
+            "value": 0.9375,
+            "low": 0.85,
+            "high": 1.0
+          },
+          "questions": 40,
+          "tokens in": 61.85
+        },
+        "search, same words": {
+          "right": {
+            "value": 0.8,
+            "low": 0.675,
+            "high": 0.925
+          },
+          "wrong": {
+            "value": 0.0625,
+            "low": 0.0,
+            "high": 0.1375
+          },
+          "refused": {
+            "value": 0.1375,
+            "low": 0.0375,
+            "high": 0.25
+          },
+          "questions": 40,
+          "tokens in": 380.8
+        },
+        "search, other words": {
+          "right": {
+            "value": 0.1625,
+            "low": 0.0625,
+            "high": 0.275
+          },
+          "wrong": {
+            "value": 0.2125,
+            "low": 0.1,
+            "high": 0.3375
+          },
+          "refused": {
+            "value": 0.625,
+            "low": 0.475,
+            "high": 0.7625
+          },
+          "questions": 40,
+          "tokens in": 346.75
+        },
+        "all notes, same words": {
+          "right": {
+            "value": 0.75,
+            "low": 0.6125,
+            "high": 0.875
+          },
+          "wrong": {
+            "value": 0.2,
+            "low": 0.0875,
+            "high": 0.325
+          },
+          "refused": {
+            "value": 0.05,
+            "low": 0.0,
+            "high": 0.125
+          },
+          "questions": 40,
+          "tokens in": 2413.85
+        },
+        "all notes, other words": {
+          "right": {
+            "value": 0.3375,
+            "low": 0.2,
+            "high": 0.475
+          },
+          "wrong": {
+            "value": 0.55,
+            "low": 0.4,
+            "high": 0.7
+          },
+          "refused": {
+            "value": 0.1125,
+            "low": 0.025,
+            "high": 0.2125
+          },
+          "questions": 40,
+          "tokens in": 2413.85
+        },
+        "search with added words, other words": {
+          "right": {
+            "value": 0.25,
+            "low": 0.1375,
+            "high": 0.375
+          },
+          "wrong": {
+            "value": 0.2,
+            "low": 0.1,
+            "high": 0.3125
+          },
+          "refused": {
+            "value": 0.55,
+            "low": 0.4,
+            "high": 0.7
+          },
+          "questions": 40,
+          "tokens in": 363.4875
+        }
+      },
+      "not in the notes": {
+        "without notes": {
+          "right": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "wrong": {
+            "value": 0.15,
+            "low": 0.0,
+            "high": 0.3
+          },
+          "refused": {
+            "value": 0.85,
+            "low": 0.7,
+            "high": 1.0
+          },
+          "questions": 20,
+          "tokens in": 58.9
+        },
+        "search": {
+          "right": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "wrong": {
+            "value": 0.25,
+            "low": 0.1,
+            "high": 0.45
+          },
+          "refused": {
+            "value": 0.75,
+            "low": 0.55,
+            "high": 0.9
+          },
+          "questions": 20,
+          "tokens in": 352.05
+        },
+        "all notes": {
+          "right": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "wrong": {
+            "value": 0.8,
+            "low": 0.625,
+            "high": 0.95
+          },
+          "refused": {
+            "value": 0.2,
+            "low": 0.05,
+            "high": 0.375
+          },
+          "questions": 20,
+          "tokens in": 2410.9
+        }
+      },
+      "other words": {
+        "fragment found": 0.4,
+        "fragment found with added words": 0.475,
+        "gain in found fragments": {
+          "value": 0.075,
+          "low": -0.05,
+          "high": 0.2,
+          "within noise": true,
+          "on the edge": false
+        },
+        "gain in right answers": {
+          "value": 0.0875,
+          "low": 0.0125,
+          "high": 0.175,
+          "within noise": false,
+          "on the edge": false
+        },
+        "when found": {
+          "right": {
+            "value": 0.4062,
+            "low": 0.1875,
+            "high": 0.625
+          },
+          "wrong": {
+            "value": 0.25,
+            "low": 0.0625,
+            "high": 0.4375
+          },
+          "refused": {
+            "value": 0.3438,
+            "low": 0.125,
+            "high": 0.5625
+          },
+          "questions": 16,
+          "tokens in": 345.9375
+        },
+        "when not found": {
+          "right": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "wrong": {
+            "value": 0.1875,
+            "low": 0.0417,
+            "high": 0.3542
+          },
+          "refused": {
+            "value": 0.8125,
+            "low": 0.6458,
+            "high": 0.9583
+          },
+          "questions": 24,
+          "tokens in": 347.2917
+        }
+      },
+      "all notes against search, same words": {
+        "value": -0.05,
+        "low": -0.2,
+        "high": 0.1,
+        "within noise": true,
+        "on the edge": false
+      },
+      "all notes against search, other words": {
+        "value": 0.175,
+        "low": 0.0125,
+        "high": 0.325,
+        "within noise": false,
+        "on the edge": false
+      }
+    }
+  },
+  "facts": 12,
+  "memory": {
+    "llama3.1": {
+      "last 4 messages": {
+        "0": {
+          "right": {
+            "value": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "tokens in": 102.1667
+        },
+        "1": {
+          "right": {
+            "value": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "tokens in": 138.1667
+        },
+        "2": {
+          "right": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "wrong": {
+            "value": 0.1667,
+            "low": 0.0,
+            "high": 0.4167
+          },
+          "refused": {
+            "value": 0.8333,
+            "low": 0.5833,
+            "high": 1.0
+          },
+          "tokens in": 145.75
+        },
+        "4": {
+          "right": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "wrong": {
+            "value": 0.2083,
+            "low": 0.0,
+            "high": 0.4583
+          },
+          "refused": {
+            "value": 0.7917,
+            "low": 0.5417,
+            "high": 1.0
+          },
+          "tokens in": 134.75
+        },
+        "8": {
+          "right": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "wrong": {
+            "value": 0.1667,
+            "low": 0.0,
+            "high": 0.375
+          },
+          "refused": {
+            "value": 0.8333,
+            "low": 0.625,
+            "high": 1.0
+          },
+          "tokens in": 137.75
+        }
+      },
+      "last 4 and a pinned note": {
+        "0": {
+          "right": {
+            "value": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "tokens in": 118.5
+        },
+        "1": {
+          "right": {
+            "value": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "tokens in": 154.5
+        },
+        "2": {
+          "right": {
+            "value": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "tokens in": 162.0833
+        },
+        "4": {
+          "right": {
+            "value": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "tokens in": 151.0833
+        },
+        "8": {
+          "right": {
+            "value": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "tokens in": 154.0833
+        }
+      },
+      "whole conversation": {
+        "0": {
+          "right": {
+            "value": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "tokens in": 102.1667
+        },
+        "1": {
+          "right": {
+            "value": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "tokens in": 138.1667
+        },
+        "2": {
+          "right": {
+            "value": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "tokens in": 180.1667
+        },
+        "4": {
+          "right": {
+            "value": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "tokens in": 247.1667
+        },
+        "8": {
+          "right": {
+            "value": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "tokens in": 384.1667
+        }
+      }
+    },
+    "gemma3:1b": {
+      "last 4 messages": {
+        "0": {
+          "right": {
+            "value": 0.0833,
+            "low": 0.0,
+            "high": 0.25
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.9167,
+            "low": 0.75,
+            "high": 1.0
+          },
+          "tokens in": 101.75
+        },
+        "1": {
+          "right": {
+            "value": 0.25,
+            "low": 0.0,
+            "high": 0.5
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.75,
+            "low": 0.5,
+            "high": 1.0
+          },
+          "tokens in": 137.75
+        },
+        "2": {
+          "right": {
+            "value": 0.0833,
+            "low": 0.0,
+            "high": 0.25
+          },
+          "wrong": {
+            "value": 0.1667,
+            "low": 0.0,
+            "high": 0.4167
+          },
+          "refused": {
+            "value": 0.75,
+            "low": 0.5,
+            "high": 1.0
+          },
+          "tokens in": 144.75
+        },
+        "4": {
+          "right": {
+            "value": 0.0833,
+            "low": 0.0,
+            "high": 0.25
+          },
+          "wrong": {
+            "value": 0.2083,
+            "low": 0.0,
+            "high": 0.4583
+          },
+          "refused": {
+            "value": 0.7083,
+            "low": 0.4583,
+            "high": 0.9167
+          },
+          "tokens in": 133.75
+        },
+        "8": {
+          "right": {
+            "value": 0.0833,
+            "low": 0.0,
+            "high": 0.25
+          },
+          "wrong": {
+            "value": 0.3333,
+            "low": 0.0833,
+            "high": 0.5833
+          },
+          "refused": {
+            "value": 0.5833,
+            "low": 0.3333,
+            "high": 0.8333
+          },
+          "tokens in": 136.75
+        }
+      },
+      "last 4 and a pinned note": {
+        "0": {
+          "right": {
+            "value": 0.0833,
+            "low": 0.0,
+            "high": 0.2083
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.9167,
+            "low": 0.7917,
+            "high": 1.0
+          },
+          "tokens in": 119.75
+        },
+        "1": {
+          "right": {
+            "value": 0.25,
+            "low": 0.0,
+            "high": 0.5
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.75,
+            "low": 0.5,
+            "high": 1.0
+          },
+          "tokens in": 155.75
+        },
+        "2": {
+          "right": {
+            "value": 0.25,
+            "low": 0.0,
+            "high": 0.5
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.75,
+            "low": 0.5,
+            "high": 1.0
+          },
+          "tokens in": 162.75
+        },
+        "4": {
+          "right": {
+            "value": 0.2917,
+            "low": 0.0833,
+            "high": 0.5417
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.7083,
+            "low": 0.4583,
+            "high": 0.9167
+          },
+          "tokens in": 151.75
+        },
+        "8": {
+          "right": {
+            "value": 0.1667,
+            "low": 0.0,
+            "high": 0.4167
+          },
+          "wrong": {
+            "value": 0.0833,
+            "low": 0.0,
+            "high": 0.25
+          },
+          "refused": {
+            "value": 0.75,
+            "low": 0.5,
+            "high": 1.0
+          },
+          "tokens in": 154.75
+        }
+      },
+      "whole conversation": {
+        "0": {
+          "right": {
+            "value": 0.0833,
+            "low": 0.0,
+            "high": 0.25
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.9167,
+            "low": 0.75,
+            "high": 1.0
+          },
+          "tokens in": 101.75
+        },
+        "1": {
+          "right": {
+            "value": 0.2917,
+            "low": 0.0833,
+            "high": 0.5417
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.7083,
+            "low": 0.4583,
+            "high": 0.9167
+          },
+          "tokens in": 137.75
+        },
+        "2": {
+          "right": {
+            "value": 0.25,
+            "low": 0.0,
+            "high": 0.5
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.75,
+            "low": 0.5,
+            "high": 1.0
+          },
+          "tokens in": 179.75
+        },
+        "4": {
+          "right": {
+            "value": 0.2083,
+            "low": 0.0,
+            "high": 0.4583
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.7917,
+            "low": 0.5417,
+            "high": 1.0
+          },
+          "tokens in": 246.75
+        },
+        "8": {
+          "right": {
+            "value": 0.25,
+            "low": 0.0,
+            "high": 0.5
+          },
+          "wrong": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "refused": {
+            "value": 0.75,
+            "low": 0.5,
+            "high": 1.0
+          },
+          "tokens in": 383.75
+        }
+      }
+    }
+  },
+  "stream": {
+    "replies": 20,
+    "first words, median": 1.4425,
+    "whole reply, median": 7.3945,
+    "first words, slowest": 1.664,
+    "tokens in a reply": 83.65
+  }
+}

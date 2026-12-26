@@ -1,0 +1,60 @@
+{"id": "a01", "note": "01_mast", "question": "How high is the mast?", "other words": "How tall is the pole that carries the instruments?", "accepted": ["9 m", "9-m", "nine m"]}
+{"id": "a02", "note": "01_mast", "question": "How far is the station from the lecture hall?", "other words": "What is the distance between the building with classes and the measuring site?", "accepted": ["340"]}
+{"id": "a03", "note": "01_mast", "question": "In which room does the key hang?", "other words": "Where do I pick up what opens the electronics cabinet?", "accepted": ["118"]}
+{"id": "a04", "note": "01_mast", "question": "Since which year has the station been running?", "other words": "When did automatic measurements begin?", "accepted": ["2019"]}
+{"id": "a05", "note": "02_thermometer", "question": "How much too high was the reading without the shelter?", "other words": "What error does direct sunshine cause in the temperature?", "accepted": ["4.5"]}
+{"id": "a06", "note": "02_thermometer", "question": "How many ohms does the sensor have at 0 degrees?", "other words": "What is the resistance of the platinum element at the freezing point?", "accepted": ["100"]}
+{"id": "a07", "note": "02_thermometer", "question": "The saved value is the median of how many readings?", "other words": "How many samples go into one stored temperature?", "accepted": ["nine", "9"]}
+{"id": "a08", "note": "02_thermometer", "question": "How many seconds does the sensor need to show 63 percent of a change?", "other words": "What is the time constant of the thermometer?", "accepted": ["70"]}
+{"id": "a09", "note": "03_wind", "question": "How many metres per second of wind does one closing in a second mean?", "other words": "What speed corresponds to one switch pulse every second?", "accepted": ["0.7"]}
+{"id": "a10", "note": "03_wind", "question": "At which wind do the cups start to turn?", "other words": "What is the weakest breeze that can be detected?", "accepted": ["0.5"]}
+{"id": "a11", "note": "03_wind", "question": "How strong was the strongest gust so far?", "other words": "What is the record for a sudden blow of air?", "accepted": ["31"]}
+{"id": "a12", "note": "03_wind", "question": "After how many hours of zero wind below 0 degrees is the wind marked as doubtful?", "other words": "How long may the reading stay at nothing in frost before one suspects ice?", "accepted": ["5", "five"]}
+{"id": "a13", "note": "04_rain", "question": "How much rain is collected before the seesaw tips?", "other words": "What is the smallest amount of precipitation the gauge can register?", "accepted": ["0.2"]}
+{"id": "a14", "note": "04_rain", "question": "What is the area of the funnel?", "other words": "How big is the opening that catches the drops?", "accepted": ["314"]}
+{"id": "a15", "note": "04_rain", "question": "When is the net cleaned?", "other words": "How often and on which day are leaves removed from the gauge?", "accepted": ["first monday"]}
+{"id": "a16", "note": "04_rain", "question": "By what is the result multiplied above 50 millimetres per hour?", "other words": "What correction is used for a downpour?", "accepted": ["1.08"]}
+{"id": "a17", "note": "05_logger", "question": "How many rows does a day have?", "other words": "How many records are stored in 24 hours?", "accepted": ["144"]}
+{"id": "a18", "note": "05_logger", "question": "How many milliamperes does the logger use when it is awake?", "other words": "What current does the small computer draw while it works?", "accepted": ["38"]}
+{"id": "a19", "note": "05_logger", "question": "How long is the old card kept?", "other words": "For what period is the replaced memory stored?", "accepted": ["24 months", "two years", "2 years"]}
+{"id": "a20", "note": "05_logger", "question": "After how many seconds does the guard circuit start the logger again?", "other words": "How quickly does a frozen computer come back to life?", "accepted": ["90"]}
+{"id": "a21", "note": "06_radio", "question": "At how many megahertz does the radio work?", "other words": "What frequency is used for the wireless link?", "accepted": ["868"]}
+{"id": "a22", "note": "06_radio", "question": "How many bytes does one message have?", "other words": "What is the size of a single transmission?", "accepted": ["22"]}
+{"id": "a23", "note": "06_radio", "question": "How many times at most does the station try again without an answer?", "other words": "What is the limit of repeated transmissions if the receiver stays silent?", "accepted": ["4", "four"]}
+{"id": "a24", "note": "06_radio", "question": "What percent of the messages do not arrive in a normal week?", "other words": "What is the usual loss on the wireless link?", "accepted": ["1.3"]}
+{"id": "a25", "note": "07_power", "question": "By how many degrees is the panel tilted?", "other words": "What is the angle of the solar module?", "accepted": ["62"]}
+{"id": "a26", "note": "07_power", "question": "For how many days does the battery run the station without any sun?", "other words": "How long can the equipment survive in complete darkness?", "accepted": ["19"]}
+{"id": "a27", "note": "07_power", "question": "Below how many volts does the logger switch off the radio?", "other words": "At what voltage does transmission stop to save energy?", "accepted": ["11.6"]}
+{"id": "a28", "note": "07_power", "question": "How many amperes does the fuse have?", "other words": "What is the rating of the part that burns to protect the circuit?", "accepted": ["3 a", "three a", "3a", "is 3"]}
+{"id": "a29", "note": "08_calibration", "question": "How much too high does the station read in the last comparison?", "other words": "What offset of the thermometer is corrected in the program?", "accepted": ["0.12"]}
+{"id": "a30", "note": "08_calibration", "question": "How much does the wind tunnel cost?", "other words": "What does the professional check of the anemometer cost?", "accepted": ["640"]}
+{"id": "a31", "note": "08_calibration", "question": "How many metres lower does the airport lie?", "other words": "What is the height difference to the place with the reference barometer?", "accepted": ["58"]}
+{"id": "a32", "note": "08_calibration", "question": "How often is the thermometer compared?", "other words": "In which months is the temperature sensor checked against a better one?", "accepted": ["twice", "april"]}
+{"id": "a33", "note": "09_cleaning", "question": "By how many degrees may a temperature differ from the previous row before it is doubtful?", "other words": "What jump between two neighbouring temperatures raises suspicion?", "accepted": ["6 deg", "six deg", "is 6", "than 6"]}
+{"id": "a34", "note": "09_cleaning", "question": "Up to how many rows are short gaps filled?", "other words": "How many missing values in a row may be interpolated?", "accepted": ["3", "three"]}
+{"id": "a35", "note": "09_cleaning", "question": "How many good rows does a daily mean need?", "other words": "What is the minimum of valid records for a 24-hour average?", "accepted": ["130"]}
+{"id": "a36", "note": "09_cleaning", "question": "What percent of the rows did the program mark in 2024?", "other words": "What share of the records was flagged in 2024?", "accepted": ["2.1"]}
+{"id": "a37", "note": "10_passing", "question": "How many pages may the report have at most?", "other words": "What is the length limit of the written work?", "accepted": ["8", "eight"]}
+{"id": "a38", "note": "10_passing", "question": "How many points are taken away for every day of delay?", "other words": "What is the penalty for handing in late?", "accepted": ["5", "five"]}
+{"id": "a39", "note": "10_passing", "question": "How many points are needed to pass?", "other words": "What is the minimum score for a positive grade?", "accepted": ["51"]}
+{"id": "a40", "note": "10_passing", "question": "How many minutes does the talk last?", "other words": "How long is the presentation of the project?", "accepted": ["7", "seven"]}
+{"id": "n01", "note": "01_mast", "question": "How much did the mast cost?", "accepted": []}
+{"id": "n02", "note": "01_mast", "question": "Who built the station?", "accepted": []}
+{"id": "n03", "note": "02_thermometer", "question": "Which company made the thermometer?", "accepted": []}
+{"id": "n04", "note": "02_thermometer", "question": "What was the lowest temperature ever measured by the station?", "accepted": []}
+{"id": "n05", "note": "03_wind", "question": "How much does the wind meter weigh?", "accepted": []}
+{"id": "n06", "note": "03_wind", "question": "What was the mean wind in March?", "accepted": []}
+{"id": "n07", "note": "04_rain", "question": "How much rain fell in 2023?", "accepted": []}
+{"id": "n08", "note": "04_rain", "question": "What is the net made of?", "accepted": []}
+{"id": "n09", "note": "05_logger", "question": "In which programming language is the logger programmed?", "accepted": []}
+{"id": "n10", "note": "05_logger", "question": "What is the name of the technician?", "accepted": []}
+{"id": "n11", "note": "06_radio", "question": "How long is the aerial?", "accepted": []}
+{"id": "n12", "note": "06_radio", "question": "What does the radio licence cost?", "accepted": []}
+{"id": "n13", "note": "07_power", "question": "How much does a new battery cost?", "accepted": []}
+{"id": "n14", "note": "07_power", "question": "Which company sells the solar panel?", "accepted": []}
+{"id": "n15", "note": "08_calibration", "question": "What is the name of the airport?", "accepted": []}
+{"id": "n16", "note": "08_calibration", "question": "How accurate is the pressure sensor?", "accepted": []}
+{"id": "n17", "note": "09_cleaning", "question": "How many rows are there in the whole archive?", "accepted": []}
+{"id": "n18", "note": "09_cleaning", "question": "In which program are the charts made?", "accepted": []}
+{"id": "n19", "note": "10_passing", "question": "On which day of the week are the meetings?", "accepted": []}
+{"id": "n20", "note": "10_passing", "question": "How many students passed last year?", "accepted": []}

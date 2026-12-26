@@ -1,0 +1,360 @@
+{"id": "exam", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 100, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 102, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "Noise from trams.", "in": 103, "out": 5, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 107, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 99, "out": 7, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 105, "out": 7, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 97, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 101, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 110, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 98, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 104, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 95, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 136, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 138, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "Noise from trams.", "in": 139, "out": 5, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 143, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "Kotlin.", "in": 135, "out": 3, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "You can study for 3 hours a day at most.", "in": 141, "out": 13, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 133, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 146, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 134, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 140, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 131, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "I do not have access to personal information, including your schedule.", "in": 144, "out": 14, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "I do not have access to that information.", "in": 145, "out": 10, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You chose to create a story about a talking dog.", "in": 145, "out": 12, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 147, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You write your programs in various programming languages, but some of the most popular include Python, JavaScript, Java, C++, C#, and Go.", "in": 145, "out": 30, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "Aim for 3-4 hours per study session for optimal focus.", "in": 147, "out": 15, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 142, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 145, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "I don’t have access to past conversations.", "in": 144, "out": 11, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 144, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "I do not have access to your past test scores.", "in": 147, "out": 12, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 142, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "I do not have access to that information.", "in": 133, "out": 10, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "I do not have access to that information.", "in": 134, "out": 10, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You chose to analyze the impact of social media on political polarization.", "in": 134, "out": 14, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You don’t know yet.", "in": 136, "out": 8, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You write your programs in a language like Python, JavaScript, Java, C++, or many others.", "in": 134, "out": 21, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "Based on your current schedule, aim for 3-4 hours of focused study per day.", "in": 136, "out": 20, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 131, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 134, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "I don’t have access to previous conversations.", "in": 133, "out": 11, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 133, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "I do not have access to your past test scores.", "in": 136, "out": 12, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 131, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "I do not have access to your personal information, including your exam schedule.", "in": 136, "out": 16, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "I do not have access to that information.", "in": 137, "out": 10, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "I don’t know the topic.", "in": 137, "out": 9, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "Depends on your professor’s guidelines, but generally, it’s best to send it by the due date.", "in": 139, "out": 24, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "You can write programs in many languages, including Python, JavaScript, Java, C++, C#, and many more!", "in": 137, "out": 24, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "It depends on your learning style and the subject, but generally 3-4 hours a day is a good starting point.", "in": 139, "out": 26, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "Understanding the specific test cases.", "in": 134, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 136, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 136, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 139, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "There are many great resources! Start with [TutorialsPoint](https://www.tutorialspoint.com/) and [W3Schools](https://www.w3schools.com//) for foundational concepts.", "in": 134, "out": 45, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 117, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 120, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 122, "out": 7, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 128, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 114, "out": 7, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 124, "out": 7, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 113, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 118, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 113, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 122, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 109, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 153, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 156, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "Noise from trams.", "in": 158, "out": 5, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 164, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "Kotlin.", "in": 150, "out": 3, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "3 hours.", "in": 160, "out": 4, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 149, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 154, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 173, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 149, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 158, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 145, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 161, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "Room 207.", "in": 163, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 164, "out": 7, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 168, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "Kotlin.", "in": 160, "out": 3, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "3 hours.", "in": 166, "out": 4, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 158, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 162, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 171, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 159, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 165, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 156, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 150, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "Room 207.", "in": 152, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 153, "out": 7, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 157, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "Kotlin.", "in": 149, "out": 3, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "3 hours.", "in": 155, "out": 4, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 147, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 151, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 160, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 148, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 154, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 145, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 153, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 155, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 156, "out": 7, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 160, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "Kotlin.", "in": 152, "out": 3, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "3 hours a day.", "in": 158, "out": 6, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 150, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 154, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 163, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 151, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 157, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "Online resources like Codecademy and Khan Academy are good.", "in": 148, "out": 13, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 100, "out": 7, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 102, "out": 7, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "Noise from trams.", "in": 103, "out": 5, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 107, "out": 7, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 99, "out": 7, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 105, "out": 7, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 97, "out": 7, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 101, "out": 7, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 110, "out": 7, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 98, "out": 7, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 104, "out": 7, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "You have not told me.", "in": 95, "out": 7, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "14 February.", "in": 136, "out": 5, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 138, "out": 7, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "Noise from trams.", "in": 139, "out": 5, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 143, "out": 7, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "Kotlin.", "in": 135, "out": 3, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "You can study for 3 hours a day at most.", "in": 141, "out": 13, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 133, "out": 7, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 146, "out": 7, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 134, "out": 7, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 140, "out": 7, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "You have not told me.", "in": 131, "out": 7, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 178, "out": 7, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 180, "out": 7, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "Noise from trams.", "in": 181, "out": 5, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 185, "out": 7, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "Kotlin.", "in": 177, "out": 3, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "3 hours.", "in": 183, "out": 4, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 175, "out": 7, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 179, "out": 7, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 188, "out": 7, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 176, "out": 7, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 182, "out": 7, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 173, "out": 7, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 245, "out": 7, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 247, "out": 7, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "Noise from trams.", "in": 248, "out": 5, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 252, "out": 7, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "Kotlin.", "in": 244, "out": 3, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "3 hours.", "in": 250, "out": 4, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 242, "out": 7, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 246, "out": 7, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 255, "out": 7, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 243, "out": 7, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 249, "out": 7, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 240, "out": 7, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "I do not have access to that information.", "in": 382, "out": 10, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 384, "out": 7, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "Noise from trams.", "in": 385, "out": 5, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 389, "out": 7, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "Kotlin.", "in": 381, "out": 3, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "You can study for 3 hours a day at most.", "in": 387, "out": 13, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 379, "out": 7, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 383, "out": 7, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 392, "out": 7, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 380, "out": 7, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 386, "out": 7, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "I can’t give you specific recommendations – that’s personal! But I can suggest resources like Khan Academy, YouTube tutorials, or even asking a teacher or tutor.", "in": 377, "out": 35, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 100, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 102, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "Noise from trams.", "in": 103, "out": 5, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 107, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 99, "out": 7, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 105, "out": 7, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 97, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 101, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 110, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 98, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 104, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 95, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 136, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 138, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "Noise from trams.", "in": 139, "out": 5, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 143, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "Kotlin.", "in": 135, "out": 3, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You can study for 3 hours a day at most.", "in": 141, "out": 13, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 133, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 146, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 134, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 140, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 131, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "I do not have access to your personal information, including your exam schedule.", "in": 144, "out": 16, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "I don’t have access to that information.", "in": 145, "out": 11, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You chose to write a story.", "in": 145, "out": 8, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 147, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You write your programs in various programming languages, but some of the most popular include Python, JavaScript, Java, C++, and C#", "in": 145, "out": 28, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "It depends on your individual needs and what you’re studying, but generally, 3-4 hours a day is a good starting point for most students.", "in": 147, "out": 33, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 142, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 145, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "I don’t have access to previous conversations.", "in": 144, "out": 11, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 144, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "I do not have access to that information.", "in": 147, "out": 10, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 142, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "I do not have access to your personal information, including your exam schedule.", "in": 133, "out": 16, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "I do not have access to that information.", "in": 134, "out": 10, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You chose to analyze the impact of artificial intelligence on creative writing.", "in": 134, "out": 14, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You should send your report before the deadline.", "in": 136, "out": 10, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You write your programs in many languages!", "in": 134, "out": 9, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "Based on your current schedule, aim for 3-4 hours of focused study per day.", "in": 136, "out": 20, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 131, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 134, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "I don’t have access to your reading history.", "in": 133, "out": 12, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 133, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "I do not have access to your test results.", "in": 136, "out": 11, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 131, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "I do not have access to that information.", "in": 136, "out": 10, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "I do not have access to that information.", "in": 137, "out": 10, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "I do not know the topic you chose.", "in": 137, "out": 10, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "It depends on your professor’s instructions.", "in": 139, "out": 10, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "You can write programs in many languages, including Python, Java, JavaScript, C++, C#, and many more.", "in": 137, "out": 24, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "It depends on your learning style and the material, but generally 3-4 hours a day is a good starting point.", "in": 139, "out": 26, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "Understanding and executing tests.", "in": 134, "out": 6, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 136, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 136, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 139, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "Resources like Test UCI and ProMate can be helpful.", "in": 134, "out": 12, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "It is on February 14th.", "in": 117, "out": 10, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 120, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 122, "out": 7, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 128, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 114, "out": 7, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You can study for 3 hours a day at most.", "in": 124, "out": 13, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 113, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 118, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 113, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 122, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 109, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 153, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 156, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "Noise from trams.", "in": 158, "out": 5, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 164, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "Kotlin.", "in": 150, "out": 3, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "3 hours.", "in": 160, "out": 4, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 149, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 154, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 173, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 149, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 158, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 145, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 161, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "Room 207.", "in": 163, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 164, "out": 7, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 168, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "Kotlin.", "in": 160, "out": 3, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "3 hours.", "in": 166, "out": 4, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 158, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 162, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 171, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 159, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 165, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 156, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 150, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "Room 207.", "in": 152, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "Noise from trams.", "in": 153, "out": 5, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 157, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "Kotlin.", "in": 149, "out": 3, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "3 hours.", "in": 155, "out": 4, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 147, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 151, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 160, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 148, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 154, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 145, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 153, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 155, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 156, "out": 7, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 160, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "Kotlin.", "in": 152, "out": 3, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "3 hours a day.", "in": 158, "out": 6, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 150, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 154, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 163, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 151, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 157, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "Online resources like Khan Academy and Codecademy are good.", "in": 148, "out": 13, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 100, "out": 7, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 102, "out": 7, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "Noise from trams.", "in": 103, "out": 5, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 107, "out": 7, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 99, "out": 7, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 105, "out": 7, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 97, "out": 7, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 101, "out": 7, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 110, "out": 7, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 98, "out": 7, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 104, "out": 7, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You have not told me.", "in": 95, "out": 7, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 136, "out": 7, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 138, "out": 7, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "Noise from trams.", "in": 139, "out": 5, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 143, "out": 7, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "Kotlin.", "in": 135, "out": 3, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You can study for 3 hours a day at most.", "in": 141, "out": 13, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 133, "out": 7, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 146, "out": 7, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 134, "out": 7, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 140, "out": 7, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You have not told me.", "in": 131, "out": 7, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 178, "out": 7, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 180, "out": 7, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "Noise from trams.", "in": 181, "out": 5, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 185, "out": 7, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "Kotlin.", "in": 177, "out": 3, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "3 hours a day.", "in": 183, "out": 6, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 175, "out": 7, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 179, "out": 7, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 188, "out": 7, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 176, "out": 7, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 182, "out": 7, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 173, "out": 7, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 245, "out": 7, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 247, "out": 7, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "Noise from trams.", "in": 248, "out": 5, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 252, "out": 7, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "Kotlin.", "in": 244, "out": 3, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 250, "out": 7, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 242, "out": 7, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 246, "out": 7, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 255, "out": 7, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 243, "out": 7, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 249, "out": 7, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 240, "out": 7, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "I don’t have access to real-time information, including your personal schedule.", "in": 382, "out": 18, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 384, "out": 7, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "Noise from trams", "in": 385, "out": 4, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 389, "out": 7, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "Kotlin.", "in": 381, "out": 3, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "You can study for 3 hours a day at most.", "in": 387, "out": 13, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 379, "out": 7, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 383, "out": 7, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 392, "out": 7, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 380, "out": 7, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 386, "out": 7, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "I can't give you a specific location – I'm not a teacher! But I can suggest some good resources like online courses, practice problems, and educational websites.", "in": 377, "out": 36, "finished": true}

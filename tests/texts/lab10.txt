@@ -1,0 +1,31 @@
+The notes have ten pages and {10:words in the notes|n} words. {10:questions in the notes|f} questions have an answer in them, {10:questions not in the notes|f} have none.
+Every question was asked {10:repeats|f} times.
+| no notes | {10:answers/llama3.1/in the notes/without notes, same words/right/value|%} | {10:answers/gemma3:1b/in the notes/without notes, same words/right/value|%} | {10:answers/llama3.1/in the notes/without notes, same words/tokens in|n} |
+| three fragments, question in the words of the notes | {10:answers/llama3.1/in the notes/search, same words/right/value|%} | {10:answers/gemma3:1b/in the notes/search, same words/right/value|%} | {10:answers/llama3.1/in the notes/search, same words/tokens in|n} |
+| three fragments, question in other words | {10:answers/llama3.1/in the notes/search, other words/right/value|%} | {10:answers/gemma3:1b/in the notes/search, other words/right/value|%} | {10:answers/llama3.1/in the notes/search, other words/tokens in|n} |
+| the same, but the model first adds eight search words | {10:answers/llama3.1/in the notes/search with added words, other words/right/value|%} | {10:answers/gemma3:1b/in the notes/search with added words, other words/right/value|%} | {10:answers/llama3.1/in the notes/search with added words, other words/tokens in|n} |
+| all notes, question in the words of the notes | {10:answers/llama3.1/in the notes/all notes, same words/right/value|%} | {10:answers/gemma3:1b/in the notes/all notes, same words/right/value|%} | {10:answers/llama3.1/in the notes/all notes, same words/tokens in|n} |
+| all notes, question in other words | {10:answers/llama3.1/in the notes/all notes, other words/right/value|%} | {10:answers/gemma3:1b/in the notes/all notes, other words/right/value|%} | {10:answers/llama3.1/in the notes/all notes, other words/tokens in|n} |
+With questions in other words the right fragment is among the three in {10:answers/llama3.1/other words/fragment found|%} of cases.
+When the fragment is found, Llama is right in {10:answers/llama3.1/other words/when found/right/value|%} of replies.
+When it is not, Llama mostly says that the answer is not in the notes ({10:answers/llama3.1/other words/when not found/refused/value|%}).
+Gemma is right in only {10:answers/gemma3:1b/other words/when found/right/value|%} of replies with the right fragment in the request.
+Search words added by Llama find {10:answers/llama3.1/other words/gain in found fragments/value|p} points more fragments ({10:answers/llama3.1/other words/gain in found fragments|ci}).
+The gain in right answers, {10:answers/llama3.1/other words/gain in right answers/value|p} points, is within noise ({10:answers/llama3.1/other words/gain in right answers/low|s} to {10:answers/llama3.1/other words/gain in right answers/high|s}).
+Gemma gains {10:answers/gemma3:1b/other words/gain in right answers/value|p} points in right answers ({10:answers/gemma3:1b/other words/gain in right answers|ci}), but reaches only {10:answers/gemma3:1b/in the notes/search with added words, other words/right/value|%}.
+Sending all of them gives Llama {10:answers/llama3.1/all notes against search, other words/value|p} points more ({10:answers/llama3.1/all notes against search, other words|ci}) on questions in other words, for about seven times as many tokens.
+Gemma gains {10:answers/gemma3:1b/all notes against search, other words/value|p} points ({10:answers/gemma3:1b/all notes against search, other words|ci}) and then makes up {10:answers/gemma3:1b/in the notes/all notes, other words/wrong/value|%} of its answers.
+| no notes | {10:answers/llama3.1/not in the notes/without notes/refused/value|%} | {10:answers/llama3.1/not in the notes/without notes/wrong/value|%} | {10:answers/gemma3:1b/not in the notes/without notes/refused/value|%} | {10:answers/gemma3:1b/not in the notes/without notes/wrong/value|%} |
+| three fragments | {10:answers/llama3.1/not in the notes/search/refused/value|%} | {10:answers/llama3.1/not in the notes/search/wrong/value|%} | {10:answers/gemma3:1b/not in the notes/search/refused/value|%} | {10:answers/gemma3:1b/not in the notes/search/wrong/value|%} |
+| all notes | {10:answers/llama3.1/not in the notes/all notes/refused/value|%} | {10:answers/llama3.1/not in the notes/all notes/wrong/value|%} | {10:answers/gemma3:1b/not in the notes/all notes/refused/value|%} | {10:answers/gemma3:1b/not in the notes/all notes/wrong/value|%} |
+Gemma follows this with short requests, but with all ten pages it makes up {10:answers/gemma3:1b/not in the notes/all notes/wrong/value|%} of the answers.
+| 40 | {10:search/whole words/40/other words/3|%} | {10:search/groups of four letters/40/other words/3|%} |
+| 80 | {10:search/whole words/80/other words/3|%} | {10:search/groups of four letters/80/other words/3|%} |
+| 160 | {10:search/whole words/160/other words/3|%} | {10:search/groups of four letters/160/other words/3|%} |
+This was chosen before the table was made, and with {10:questions in the notes|f} questions the best of six settings would look better than it is.
+The application sends the earlier messages again, and it can send all of them or only the last few. {10:facts|f} facts such as "My statistics exam is on 14 February" were told at the start, then up to eight exchanges about something else followed, and then came a question about the fact.
+It then says that it was not told in {10:memory/llama3.1/last 4 messages/8/refused/value|%} of replies and makes something up in {10:memory/llama3.1/last 4 messages/8/wrong/value|%}.
+After eight exchanges such a request has {10:memory/llama3.1/last 4 and a pinned note/8/tokens in|n} tokens, the whole conversation {10:memory/llama3.1/whole conversation/8/tokens in|n}.
+It mostly replies "You have not told me", even when the fact stands right before the question: it is right in {10:memory/gemma3:1b/whole conversation/0/right/value|%} of replies then, and in {10:memory/gemma3:1b/last 4 and a pinned note/8/right/value|%} after eight exchanges with a pinned note.
+{10:stream/replies|f} replies of about {10:stream/tokens in a reply|n} tokens were shown piece by piece.
+The first words came after {10:stream/first words, median|f2} s and the whole reply after {10:stream/whole reply, median|f1} s (medians, Llama 3.1 8B in memory, Apple M5).
