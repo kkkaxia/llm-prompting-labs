@@ -117,6 +117,29 @@ def sampling(ax, results: dict) -> None:
     ax.figure.subplots_adjust(left=0.2, right=0.97, top=0.88, bottom=0.04)
 
 
+def voting(ax, results: dict) -> None:
+    found = results["results"]["qwen2.5:1.5b"]
+    for place, name in enumerate(("problems", "traps")):
+        for shift, voters, color in ((-0.2, "1", kz.QUIET), (0.2, "5", kz.SERIES[0])):
+            value = found[name]["right"][voters]["value"]
+            ax.bar(place + shift, value * 100, 0.36, color=color)
+            ax.text(
+                place + shift,
+                value * 100 + 2,
+                f"{report.whole(value)}%",
+                ha="center",
+                fontsize=18,
+                fontweight="semibold",
+            )
+            ax.text(place + shift, 3, "one" if voters == "1" else "vote\nof five", ha="center", fontsize=13,
+                    color=kz.INK if voters == "1" else kz.PAPER)  # fmt: skip
+    ax.set_xticks(range(2), ["word problems", "trap problems"], fontsize=15, color=kz.INK)
+    ax.set(ylim=(0, 100), yticks=[])
+    ax.spines["left"].set_visible(False)
+    ax.set_title("right answers of Qwen2.5 1.5B", loc="left", fontsize=14, color=kz.MUTED)
+    ax.figure.subplots_adjust(left=0.05, right=0.95, top=0.88, bottom=0.12)
+
+
 def database(ax, results: dict) -> None:
     arms = results["results"]["llama3.1"]["after an error"]["arms"]
     rows = [
@@ -159,6 +182,7 @@ CARDS = {
     "03_tokens": tokens,
     "04_prompts": ways,
     "05_sampling": sampling,
+    "06_voting": voting,
     "07_text_to_sql": database,
     "09_prompt_optimizer": optimizer,
 }

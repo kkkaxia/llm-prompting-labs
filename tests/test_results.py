@@ -14,6 +14,7 @@ NAMES = [
     "03_tokens",
     "04_prompts",
     "05_sampling",
+    "06_voting",
     "07_text_to_sql",
     "09_prompt_optimizer",
 ]

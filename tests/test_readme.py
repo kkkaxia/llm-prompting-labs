@@ -12,7 +12,7 @@ from pathlib import Path
 
 import pytest
 
-from promptlab import collect, gather, optimizer, prompts, report, sampling, sql
+from promptlab import collect, gather, optimizer, prompts, report, sampling, sql, voting
 from promptlab.local import WEIGHTS
 
 ROOT = Path(__file__).parents[1]
@@ -33,6 +33,7 @@ PAGES = {
     "labs/03_tokens/README.md": "lab3.txt",
     "labs/04_prompts/README.md": "lab4.txt",
     "labs/05_sampling/README.md": "lab5.txt",
+    "labs/06_voting/README.md": "lab6.txt",
     "labs/07_text_to_sql/README.md": "lab7.txt",
     "labs/09_prompt_optimizer/README.md": "lab9.txt",
 }
@@ -239,6 +240,23 @@ def test_verdicts_about_sampling():
         assert all(found[form]["right number of words"]["high"] < constant for form in sampling.FORMS)
 
 
+def test_verdicts_about_voting():
+    qwen, llama = RESULTS["6"]["results"]["qwen2.5:1.5b"], RESULTS["6"]["results"]["llama3.1"]["traps"]
+    assert [verdict(qwen[name]["five against one"]) for name in qwen] == ["clear", "edge", "clear"]
+    assert [verdict(qwen[name]["fifteen against five"]) for name in ("problems", "traps")] == ["edge", "noise"]
+    assert verdict(llama["five against one"]) == "clear"
+    mostly_wrong = {name: verdict(found["by first replies"]["mostly wrong"]["change"]) for name, found in qwen.items()}
+    assert mostly_wrong == {"problems": "clear", "commands pl": "noise", "traps": "noise"}
+    assert verdict(RESULTS["6"]["a larger model instead"]["larger model against five votes"]) == "noise"
+    tokens = RESULTS["6"]["a larger model instead"]
+    assert 9.5 < 5 * tokens["tokens for one small reply"] / tokens["tokens for one large reply"] < 10.5
+    for model in ("qwen2.5:1.5b", "llama3.1"):
+        rows = [row for row in gather.read("06_traps", model) if row["id"].startswith("sisters") and row["temperature"]]
+        for trap in (trap for trap in voting.questions("traps") if trap.kind == "sisters"):
+            replies = [voting.read(row) for row in rows if row["id"] == trap.id]
+            assert voting.chance(replies, trap.tempting, 5) > 0.9
+
+
 def test_verdicts_about_sql():
     found = RESULTS["7"]["results"]
     small, large = (found[model]["after an error"]["arms"] for model in ("qwen2.5-coder:1.5b", "llama3.1"))
@@ -278,13 +296,18 @@ def test_verdicts_about_the_optimizer():
 
 
 def test_versions_in_the_table_of_models_are_the_ones_that_answered():
-    for page in ("README.md", "README.pl.md"):
-        text = (ROOT / page).read_text(encoding="utf-8")
-        for name, weights in WEIGHTS.items():
-            plan = "others" if name == BIELIK else "explain"
-            about = json.loads((ROOT / "answers" / plan / f"{name}.about.json").read_text(encoding="utf-8"))
-            assert about["revision"] == weights.revision
-            assert f"huggingface.co/{weights.repo}) | `{weights.revision[:7]}`" in text
-        llama = json.loads((ROOT / "answers" / "others" / "llama3.1.about.json").read_text(encoding="utf-8"))
-        assert f"`{llama['revision'][:12]}`" in text
-        assert "Built with Llama" in text
+    text = (ROOT / "answers" / "README.md").read_text(encoding="utf-8")
+    for name, weights in WEIGHTS.items():
+        plan = "others" if name == BIELIK else "explain"
+        about = json.loads((ROOT / "answers" / plan / f"{name}.about.json").read_text(encoding="utf-8"))
+        assert about["revision"] == weights.revision
+        assert f"huggingface.co/{weights.repo}) | `{weights.revision[:7]}`" in text
+    abouts = [json.loads(path.read_text(encoding="utf-8")) for path in ROOT.glob("answers/*/*.about.json")]
+    served = {about["weights"]: about["revision"] for about in abouts if about["weights"].startswith("ollama")}
+    assert len(served) == 6  # Bielik is the seventh model, it was asked only with transformers
+    for about in abouts:
+        if about["weights"] in served:
+            assert about["revision"] == served[about["weights"]]
+            assert f"`{about['revision'][:16]}`, 4-bit" in text
+    for page in ("README.md", "README.pl.md", "answers/README.md"):
+        assert "Built with Llama" in (ROOT / page).read_text(encoding="utf-8")
