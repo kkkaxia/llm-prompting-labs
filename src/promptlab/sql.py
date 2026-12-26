@@ -10,6 +10,7 @@ from collections.abc import Iterator
 from functools import cache, lru_cache
 from itertools import permutations
 from pathlib import Path
+from statistics import median
 
 from promptlab import prompts
 from promptlab.gather import Request, read
@@ -57,9 +58,24 @@ def _only_reading(action: int, *_) -> int:
     return sqlite3.SQLITE_OK if action in allowed else sqlite3.SQLITE_DENY
 
 
+class Median:
+    """median() as in SQLite 3.51 and newer. With an older one the same query would be refused."""
+
+    def __init__(self) -> None:
+        self.values: list[float] = []
+
+    def step(self, value: float | None) -> None:
+        if value is not None:
+            self.values.append(value)
+
+    def finalize(self) -> float | None:
+        return float(median(self.values)) if self.values else None
+
+
 @lru_cache
 def _guarded(seed: int) -> sqlite3.Connection:
     connection = database(seed)
+    connection.create_aggregate("median", 1, Median)
     connection.set_authorizer(_only_reading)
     return connection
 

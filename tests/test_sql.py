@@ -220,3 +220,8 @@ def test_the_model_sees_the_whole_schema_and_not_the_answer():
     text = sql.first_chat(QUESTIONS[15])[-1]["content"]
     assert SCHEMA in text and QUESTIONS[15].text in text
     assert QUESTIONS[15].sql not in text and "455" not in text
+
+
+def test_the_median_does_not_depend_on_the_version_of_sqlite():
+    assert sql.run("SELECT median(price) FROM tools") == ([(455.5,)], "")
+    assert sql.run("SELECT median(price) FROM tools WHERE price < 0") == ([(None,)], "")

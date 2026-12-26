@@ -50,6 +50,8 @@ replies of Qwen and 97% of Llama. The mistakes are of two kinds: another number 
 - A query counts as right only when it gives the right rows in three databases with the same tables and different rows. 3 queries of Qwen were
   right in the first database only.
 - The order of rows and columns does not matter, and a column more than asked is accepted (2 and 6 queries). A row more or less is an error.
+- New versions of SQLite have a function `median` and old ones do not. The program adds it, so a query is graded in the same way on every
+  computer.
 - The queries come from a model, so the connection can only read, and a query that does not end is stopped. `tests/test_sql.py` tries to delete,
   change and loop.
 - A question counts once in the intervals, with the average of its queries. Refused queries come from only 23 and 16 questions, so the intervals
