@@ -6,11 +6,13 @@ import argparse
 import sys
 from pathlib import Path
 
-from promptlab import collect, prompts
+from promptlab import collect, gather, optimizer, prompts, sampling, sql, voting
 from promptlab.local import WEIGHTS, LocalModel
 from promptlab.models import GroqModel, MissingKey, OllamaModel, Settings
 
-EXTRAS = {"torch": "local", "transformers": "local", "groq": "cloud", "ollama": "cloud"}
+# Plans of labs 5, 6, 7 and 9. They need a running Ollama.
+OLLAMA_PLANS = {**sampling.PLANS, **voting.PLANS, **sql.PLANS, **optimizer.PLANS}
+EXTRAS = {"torch": "local", "transformers": "local", "groq": "cloud", "ollama": "cloud", "dspy": "optimizer"}
 
 
 def main() -> None:
@@ -32,14 +34,16 @@ def main() -> None:
 def run() -> None:
     parser = argparse.ArgumentParser(prog="promptlab", description=__doc__)
     actions = parser.add_subparsers(dest="action", required=True)
-    gather = actions.add_parser("collect", help="ask a local model everything a lab needs and save the answers")
-    gather.add_argument("plan", choices=[*collect.PLANS, "first_tokens"])
-    gather.add_argument("--model", default="qwen-0.5b", help=f"{', '.join(WEIGHTS)}, or any model that Ollama has")
-    gather.add_argument("--device", choices=["cpu", "mps", "cuda"])
-    gather.add_argument("--out", type=Path, default=collect.ANSWERS, help="another folder repeats everything anew")
-    gather.add_argument("--seed", type=int, default=0)
-    gather.add_argument("--batches", type=int, help="stop after so many batches")
-    gather.add_argument("--batch", type=int, help="questions asked at once")
+    more = actions.add_parser("collect", help="ask a local model everything a lab needs and save the answers")
+    more.add_argument("plan", choices=[*collect.PLANS, "first_tokens", "05_first", "09_programs", *OLLAMA_PLANS])
+    more.add_argument("--model", default="qwen-0.5b", help=f"{', '.join(WEIGHTS)}, or any model that Ollama has")
+    more.add_argument("--device", choices=["cpu", "mps", "cuda"])
+    more.add_argument("--out", type=Path, default=collect.ANSWERS, help="another folder repeats everything anew")
+    more.add_argument("--seed", type=int, default=0)
+    more.add_argument("--batches", type=int, help="stop after so many batches")
+    more.add_argument("--batch", type=int, help="questions asked at once")
+    minutes = "labs 5 to 9: stop after so many minutes, the next run goes on from there"
+    more.add_argument("--minutes", type=float, help=minutes)
     ask = actions.add_parser("ask", help="ask one question")
     ask.add_argument("question")
     ask.add_argument("--with", dest="source", choices=["local", "ollama", "groq"], default="local")
@@ -48,6 +52,16 @@ def run() -> None:
     options = parser.parse_args()
 
     if options.action == "collect":
+        if options.plan == "05_first":
+            sampling.first_tokens(OllamaModel(options.model), options.out)
+            return
+        if options.plan == "09_programs":
+            optimizer.search(OllamaModel(options.model), OllamaModel(), options.out, minutes=options.minutes)
+            return
+        if options.plan in OLLAMA_PLANS:
+            plan, model = OLLAMA_PLANS[options.plan], OllamaModel(options.model)
+            gather.gather(options.plan, plan, model, options.out, minutes=options.minutes)
+            return
         local = options.model in WEIGHTS
         model = LocalModel(options.model, options.device) if local else OllamaModel(options.model)
         if options.plan == "first_tokens":
