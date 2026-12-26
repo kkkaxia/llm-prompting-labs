@@ -1,10 +1,10 @@
-**Top-p makes a high temperature usable, top-k hardly does.** At temperature 1.5 Qwen2.5 1.5B solves {5:limits/1.5, no limit/right/value|%} of word problems.
+**Top-p makes a high temperature usable, top-k hardly does.** At temperature 1.5 Qwen2.5 1.5B in Ollama solves {5:limits/1.5, no limit/right/value|%} of word problems.
 With top-p 0.9 it solves {5:limits/1.5, top-p 0.9/right/value|%}, which is within noise of its result at 0.7.
 With top-k 40 it stays at {5:limits/1.5, top-k 40/right/value|%}.
 **Hidden reasoning needs room.** Qwen3 1.7B solves {5:reasoning/arms/hidden reasoning/right/value|%} of 60 word problems when it may reason first, and {5:reasoning/arms/steps in the reply/right/value|%} with steps written in the reply.
 But within 256 tokens the order is reversed: {5:reasoning/budget/256/hidden reasoning/right/value|%} against {5:reasoning/budget/256/steps in the reply/right/value|%}.
 **A schema gives the form, not the truth.** With a schema every reply of Qwen2.5 0.5B is valid JSON with the two asked fields, instead of {5:JSON/qwen2.5:0.5b/asked in the prompt/fits the schema/value|%} when the form is only described.
-The number of words in it is right in {5:JSON/qwen2.5:0.5b/schema/right number of words/value|%} of replies.
+The number of words in it is right in {5:JSON/qwen2.5:0.5b/schema/right number of words/value|%} of replies, and the category and the number together in {5:JSON/qwen2.5:0.5b/schema/both right/value|%}.
 **The same seed does not always give the same text.** Asked again in the same way, {5:seed/again later/same text|f} replies of 100 are identical.
 Asked four at a time, {5:seed/four at a time/same text|f} are.
 | no limit | - | {5:first token/no limit/distance|%1} | {5:first token/no limit/distance by luck|%1} |

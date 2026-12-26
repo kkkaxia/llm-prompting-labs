@@ -16,7 +16,7 @@ Qwen2.5 0.5B, ten replies to 60 voice commands (a one-word answer) and 40 word p
 | 0.7 | 71% | 56% | 15% | 33% | 42% | 7% | 71 |
 | 1 | 57% | 53% | 17% | 21% | 34% | 16% | 82 |
 | 1.5 | 24% | 34% | 38% | 0% | 0% | 96% | 99 |
-| 1.5, Ollama limits | 43% | 48% | 18% | 10% | 21% | 22% | 79 |
+| 1.5, top-k 40, top-p 0.9 | 43% | 48% | 18% | 10% | 21% | 22% | 79 |
 
 "Same" is the chance that two replies to one question give the same answer. The last column concerns eight open questions, such as a slogan for a
 cafe: how many of 100 words drawn from all replies are different.
@@ -28,8 +28,10 @@ Compared with temperature 0, the 0.7 from the coursework loses 10 points on comm
 
 - At 1.5 the long replies fall apart into random pieces of words. Every token is drawn separately, so one odd token spoils the rest of a
   solution, while a one-word answer has only a few places to go wrong.
-- Ollama limits the choice to 40 tokens and 90% of the probability, unless told otherwise. With the same temperature of 1.5 this gives
-  usable replies again. A temperature without the other settings does not describe an experiment.
+- Ollama limits the choice to 40 tokens and 90% of the probability, unless told otherwise. The last row uses the same two limits and brings
+  back a part of the right answers. But like the rest of this lab it was measured in transformers, which applies the temperature first and the
+  limits after it. Ollama applies top-p before the temperature, so its own results at 1.5 are different, see [lab 5](../05_sampling/README.md).
+  A temperature without the other settings does not describe an experiment.
 
 ## Does it depend on the model?
 
@@ -48,9 +50,10 @@ the long solutions fall apart and lose 57 points (95% interval 42 to 71).
 
 Two results side by side do not yet show that the models differ, so the losses were subtracted question by question:
 
-- **Commands: yes.** At 0.7 the smaller model loses 10 points more than the larger one (95% interval 4 to 17), at 1.5 it loses 30 more (20 to 40).
-- **Word problems: not shown.** At 0.7 the smaller model loses 13 points more, but the interval runs from 4 points less to 30 points more. This is
-  within noise, with only 40 problems.
+- **Commands: yes.** At 0.7 the smaller model loses 10 points more than the larger one (95% interval 4 to 17), at 1.5 it loses 30 more (20
+  to 40).
+- **Word problems: not shown.** At 0.7 the smaller model loses 13 points more, but the interval runs from 4 points less to 30 points more.
+  This is within noise, with only 40 problems.
 
 ## Is temperature 0 always the same?
 

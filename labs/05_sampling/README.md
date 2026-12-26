@@ -1,18 +1,18 @@
 # Lab 5: settings besides temperature
 
 Top-p and top-k limit the choice of the next token, a seed fixes the draw, a token limit ends the reply, and a schema forces its form. Each
-setting is compared with what it should do, and then with its effect on questions with known answers.
+setting is compared with what it should do, and then with its effect on questions with known answers. All models run in Ollama.
 
 ![Three charts: limits at two temperatures, problems solved within a limit of tokens for two ways of reasoning, and JSON replies with the right form, category and number of words](figure.png)
 
 ## What came out
 
-- **Top-p makes a high temperature usable, top-k hardly does.** At temperature 1.5 Qwen2.5 1.5B solves 2% of word problems. With top-p 0.9 it
-  solves 60%, which is within noise of its result at 0.7. With top-k 40 it stays at 11%.
+- **Top-p makes a high temperature usable, top-k hardly does.** At temperature 1.5 Qwen2.5 1.5B in Ollama solves 2% of word problems. With top-p
+  0.9 it solves 60%, which is within noise of its result at 0.7. With top-k 40 it stays at 11%.
 - **Hidden reasoning needs room.** Qwen3 1.7B solves 85% of 60 word problems when it may reason first, and 58% with steps written in the reply.
   But within 256 tokens the order is reversed: 35% against 58%.
 - **A schema gives the form, not the truth.** With a schema every reply of Qwen2.5 0.5B is valid JSON with the two asked fields, instead of 1%
-  when the form is only described. The number of words in it is right in 7% of replies.
+  when the form is only described. The number of words in it is right in 7% of replies, and the category and the number together in 6%.
 - **The same seed does not always give the same text.** Asked again in the same way, 100 replies of 100 are identical. Asked four at a time, 57
   are.
 
@@ -116,5 +116,4 @@ for in the schema.
 ## Code
 
 [`src/promptlab/sampling.py`](../../src/promptlab/sampling.py) computes the limits, checks the JSON and holds the plans,
-[`src/promptlab/gather.py`](../../src/promptlab/gather.py) asks and saves. `python labs/05_sampling/run.py` counts everything from the saved
-replies.
+[`src/promptlab/gather.py`](../../src/promptlab/gather.py) asks and saves. `python labs/05_sampling/run.py` counts everything from the saved replies.

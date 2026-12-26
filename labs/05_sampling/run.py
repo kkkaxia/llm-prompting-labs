@@ -170,6 +170,7 @@ def forms(model: str) -> dict:
             "fits the schema": stats.interval(share(form, lambda row, value: sampling.fits(value))).as_dict(),
             "right category": stats.interval(share(form, category)).as_dict(),
             "right number of words": stats.interval(share(form, words)).as_dict(),
+            "both right": stats.interval(share(form, lambda *pair: category(*pair) and words(*pair))).as_dict(),
         }
     result["schema against the prompt, right category"] = gap(
         share("schema", category), share("asked in the prompt", category)
@@ -257,7 +258,7 @@ def draw_forms(ax, found: dict) -> None:
 
 TITLE = (
     "Top-p repairs a high temperature, reasoning needs room, a schema forces only the form",
-    "Left: Qwen2.5 1.5B, 95% intervals. Middle: Qwen3 1.7B. Right: Qwen2.5 0.5B, voice commands described in JSON.",
+    "Ollama. Left: Qwen2.5 1.5B, 95% intervals. Middle: Qwen3 1.7B. Right: Qwen2.5 0.5B, commands in JSON.",
 )
 
 if __name__ == "__main__":
