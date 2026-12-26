@@ -29,6 +29,15 @@ def test_an_endless_loop_is_stopped():
     assert time.monotonic() - start < 5
 
 
+def test_an_endless_call_does_not_spoil_the_others():
+    code = "def f(x):\n    while x == 2:\n        pass\n    return x"
+    assert sandbox.run(code, "f", [[1], [2], [3]], seconds=1) == [
+        ("value", 1),
+        ("error", "no result after 1 seconds"),
+        ("value", 3),
+    ]
+
+
 @pytest.mark.parametrize(
     ("code", "reason"),
     [

@@ -1,7 +1,7 @@
 {
 "11_write": [
 {"task": "ranges", "repeat": 0, "shown": 2, "hidden": 3},
-{"task": "working_day", "repeat": 0, "shown": 3, "hidden": 4},
+{"task": "working_day", "repeat": 0, "shown": 3, "hidden": 3},
 {"task": "seconds", "repeat": 0, "shown": 2, "hidden": 5},
 {"task": "duration", "repeat": 0, "shown": 1, "hidden": 3},
 {"task": "price", "repeat": 0, "shown": 2, "hidden": 2},

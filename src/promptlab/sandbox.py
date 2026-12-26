@@ -13,6 +13,7 @@ import subprocess
 import sys
 import tempfile
 from collections.abc import Sequence
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 SECONDS = 5  # of processor time, so a busy computer does not turn a right function into a failed one
@@ -94,7 +95,10 @@ def without_calls(code: str) -> str:
 
 
 def run(code: str, function: str, calls: Sequence[Sequence], seconds: int = SECONDS) -> list[tuple[str, object]]:
-    """Results of the calls as ("value", result) or ("error", text). JSON makes tuples into lists."""
+    """Results of the calls as ("value", result) or ("error", text). JSON makes tuples into lists.
+
+    When the time runs out, every call gets a process of its own, so one endless call does not spoil the others.
+    """
     try:
         check(code, function)
     except Refused as error:
@@ -109,9 +113,15 @@ def run(code: str, function: str, calls: Sequence[Sequence], seconds: int = SECO
                 input=job, capture_output=True, text=True, encoding="utf-8", timeout=seconds * PATIENCE, cwd=empty,
                 env={"PYTHONHASHSEED": "0", "PYTHONIOENCODING": "utf-8"},
             )  # fmt: skip
+            printed = done.stdout
         except subprocess.TimeoutExpired:
-            return [("error", f"no result after {seconds} seconds")] * len(calls)
-    _, mark, text = done.stdout.rpartition("<results>")
+            printed = ""
+    _, mark, text = printed.rpartition("<results>")
+    if not mark and len(calls) > 1:
+        with ThreadPoolExecutor(4) as pool:
+            return [
+                found for one in pool.map(lambda call: run(code, function, [call], seconds), calls) for found in one
+            ]
     if not mark:
         return [("error", f"no result after {seconds} seconds")] * len(calls)
     return [(kind, value) for kind, value in json.loads(text)]
