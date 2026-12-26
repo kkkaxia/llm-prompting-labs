@@ -10,7 +10,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), ver
 - Lab 6: a vote of several replies, and the questions where it repeats a mistake.
 - Lab 7: from a question to SQL, with queries repaired after a message from the database.
 - Lab 8: a series of drawings in one style, slides from a text, five pictures by FLUX.1 schnell.
-- Lab 9: prompts found by DSPy against random examples and a prompt written by hand.
+- Lab 9: prompts found by DSPy against random examples and against a plain instruction with one random example of each category.
 - Labs 10 to 12: three Streamlit applications (a study assistant, a code assistant, a batch of reviews), each with measured parts.
 - `python -m promptlab collect` asks Ollama for the replies of the new labs, can stop after some minutes and goes on from there.
 - Optional packages `apps` and `optimizer`.

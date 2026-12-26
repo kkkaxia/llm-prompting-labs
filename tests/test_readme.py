@@ -277,10 +277,10 @@ def test_verdicts_about_the_optimizer():
     found, optimised = RESULTS["9"], ("random search", "MIPROv2")
     verdicts = {name: verdict(gap) for name, gap in found["differences"].items()}
     assert verdicts["8 random examples against DSPy, no examples"] == "clear"
-    assert verdicts["by hand, 8 examples against 8 random examples"] == "clear"
+    assert verdicts["plain, 1 example of each against 8 random examples"] == "clear"
     for name in optimised:
-        assert verdicts[f"{name} against by hand, 8 examples"] == "noise"
-        assert found["differences"][f"{name} against by hand, 8 examples"]["value"] < 0
+        assert verdicts[f"{name} against plain, 1 example of each"] == "noise"
+        assert found["differences"][f"{name} against plain, 1 example of each"]["value"] < 0
         gains = found["by division, against 8 random examples"][name]
         assert gains["smallest"] < 0 < gains["largest"]
     places = [search["place on test"] for search in found["tried"]["searches"].values()]

@@ -113,7 +113,7 @@ def sampling(ax, results: dict) -> None:
         ("top-p 0.9", "1.5, top-p 0.9", kz.SERIES[0]),
     ]
     bars(ax, [(label, results["limits"][name]["right"]["value"], color) for label, name, color in rows])
-    ax.set_title("word problems solved at temperature 1.5", loc="left", fontsize=14, color=kz.MUTED)
+    ax.set_title("Qwen2.5 1.5B in Ollama: problems solved at 1.5", loc="left", fontsize=14, color=kz.MUTED)
     ax.figure.subplots_adjust(left=0.2, right=0.97, top=0.88, bottom=0.04)
 
 
@@ -154,10 +154,10 @@ def database(ax, results: dict) -> None:
 
 def optimizer(ax, results: dict) -> None:
     rows = [
-        ("no examples", "by hand", kz.QUIET),
-        ("8 random\nexamples", "8 random examples", kz.QUIET),
+        ("plain, no\nexamples", "plain instruction", kz.QUIET),
+        ("DSPy, 8 random\nexamples", "8 random examples", kz.QUIET),
         ("DSPy\nMIPROv2", "MIPROv2", kz.SERIES[1]),
-        ("8 examples\nby hand", "by hand, 8 examples", kz.SERIES[0]),
+        ("plain, 1 random\nof each category", "plain, 1 example of each", kz.SERIES[0]),
     ]
     bars(ax, [(label, results["families"][name]["right"]["value"], color) for label, name, color in rows])
     ax.set_title("Polish commands sorted right", loc="left", fontsize=14, color=kz.MUTED)

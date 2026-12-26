@@ -15,8 +15,9 @@ difference. Asked to work in steps, a small model solves 39% of word problems in
 applications.
 
 All numbers come from open models with 0.5 to 8 billion parameters, run on one computer (Apple M5, 32 GB of memory). None of the measured replies
-comes from a cloud model. Five pictures in lab 8 were drawn in the cloud by FLUX.1 schnell. The Groq client is tested on prepared replies. The
-versions and licences of the seven models are listed in [`answers/README.md`](answers/README.md). Built with Llama.
+comes from a cloud model. Five pictures in lab 8 were drawn in the cloud by FLUX.1 schnell, and the shares of colours counted on one of them are
+the only measurement of what a cloud model made. The Groq client is tested on prepared replies. The versions and licences of the seven models are
+listed in [`answers/README.md`](answers/README.md). Built with Llama.
 
 [Labs](#labs) | [Temperature](#one-question-ten-replies) | [Ways of asking](#steps-or-examples) | [Schemas](#a-schema-forces-the-form) | [Applications](#applications) | [Run it](#run-it) | [Structure](#structure)
 
@@ -32,20 +33,20 @@ versions and licences of the seven models are listed in [`answers/README.md`](an
 <td><a href="labs/04_prompts/README.md"><img src="docs/cards/04_prompts.jpg" alt="Word problems solved when answering at once and step by step: Qwen 1.5B 14% and 58%, Qwen 0.5B 6% and 39%" width="100%"></a><br><b><a href="labs/04_prompts/README.md">4. Ways of asking</a></b><br>Working in steps helps both models with word problems. Examples help only the smaller one, and only with commands.</td>
 </tr>
 <tr>
-<td><a href="labs/05_sampling/README.md"><img src="docs/cards/05_sampling.jpg" alt="Word problems solved at temperature 1.5: 2% without a limit, 11% with top-k 40, 60% with top-p 0.9" width="100%"></a><br><b><a href="labs/05_sampling/README.md">5. Other settings</a></b><br>Top-p 0.9 repairs a high temperature: 60% of word problems solved instead of 2%. Hidden reasoning solves more than written steps, but loses when the reply has to be short.</td>
+<td><a href="labs/05_sampling/README.md"><img src="docs/cards/05_sampling.jpg" alt="Word problems solved by Qwen2.5 1.5B in Ollama at temperature 1.5: 2% without a limit, 11% with top-k 40, 60% with top-p 0.9" width="100%"></a><br><b><a href="labs/05_sampling/README.md">5. Other settings</a></b><br>Top-p 0.9 repairs a high temperature for Qwen2.5 1.5B in Ollama: 60% of word problems solved instead of 2%. Hidden reasoning solves more than written steps, but loses when the reply has to be short.</td>
 <td><a href="labs/06_voting/README.md"><img src="docs/cards/06_voting.jpg" alt="Word problems solved by one reply of Qwen 61% and by a vote of five 76%, trap problems 46% and 59%" width="100%"></a><br><b><a href="labs/06_voting/README.md">6. Voting</a></b><br>The most frequent of five replies is right in 76% of word problems, one reply in 61%. When the wrong replies agree, as in some trap problems, the vote repeats the mistake.</td>
 </tr>
 <tr>
 <td><a href="labs/07_text_to_sql/README.md"><img src="docs/cards/07_text_to_sql.jpg" alt="Refused queries repaired by Llama 3.1 8B: told that it failed 22%, asked again 22%, shown the message 37%" width="100%"></a><br><b><a href="labs/07_text_to_sql/README.md">7. Questions to SQL</a></b><br>56% and 66% of first queries are right for two models. The message of the database helps the larger one to repair a refused query. Queries that run and are wrong give no message.</td>
-<td><a href="labs/08_images_and_slides/README.md"><img src="docs/cards/08_images_and_slides.jpg" alt="The same four drawings twice: with the style in words every navy and orange is different, with colour codes all are the same" width="100%"></a><br><b><a href="labs/08_images_and_slides/README.md">8. Pictures and slides</a></b><br>Colour codes and one example in the prompt cut a series of drawings from 18 colours to 3. Most drawings still have wrong parts. Slides made from a text keep all rules in 80% of cases.</td>
+<td><a href="labs/08_images_and_slides/README.md"><img src="docs/cards/08_images_and_slides.jpg" alt="The same four drawings twice: with the style in words every navy and orange is different, with colour codes all are the same" width="100%"></a><br><b><a href="labs/08_images_and_slides/README.md">8. Pictures and slides</a></b><br>Colour codes and one example in the prompt cut a series of drawings from 18 colours to 3. Most drawings still have wrong parts. In slides that Llama 3.1 8B makes from a text the form and the numbers are right in 80% of cases, but invented sentences are not caught.</td>
 </tr>
 <tr>
-<td><a href="labs/09_prompt_optimizer/README.md"><img src="docs/cards/09_prompt_optimizer.jpg" alt="Polish commands sorted right: no examples 32%, 8 random examples 54%, DSPy MIPROv2 60%, 8 examples by hand 62%" width="100%"></a><br><b><a href="labs/09_prompt_optimizer/README.md">9. A prompt optimizer</a></b><br>DSPy looks for a better prompt by itself. Eight random examples already give most of the gain, and no search beats eight examples chosen by hand.</td>
+<td><a href="labs/09_prompt_optimizer/README.md"><img src="docs/cards/09_prompt_optimizer.jpg" alt="Polish commands sorted right: no examples 32%, DSPy with 8 random examples 54%, DSPy MIPROv2 60%, plain instruction with one random example of each category 62%" width="100%"></a><br><b><a href="labs/09_prompt_optimizer/README.md">9. A prompt optimizer</a></b><br>DSPy looks for a better prompt by itself. Eight random examples already give most of the gain, and no search beats a plain instruction with one random example of each category.</td>
 <td><a href="labs/10_study_assistant/README.md"><img src="docs/cards/10_study_assistant.jpg" alt="Right answers from the notes: 100% with a search and the words of the notes, 39% with other words, 85% when all notes are sent" width="100%"></a><br><b><a href="labs/10_study_assistant/README.md">10. A study assistant</a></b><br>An application that answers from course notes. A simple search fails when the question uses other words: 39% right instead of 100%.</td>
 </tr>
 <tr>
-<td><a href="labs/11_code_assistant/README.md"><img src="docs/cards/11_code_assistant.jpg" alt="Of 72 functions by Llama 3.1 8B 29 pass the three shown tests, and only some of these also the hidden ones" width="100%"></a><br><b><a href="labs/11_code_assistant/README.md">11. A code assistant</a></b><br>28% of the functions pass all tests. Reading code, the model reports a mistake about as often where there is none, so the application runs tests.</td>
-<td><a href="labs/12_review_pipeline/README.md"><img src="docs/cards/12_review_pipeline.jpg" alt="Average error when counting negative reviews in lists of 10 to 60: the model alone is wrong by 4.8 at 60, the program by 1.0" width="100%"></a><br><b><a href="labs/12_review_pipeline/README.md">12. A batch of reviews</a></b><br>A model sorts, a program counts, a person looks at the doubtful cases. Asked to count 60 reviews itself, the model is wrong by 4.8 on average.</td>
+<td><a href="labs/11_code_assistant/README.md"><img src="docs/cards/11_code_assistant.jpg" alt="Of 72 functions by Llama 3.1 8B 29 pass the three shown tests, and 20 of these also the hidden ones" width="100%"></a><br><b><a href="labs/11_code_assistant/README.md">11. A code assistant</a></b><br>28% of the functions pass all tests. Reading code, the model reports a mistake about as often where there is none, so the application runs tests.</td>
+<td><a href="labs/12_review_pipeline/README.md"><img src="docs/cards/12_review_pipeline.jpg" alt="Average error when counting negative reviews in lists of 10 to 60: the model alone is wrong by 4.1 at 60, the program by 1.4" width="100%"></a><br><b><a href="labs/12_review_pipeline/README.md">12. A batch of reviews</a></b><br>A model sorts, a program counts, a person looks at the doubtful cases. Asked to count 60 reviews itself, the model is wrong by 4.1 on average.</td>
 </tr>
 </table>
 
@@ -54,8 +55,9 @@ versions and licences of the seven models are listed in [`answers/README.md`](an
 <img src="docs/temperature.gif" alt="Animation: one word problem asked ten times at temperatures 0, 0.7 and 1.5. On all 40 problems the replies agree in 99%, 33% and 0% of pairs, and 55%, 42% and 0% of them are right" width="100%">
 
 The question is the first one of the test part, and every line is the end of a saved reply. The replies appear at a speed for reading, not at the
-speed of the model. At 1.5 the text falls apart; boxes stand for characters that the font does not have. With the limits that Ollama adds by
-itself (top-k 40, top-p 0.9) the same temperature gives 21% of right answers instead of none.
+speed of the model. At 1.5 the text falls apart; boxes stand for characters that the font does not have. With top-k 40 and top-p 0.9, the limits
+that Ollama adds by itself, the same temperature gives 21% of right answers instead of none. This was measured in transformers, where the
+temperature is applied before the limits. Ollama applies top-p first, and [lab 5](labs/05_sampling/README.md) shows what that changes.
 
 Does it depend on the model? For sorting commands it does: going from 0 to 0.7 costs the smaller Qwen 10 points more than the larger one (95%
 interval 4 to 17). For word problems the gap between the two, 13 points, is within noise. At 1.5 the larger one falls there as well, from 60% to
@@ -82,15 +84,17 @@ of gpt-oss-120b. For the larger model both ways cost about the same.
 
 Ollama can force the form of a reply with a JSON schema. Three labs compare this with a form that is only described in the prompt:
 
-| Task | Proper form: described | schema | All of it right: described | schema |
+| Task | Right form: described | schema | Checked content right too: described | schema |
 |---|---:|---:|---:|---:|
-| Number of words in a command, Qwen2.5 0.5B | 1% | 100% | 0% | 7% |
+| Category and number of words of a command, Qwen2.5 0.5B | 1% | 100% | 0% | 6% |
 | Three fields about a review, Gemma 3 1B | 0% | 100% | 0% | 7% |
 | Three fields about a review, Llama 3.1 8B | 100% | 100% | 76% | 76% |
 | Five slides from a text, Llama 3.1 8B | 75% | 100% | 55% | 80% |
+| Five slides from a text, Gemma 3 1B | 88% | 100% | 50% | 38% |
 
-With a schema a program can always read the reply. Whether the reply is true has to be checked in another way: against labels, against the source
-text, or by a person.
+The content is checked against labels and by counting, on the slides only by the numbers of the text. For Gemma's slides the schema gives a lower
+result, but the difference is within noise. With a schema a program can always read the reply. Whether the reply is true has to be checked in
+another way: against labels, against the source text, or by a person.
 
 ## Applications
 

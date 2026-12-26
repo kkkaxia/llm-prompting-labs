@@ -17,8 +17,8 @@ Dwanaście laboratoriów prowadzi od temperatury do trzech małych aplikacji.
 
 Wszystkie liczby pochodzą z otwartych modeli, które mają od 0,5 do 8 miliardów parametrów i działały na jednym komputerze (Apple M5, 32 GB
 pamięci). Żadna z mierzonych odpowiedzi nie pochodzi z modelu w chmurze. W chmurze powstało pięć obrazków do laboratorium 8, narysował je FLUX.1
-schnell. Klient Groq jest sprawdzony na przygotowanych odpowiedziach. Wersje i licencje siedmiu modeli podaje
-[`answers/README.md`](answers/README.md). Built with Llama.
+schnell, a udziały kolorów policzone na jednym z nich to jedyny pomiar pracy modelu w chmurze. Klient Groq jest sprawdzony na przygotowanych
+odpowiedziach. Wersje i licencje siedmiu modeli podaje [`answers/README.md`](answers/README.md). Built with Llama.
 
 [Laboratoria](#laboratoria) | [Temperatura](#jedno-pytanie-dziesięć-odpowiedzi) | [Sposoby pytania](#kroki-czy-przykłady) | [Schematy](#schemat-wymusza-formę) | [Aplikacje](#aplikacje) | [Uruchomienie](#uruchomienie) | [Struktura](#struktura)
 
@@ -36,20 +36,20 @@ Opisy laboratoriów są po angielsku.
 <td><a href="labs/04_prompts/README.md"><img src="docs/cards/04_prompts.jpg" alt="Rozwiązane zadania tekstowe przy odpowiedzi od razu i krok po kroku: Qwen 1.5B 14% i 58%, Qwen 0.5B 6% i 39%" width="100%"></a><br><b><a href="labs/04_prompts/README.md">4. Sposoby pytania</a></b><br>Praca krok po kroku pomaga obu modelom w zadaniach tekstowych. Przykłady pomagają tylko mniejszemu i tylko przy poleceniach.</td>
 </tr>
 <tr>
-<td><a href="labs/05_sampling/README.md"><img src="docs/cards/05_sampling.jpg" alt="Zadania rozwiązane przy temperaturze 1,5: 2% bez ograniczenia, 11% z top-k 40, 60% z top-p 0,9" width="100%"></a><br><b><a href="labs/05_sampling/README.md">5. Inne ustawienia</a></b><br>Top-p 0,9 naprawia wysoką temperaturę: model rozwiązuje 60% zadań tekstowych zamiast 2%. Ukryte rozumowanie daje więcej dobrych odpowiedzi niż wypisane kroki, ale przegrywa, gdy odpowiedź musi być krótka.</td>
+<td><a href="labs/05_sampling/README.md"><img src="docs/cards/05_sampling.jpg" alt="Zadania rozwiązane przez Qwen2.5 1.5B w Ollamie przy temperaturze 1,5: 2% bez ograniczenia, 11% z top-k 40, 60% z top-p 0,9" width="100%"></a><br><b><a href="labs/05_sampling/README.md">5. Inne ustawienia</a></b><br>Top-p 0,9 naprawia wysoką temperaturę: Qwen2.5 1.5B w Ollamie rozwiązuje 60% zadań tekstowych zamiast 2%. Ukryte rozumowanie daje więcej dobrych odpowiedzi niż wypisane kroki, ale przegrywa, gdy odpowiedź musi być krótka.</td>
 <td><a href="labs/06_voting/README.md"><img src="docs/cards/06_voting.jpg" alt="Zadania tekstowe rozwiązane przez jedną odpowiedź Qwena 61% i przez głosowanie pięciu 76%, zadania podchwytliwe 46% i 59%" width="100%"></a><br><b><a href="labs/06_voting/README.md">6. Głosowanie</a></b><br>Najczęstsza z pięciu odpowiedzi jest dobra w 76% zadań tekstowych, pojedyncza w 61%. Gdy złe odpowiedzi są zgodne, jak w części zadań podchwytliwych, głosowanie powtarza błąd.</td>
 </tr>
 <tr>
 <td><a href="labs/07_text_to_sql/README.md"><img src="docs/cards/07_text_to_sql.jpg" alt="Odrzucone zapytania naprawione przez Llamę 3.1 8B: po informacji o błędzie 22%, po ponownym pytaniu 22%, po pokazaniu komunikatu 37%" width="100%"></a><br><b><a href="labs/07_text_to_sql/README.md">7. Od pytania do SQL</a></b><br>Pierwsze zapytanie jest dobre w 56% i 66% przypadków u dwóch modeli. Komunikat bazy pomaga większemu naprawić odrzucone zapytanie. Zapytanie, które działa i jest złe, komunikatu nie daje.</td>
-<td><a href="labs/08_images_and_slides/README.md"><img src="docs/cards/08_images_and_slides.jpg" alt="Te same cztery rysunki dwa razy: przy stylu opisanym słowami każdy granat i pomarańcz jest inny, przy kodach kolorów wszystkie są takie same" width="100%"></a><br><b><a href="labs/08_images_and_slides/README.md">8. Obrazki i slajdy</a></b><br>Kody kolorów i jeden przykład w prompcie zmniejszają liczbę kolorów w serii rysunków z 18 do 3. Większość rysunków nadal ma złe elementy. Slajdy zrobione z tekstu spełniają wszystkie reguły w 80% przypadków.</td>
+<td><a href="labs/08_images_and_slides/README.md"><img src="docs/cards/08_images_and_slides.jpg" alt="Te same cztery rysunki dwa razy: przy stylu opisanym słowami każdy granat i pomarańcz jest inny, przy kodach kolorów wszystkie są takie same" width="100%"></a><br><b><a href="labs/08_images_and_slides/README.md">8. Obrazki i slajdy</a></b><br>Kody kolorów i jeden przykład w prompcie zmniejszają liczbę kolorów w serii rysunków z 18 do 3. Większość rysunków nadal ma złe elementy. W slajdach, które Llama 3.1 8B robi z tekstu, forma i liczby zgadzają się w 80% przypadków, ale zmyślonych zdań sprawdzanie nie wykrywa.</td>
 </tr>
 <tr>
-<td><a href="labs/09_prompt_optimizer/README.md"><img src="docs/cards/09_prompt_optimizer.jpg" alt="Dobrze posortowane polskie polecenia: bez przykładów 32%, 8 losowych przykładów 54%, DSPy MIPROv2 60%, 8 przykładów wybranych ręcznie 62%" width="100%"></a><br><b><a href="labs/09_prompt_optimizer/README.md">9. Optymalizator promptów</a></b><br>DSPy sam szuka lepszego promptu. Większość zysku daje już osiem losowych przykładów, a żadne wyszukiwanie nie wygrywa z ośmioma przykładami wybranymi ręcznie.</td>
+<td><a href="labs/09_prompt_optimizer/README.md"><img src="docs/cards/09_prompt_optimizer.jpg" alt="Dobrze posortowane polskie polecenia: bez przykładów 32%, DSPy z 8 losowymi przykładami 54%, DSPy MIPROv2 60%, zwykła instrukcja z jednym losowym przykładem każdej kategorii 62%" width="100%"></a><br><b><a href="labs/09_prompt_optimizer/README.md">9. Optymalizator promptów</a></b><br>DSPy sam szuka lepszego promptu. Większość zysku daje już osiem losowych przykładów, a żadne wyszukiwanie nie wygrywa ze zwykłą instrukcją, do której dodano po jednym losowym przykładzie każdej kategorii.</td>
 <td><a href="labs/10_study_assistant/README.md"><img src="docs/cards/10_study_assistant.jpg" alt="Dobre odpowiedzi z notatek: 100% z wyszukiwaniem i słowami z notatek, 39% przy innych słowach, 85% po wysłaniu wszystkich notatek" width="100%"></a><br><b><a href="labs/10_study_assistant/README.md">10. Asystent do nauki</a></b><br>Aplikacja, która odpowiada z notatek do przedmiotu. Proste wyszukiwanie zawodzi, gdy pytanie używa innych słów: 39% dobrych odpowiedzi zamiast 100%.</td>
 </tr>
 <tr>
-<td><a href="labs/11_code_assistant/README.md"><img src="docs/cards/11_code_assistant.jpg" alt="Z 72 funkcji napisanych przez Llamę 3.1 8B 29 przechodzi trzy pokazane testy, a tylko część z nich także ukryte" width="100%"></a><br><b><a href="labs/11_code_assistant/README.md">11. Asystent programisty</a></b><br>Wszystkie testy przechodzi 28% funkcji. Czytając kod, model zgłasza błąd prawie tak samo często tam, gdzie go nie ma, dlatego aplikacja uruchamia testy.</td>
-<td><a href="labs/12_review_pipeline/README.md"><img src="docs/cards/12_review_pipeline.jpg" alt="Średni błąd przy liczeniu negatywnych opinii na listach od 10 do 60: przy 60 model sam myli się o 4,8, program o 1,0" width="100%"></a><br><b><a href="labs/12_review_pipeline/README.md">12. Opinie w jednym przebiegu</a></b><br>Model sortuje, program liczy, a człowiek ogląda wątpliwe przypadki. Gdy model sam liczy 60 opinii, myli się średnio o 4,8.</td>
+<td><a href="labs/11_code_assistant/README.md"><img src="docs/cards/11_code_assistant.jpg" alt="Z 72 funkcji napisanych przez Llamę 3.1 8B 29 przechodzi trzy pokazane testy, a 20 z nich także ukryte" width="100%"></a><br><b><a href="labs/11_code_assistant/README.md">11. Asystent programisty</a></b><br>Wszystkie testy przechodzi 28% funkcji. Czytając kod, model zgłasza błąd prawie tak samo często tam, gdzie go nie ma, dlatego aplikacja uruchamia testy.</td>
+<td><a href="labs/12_review_pipeline/README.md"><img src="docs/cards/12_review_pipeline.jpg" alt="Średni błąd przy liczeniu negatywnych opinii na listach od 10 do 60: przy 60 model sam myli się o 4,1, program o 1,4" width="100%"></a><br><b><a href="labs/12_review_pipeline/README.md">12. Opinie w jednym przebiegu</a></b><br>Model sortuje, program liczy, a człowiek ogląda wątpliwe przypadki. Gdy model sam liczy 60 opinii, myli się średnio o 4,1.</td>
 </tr>
 </table>
 
@@ -58,8 +58,9 @@ Opisy laboratoriów są po angielsku.
 <img src="docs/temperature.gif" alt="Animacja: jedno zadanie tekstowe zadane dziesięć razy przy temperaturze 0, 0,7 i 1,5. We wszystkich 40 zadaniach zgadza się 99%, 33% i 0% par odpowiedzi, a dobrych jest 55%, 42% i 0%" width="100%">
 
 Pytanie jest pierwsze w części testowej, a każda linia to koniec zapisanej odpowiedzi. Odpowiedzi pojawiają się w tempie czytania, a nie w tempie
-modelu. Przy 1,5 tekst się rozpada, a kwadraciki to znaki, których nie ma w użytym kroju pisma. Z ograniczeniami, które Ollama dodaje sama (top-k
-40, top-p 0,9), ta sama temperatura daje 21% dobrych odpowiedzi zamiast zera.
+modelu. Przy 1,5 tekst się rozpada, a kwadraciki to znaki, których nie ma w użytym kroju pisma. Z ograniczeniami top-k 40 i top-p 0,9, które
+Ollama dodaje sama, ta sama temperatura daje 21% dobrych odpowiedzi zamiast zera. Zmierzono to w transformers, gdzie temperatura działa przed
+ograniczeniami. Ollama stosuje top-p najpierw, a [laboratorium 5](labs/05_sampling/README.md) pokazuje, co to zmienia.
 
 Czy to zależy od modelu? W sortowaniu poleceń tak: przejście z 0 na 0,7 kosztuje mniejszego Qwena o 10 punktów więcej niż większego
 (95-procentowy przedział od 4 do 17). W zadaniach tekstowych różnica między nimi, 13 punktów, mieści się w szumie. Przy 1,5 spada tam także
@@ -86,15 +87,17 @@ gpt-oss-120b. U większego oba sposoby kosztują prawie tyle samo.
 
 Ollama potrafi wymusić formę odpowiedzi schematem JSON. Trzy laboratoria porównują to z formą, która jest tylko opisana w prompcie:
 
-| Zadanie | Dobra forma: opis | schemat | Wszystko dobrze: opis | schemat |
+| Zadanie | Dobra forma: opis | schemat | Dobra też sprawdzana treść: opis | schemat |
 |---|---:|---:|---:|---:|
-| Liczba słów w poleceniu, Qwen2.5 0.5B | 1% | 100% | 0% | 7% |
+| Kategoria i liczba słów polecenia, Qwen2.5 0.5B | 1% | 100% | 0% | 6% |
 | Trzy pola o opinii, Gemma 3 1B | 0% | 100% | 0% | 7% |
 | Trzy pola o opinii, Llama 3.1 8B | 100% | 100% | 76% | 76% |
 | Pięć slajdów z tekstu, Llama 3.1 8B | 75% | 100% | 55% | 80% |
+| Pięć slajdów z tekstu, Gemma 3 1B | 88% | 100% | 50% | 38% |
 
-Dzięki schematowi program zawsze potrafi odczytać odpowiedź. To, czy jest prawdziwa, trzeba sprawdzić inaczej: z etykietami, z tekstem źródłowym
-albo z pomocą człowieka.
+Treść jest sprawdzana z etykietami i przez liczenie, a na slajdach tylko według liczb z tekstu. Slajdy Gemmy ze schematem mają niższy wynik, ale
+różnica mieści się w szumie. Dzięki schematowi program zawsze potrafi odczytać odpowiedź. To, czy jest prawdziwa, trzeba sprawdzić inaczej: z
+etykietami, z tekstem źródłowym albo z pomocą człowieka.
 
 ## Aplikacje
 
