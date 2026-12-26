@@ -12,12 +12,12 @@ from pathlib import Path
 
 import pytest
 
-from promptlab import collect, prompts, report
+from promptlab import collect, optimizer, prompts, report, sampling
 from promptlab.local import WEIGHTS
 
 ROOT = Path(__file__).parents[1]
 TEXTS = Path(__file__).parent / "texts"
-RESULTS = {str(i): report.load(path.parent) for i, path in enumerate(sorted(ROOT.glob("labs/*/results.json")), 1)}
+RESULTS = {str(int(path.parent.name[:2])): report.load(path.parent) for path in ROOT.glob("labs/*/results.json")}
 RESULTS["plan"] = {name: len(list(plan())) for name, plan in collect.PLANS.items()}
 HEAT, MODELS, TOKENS, WAYS = (RESULTS[number] for number in "1234")
 SMALL, LARGE, BIELIK = "qwen-0.5b", "qwen-1.5b", "bielik-1.5b"
@@ -32,6 +32,8 @@ PAGES = {
     "labs/02_models/README.md": "lab2.txt",
     "labs/03_tokens/README.md": "lab3.txt",
     "labs/04_prompts/README.md": "lab4.txt",
+    "labs/05_sampling/README.md": "lab5.txt",
+    "labs/09_prompt_optimizer/README.md": "lab9.txt",
 }
 CONSTANTS = json.loads((TEXTS / "constants.json").read_text(encoding="utf-8"))
 NUMBER = re.compile(r"\d(?:[\d.,]*\d)?")
@@ -219,6 +221,43 @@ def test_verdicts_about_ways_of_asking():
     assert [WAYS["choice"][name]["chosen"] for name in SETS] == ["steps"] + ["examples and steps"] * 2
     repeated = WAYS["again on a processor"]
     assert [verdict(repeated[name]["difference"]) for name in SETS[:2]] == ["clear", "edge"]
+
+
+def test_verdicts_about_sampling():
+    limits, reasoning, forms = (RESULTS["5"][name] for name in ("limits", "reasoning", "JSON"))
+    assert [verdict(limits[f"0.7, {name}"]["against no limit"]) for name in ("top-p 0.9", "top-k 40")] == ["noise"] * 2
+    assert verdict(limits["1.5, top-p 0.9"]["against 0.7"]) == "noise"
+    assert {verdict(limits[f"1.5, {name}"]["against no limit"]) for name in ("top-p 0.9", "top-k 40")} == {"clear"}
+    assert verdict(reasoning["hidden reasoning against steps"]) == "clear"
+    assert verdict(reasoning["budget"]["256"]["hidden reasoning against steps"]) == "clear"
+    schema = "schema against the prompt, right category"
+    assert verdict(forms["qwen2.5:0.5b"][schema]) == "clear"
+    assert forms["qwen2.5:1.5b"][schema]["within noise"]
+    for found in forms.values():
+        constant = found["always the most common number of words"]
+        assert all(found[form]["right number of words"]["high"] < constant for form in sampling.FORMS)
+
+
+def test_verdicts_about_the_optimizer():
+    found, optimised = RESULTS["9"], ("random search", "MIPROv2")
+    verdicts = {name: verdict(gap) for name, gap in found["differences"].items()}
+    assert verdicts["8 random examples against DSPy, no examples"] == "clear"
+    assert verdicts["by hand, 8 examples against 8 random examples"] == "clear"
+    for name in optimised:
+        assert verdicts[f"{name} against by hand, 8 examples"] == "noise"
+        assert found["differences"][f"{name} against by hand, 8 examples"]["value"] < 0
+        gains = found["by division, against 8 random examples"][name]
+        assert gains["smallest"] < 0 < gains["largest"]
+    places = [search["place on test"] for search in found["tried"]["searches"].values()]
+    assert (places.count(1), max(places)) == (3, 4)
+    shown = {name: count for name, count in found["categories among the examples"].items() if name[-1].isdigit()}
+    assert (min(shown.values()), max(shown.values())) == (4, 7)
+    right = {name: arm["value"] for name, arm in found["arms"].items() if name.startswith(optimised)}
+    assert min(right, key=right.get) == "MIPROv2 0"
+    chosen = {p["split"]: p["chat"][0]["content"] for p in optimizer.programs("qwen2.5:0.5b")
+              if p["chosen"] and p["optimizer"] == "MIPROv2"}  # fmt: skip
+    assert "respond with the correct category (email, lists, or news)" in chosen[0]
+    assert "Given the {dataset_description} and the module {module}, construct an instruction" in chosen[2]
 
 
 def test_versions_in_the_table_of_models_are_the_ones_that_answered():

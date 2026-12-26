@@ -106,7 +106,49 @@ def ways(ax, results: dict) -> None:
     ax.figure.subplots_adjust(left=0.04, right=0.96, top=0.88, bottom=0.11)
 
 
-CARDS = {"01_temperature": temperature, "02_models": models, "03_tokens": tokens, "04_prompts": ways}
+def sampling(ax, results: dict) -> None:
+    rows = [
+        ("no limit", "1.5, no limit", kz.QUIET),
+        ("top-k 40", "1.5, top-k 40", kz.SERIES[1]),
+        ("top-p 0.9", "1.5, top-p 0.9", kz.SERIES[0]),
+    ]
+    bars(ax, [(label, results["limits"][name]["right"]["value"], color) for label, name, color in rows])
+    ax.set_title("word problems solved at temperature 1.5", loc="left", fontsize=14, color=kz.MUTED)
+    ax.figure.subplots_adjust(left=0.2, right=0.97, top=0.88, bottom=0.04)
+
+
+def optimizer(ax, results: dict) -> None:
+    rows = [
+        ("no examples", "by hand", kz.QUIET),
+        ("8 random\nexamples", "8 random examples", kz.QUIET),
+        ("DSPy\nMIPROv2", "MIPROv2", kz.SERIES[1]),
+        ("8 examples\nby hand", "by hand, 8 examples", kz.SERIES[0]),
+    ]
+    bars(ax, [(label, results["families"][name]["right"]["value"], color) for label, name, color in rows])
+    ax.set_title("Polish commands sorted right", loc="left", fontsize=14, color=kz.MUTED)
+    ax.figure.subplots_adjust(left=0.24, right=0.97, top=0.88, bottom=0.04)
+
+
+def bars(ax, rows: list[tuple[str, float, str]]) -> None:
+    """Horizontal bars for shares, each with its percentage at the end."""
+    for place, (_, value, color) in enumerate(rows):
+        ax.barh(place, value * 100, 0.62, color=color)
+        ax.text(
+            value * 100 + 2, place, f"{report.whole(value)}%", va="center_baseline", fontsize=17, fontweight="semibold"
+        )
+    ax.set_yticks(range(len(rows)), [row[0] for row in rows], fontsize=13, color=kz.INK, va="center")
+    ax.set(xlim=(0, 130 * max(row[1] for row in rows)), ylim=(len(rows) - 0.5, -0.5), xticks=[])
+    ax.spines["bottom"].set_visible(False)
+
+
+CARDS = {
+    "01_temperature": temperature,
+    "02_models": models,
+    "03_tokens": tokens,
+    "04_prompts": ways,
+    "05_sampling": sampling,
+    "09_prompt_optimizer": optimizer,
+}
 
 
 def main() -> None:

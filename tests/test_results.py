@@ -8,7 +8,14 @@ import pytest
 from promptlab import report
 
 LABS = Path(__file__).parents[1] / "labs"
-NAMES = ["01_temperature", "02_models", "03_tokens", "04_prompts"]
+NAMES = [
+    "01_temperature",
+    "02_models",
+    "03_tokens",
+    "04_prompts",
+    "05_sampling",
+    "09_prompt_optimizer",
+]
 
 
 @pytest.mark.parametrize("lab", NAMES)

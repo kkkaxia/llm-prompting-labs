@@ -1,0 +1,5 @@
+{
+  "weights": "ollama qwen3:1.7b",
+  "revision": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "numbers": "Q4_K_M"
+}
