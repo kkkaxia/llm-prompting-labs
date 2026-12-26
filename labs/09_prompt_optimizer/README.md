@@ -1,7 +1,7 @@
 # Lab 9: does a prompt optimizer earn its place?
 
-[DSPy](https://github.com/stanfordnlp/dspy) can look for a better prompt by itself: it tries instructions and examples on labelled questions and
-keeps the best one. The search is compared here with two things that cost nothing: eight examples taken at random, and a prompt written by hand.
+[DSPy](https://github.com/stanfordnlp/dspy) can look for a better prompt by itself: it tries instructions and examples on labelled questions and keeps the
+best one. The search is compared here with two things that cost nothing: eight examples taken at random by DSPy, and the plain prompt of lab 4, which has a short instruction written by hand and one random example of every category.
 
 ![Left: right answers of six kinds of prompts on test commands. Right: score of every tried prompt during the search against its result on test commands](figure.png)
 
@@ -11,9 +11,9 @@ Qwen2.5 0.5B sorted 200 Polish voice commands into eight categories, three repli
 
 | Prompt | Right | 95% interval | Tokens in |
 |---|---:|---:|---:|
-| by hand | 32% | 26 to 37 | 77 |
+| plain instruction | 32% | 26 to 37 | 77 |
 | DSPy, no examples | 33% | 29 to 38 | 169 |
-| by hand, 8 examples | 62% | 56 to 69 | 635 |
+| plain, 1 random example of each category | 62% | 56 to 69 | 635 |
 | DSPy, 8 random examples | 54% | 50 to 59 | 513 |
 | DSPy, random search | 59% | 54 to 63 | 523 |
 | DSPy, MIPROv2 | 60% | 56 to 65 | 615 |
@@ -22,9 +22,10 @@ Qwen2.5 0.5B sorted 200 Polish voice commands into eight categories, three repli
 - **The searches add 4 and 6 points on average, and this is not settled.** Every search was done four times, each time on another half of the
   labelled commands. Compared with random examples from the same half, random search gave a result from 1 point lower to 9 points higher, and
   MIPROv2 from 8 lower to 21 higher.
-- **Neither search beats the prompt written by hand** with one example of every category: the differences of 4 and 2 points in its favour are
-  within noise. It is ahead of random examples by 8 points (3 to 13). A likely reason, not tested here: the random and the found prompts never
-  show all eight categories, only four to seven of them.
+- **Neither search beats the plain prompt** with one random example of every category: the differences of 4 and 2 points in its favour are within
+  noise. It is ahead of random examples by 8 points (3 to 13). This lead cannot be put down to the choice of examples alone, because the
+  templates differ too: one prompt is the short instruction of lab 4, the other is built by DSPy. The random and the found prompts also never
+  show all eight categories, only four to seven of them. Which of the two matters was not tested.
 
 ## How much of the lead is luck?
 

@@ -2,7 +2,7 @@
   "questions": 200,
   "temperature": 0.7,
   "families": {
-    "by hand": {
+    "plain instruction": {
       "right": {
         "value": 0.315,
         "low": 0.2633,
@@ -18,7 +18,7 @@
       },
       "tokens in": 169.285
     },
-    "by hand, 8 examples": {
+    "plain, 1 example of each": {
       "right": {
         "value": 0.6233,
         "low": 0.56,
@@ -52,12 +52,12 @@
     }
   },
   "arms": {
-    "by hand": {
+    "plain instruction": {
       "value": 0.315,
       "low": 0.2633,
       "high": 0.3667
     },
-    "by hand, 8 examples": {
+    "plain, 1 example of each": {
       "value": 0.6233,
       "low": 0.56,
       "high": 0.685
@@ -129,7 +129,7 @@
     }
   },
   "differences": {
-    "by hand, 8 examples against by hand": {
+    "plain, 1 example of each against plain instruction": {
       "value": 0.3083,
       "low": 0.2533,
       "high": 0.3633,
@@ -164,28 +164,28 @@
       "within noise": true,
       "on the edge": true
     },
-    "random search against by hand, 8 examples": {
+    "random search against plain, 1 example of each": {
       "value": -0.0375,
       "low": -0.0912,
       "high": 0.0183,
       "within noise": true,
       "on the edge": false
     },
-    "MIPROv2 against by hand, 8 examples": {
+    "MIPROv2 against plain, 1 example of each": {
       "value": -0.0212,
       "low": -0.0692,
       "high": 0.0279,
       "within noise": true,
       "on the edge": false
     },
-    "DSPy, no examples against by hand": {
+    "DSPy, no examples against plain instruction": {
       "value": 0.0183,
       "low": -0.04,
       "high": 0.0767,
       "within noise": true,
       "on the edge": false
     },
-    "by hand, 8 examples against 8 random examples": {
+    "plain, 1 example of each against 8 random examples": {
       "value": 0.0792,
       "low": 0.0308,
       "high": 0.1263,
@@ -216,8 +216,8 @@
     }
   },
   "categories among the examples": {
-    "by hand": 0,
-    "by hand, 8 examples": 8,
+    "plain instruction": 0,
+    "plain, 1 example of each": 8,
     "DSPy, no examples": 0,
     "8 random examples 0": 6,
     "random search 0": 5,
@@ -232,7 +232,7 @@
     "random search 3": 5,
     "MIPROv2 3": 6
   },
-  "one search against by hand, 8 examples": {
+  "one search against plain, 1 example of each": {
     "random search 0": {
       "value": -0.08,
       "low": -0.1467,

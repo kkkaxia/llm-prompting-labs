@@ -16,16 +16,22 @@ MODEL = "qwen2.5:0.5b"
 KNOWN = {example.id: example.answer for example in tasks.commands("test", optimizer.LANGUAGE)}
 SEARCHES = ("random search", "MIPROv2")
 EXAMPLES = "8 random examples"
-FAMILIES = ("by hand", "DSPy, no examples", "by hand, 8 examples", EXAMPLES, *SEARCHES)
+PLAIN, ONE_OF_EACH = "plain instruction", "plain, 1 example of each"
+SAVED = {"by hand": PLAIN, "by hand, 8 examples": ONE_OF_EACH}  # how these prompts are called in the saved replies
+FAMILIES = (PLAIN, "DSPy, no examples", ONE_OF_EACH, EXAMPLES, *SEARCHES)
 
 
 def right(row: dict) -> bool:
     return optimizer.read(row["text"]) == KNOWN[row["id"]]
 
 
+def replies() -> list[dict]:
+    return [row | {"arm": SAVED.get(row["arm"], row["arm"])} for row in gather.read("09_test", MODEL)]
+
+
 def tables() -> dict[str, np.ndarray]:
     """Questions x repeats for every arm. The order of the questions is the same in all of them."""
-    rows = gather.read("09_test", MODEL)
+    rows = replies()
     names = dict.fromkeys(row["arm"] for row in rows)
     return {name: evaluate.table([row for row in rows if row["arm"] == name], right) for name in names}
 
@@ -50,7 +56,9 @@ def shown() -> dict[str, int]:
     """How many of the eight categories appear among the examples in each prompt."""
     chats = optimizer.arms(MODEL)
     return {
-        name: len({optimizer.read(message["content"]) for message in chat if message["role"] == "assistant"})
+        SAVED.get(name, name): len(
+            {optimizer.read(message["content"]) for message in chat if message["role"] == "assistant"}
+        )
         for name, chat in chats.items()
     }
 
@@ -92,21 +100,21 @@ def searches() -> tuple[dict, list]:
 def main() -> None:
     found = tables()
     families = {name: family(found, name) for name in FAMILIES}
-    rows = gather.read("09_test", MODEL)
+    rows = replies()
     tokens = {}
     for name in FAMILIES:
         arms = {name, *(f"{name} {number}" for number in range(optimizer.SPLITS))}
         tokens[name] = float(np.mean([row["in"] for row in rows if row["arm"] in arms]))
     pairs = [
-        ("by hand, 8 examples", "by hand"),
+        (ONE_OF_EACH, PLAIN),
         (EXAMPLES, "DSPy, no examples"),
         ("random search", EXAMPLES),
         ("MIPROv2", EXAMPLES),
         ("MIPROv2", "random search"),
-        ("random search", "by hand, 8 examples"),
-        ("MIPROv2", "by hand, 8 examples"),
-        ("DSPy, no examples", "by hand"),
-        ("by hand, 8 examples", EXAMPLES),
+        ("random search", ONE_OF_EACH),
+        ("MIPROv2", ONE_OF_EACH),
+        ("DSPy, no examples", PLAIN),
+        (ONE_OF_EACH, EXAMPLES),
     ]
     tried, points = searches()
     results = {
@@ -123,8 +131,8 @@ def main() -> None:
         },
         "by division, against 8 random examples": divisions(found),
         "categories among the examples": shown(),
-        "one search against by hand, 8 examples": {
-            name: stats.difference(table, found["by hand, 8 examples"]).verdict()
+        f"one search against {ONE_OF_EACH}": {
+            name: stats.difference(table, found[ONE_OF_EACH]).verdict()
             for name, table in found.items()
             if name.startswith(SEARCHES)
         },
@@ -149,7 +157,9 @@ def draw(results: dict, points: list) -> None:
             one = results["arms"].get(f"{name} {number}")
             if one:
                 left.plot(one["value"] * 100, place + 0.24, "|", color=color, markersize=9)
-    left.set_yticks(range(len(names)), names, color=kz.INK)
+    labels = [name if name.startswith(("plain", "DSPy")) else f"DSPy, {name}" for name in names]
+    labels[names.index(ONE_OF_EACH)] = "plain, 1 random example\nof each category"
+    left.set_yticks(range(len(names)), labels, color=kz.INK)
     left.set(xlim=(20, 75), ylim=(len(names) - 0.4, -0.6), xlabel="right answers on test commands, %")
     left.grid(axis="x")
     kz.tag(left, "200 polish commands")

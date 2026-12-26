@@ -1,4 +1,4 @@
-"""Lab 9: prompts found by DSPy against prompts written by hand, compared on questions that no search has seen.
+"""Lab 9: prompts found by DSPy against the plain prompts of lab 4, compared on questions that no search has seen.
 
 Only `search` needs DSPy. It saves every prompt it tried as plain messages, so all of them can be asked again, compared
 and tested without DSPy.
@@ -168,13 +168,15 @@ def programs(model: str, folder: Path = collect.ANSWERS) -> list[dict]:
 
 # Comparison
 
-BY_HAND = {"by hand": "direct", "by hand, 8 examples": "examples"}
+# The plain prompts of lab 4 under the names that stand in the saved replies. The instruction was written by hand, but
+# nobody chose the eight examples: data/build.py draws one of every category at random from the training part.
+PLAIN = {"by hand": "direct", "by hand, 8 examples": "examples"}
 
 
 def arms(model: str, folder: Path = collect.ANSWERS) -> dict[str, Chat]:
     """Everything that is compared: its name and the messages with PLACE where the command goes."""
     blank, shots = tasks.Example("", "", PLACE, ""), tasks.commands("shots", LANGUAGE)
-    found = {name: prompts.build("commands", variant, blank, shots) for name, variant in BY_HAND.items()}
+    found = {name: prompts.build("commands", variant, blank, shots) for name, variant in PLAIN.items()}
     for row in programs(model, folder):
         if row["optimizer"] == "random search" and row["candidate"] == 0:
             found["DSPy, no examples"] = row["chat"]  # the same in every division
