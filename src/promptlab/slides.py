@@ -84,7 +84,7 @@ def plan(model: str, folder: Path) -> Iterable[Request]:
 def repair_plan(model: str, folder: Path) -> Iterable[Request]:
     """One more request for every deck that broke a rule, with the list of what is wrong.
 
-    Only replies with the schema are repaired. A deck that keeps all rules is not asked about again.
+    Only replies with the schema are repaired. A deck with the right form and numbers is not asked about again.
     """
     known = briefs()
     for row in gather.read("08_slides", model, folder):

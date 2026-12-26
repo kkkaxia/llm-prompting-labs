@@ -70,7 +70,7 @@ CHECKS = {
     "asked form": lambda row: bool(deck(row)) and not slides.form_errors(deck(row)),
     "no number missing": lambda row: bool(deck(row)) and not slides.missing(deck(row), BRIEFS[row["brief"]]),
     "no number invented": lambda row: bool(deck(row)) and not slides.invented(deck(row), BRIEFS[row["brief"]]),
-    "all rules": lambda row: not slides.complaints(row["text"], BRIEFS[row["brief"]]),
+    "form and numbers": lambda row: not slides.complaints(row["text"], BRIEFS[row["brief"]]),
 }
 
 
@@ -81,30 +81,30 @@ def kept(row: dict) -> float:
 
 
 def measure_slides(rows: list[dict], repairs: list[dict]) -> dict:
-    result, all_rules = {}, CHECKS["all rules"]
+    result, form_and_numbers = {}, CHECKS["form and numbers"]
     for way in slides.WAYS:
         chosen = [row for row in rows if row["way"] == way]
         result[way] = {name: groups.interval(chosen, "brief", check).as_dict() for name, check in CHECKS.items()}
         result[way]["numbers kept"] = groups.interval(chosen, "brief", kept).as_dict()
-    first = {way: groups.means([r for r in rows if r["way"] == way], "brief", all_rules) for way in slides.WAYS}
+    first = {way: groups.means([r for r in rows if r["way"] == way], "brief", form_and_numbers) for way in slides.WAYS}
     result["schema against described"] = groups.difference(first["schema"], first["described"]).verdict()
 
     # A second try may also succeed by luck. How often that happens is known from the other replies to the same text.
     schema = [row for row in rows if row["way"] == "schema"]
-    broken = {(row["brief"], row["repeat"]): row for row in schema if not all_rules(row)}
+    broken = {(row["brief"], row["repeat"]): row for row in schema if not form_and_numbers(row)}
 
     def luck(row: dict) -> float:
         others = [o for o in schema if o["brief"] == row["brief"] and o["repeat"] != row["repeat"]]
-        return float(np.mean([all_rules(other) for other in others]))
+        return float(np.mean([form_and_numbers(other) for other in others]))
 
-    after = groups.means(repairs, "brief", all_rules)
+    after = groups.means(repairs, "brief", form_and_numbers)
     asked_anew = groups.means(broken.values(), "brief", luck)
     assert broken.keys() == {(row["brief"], row["repeat"]) for row in repairs}
     result["repair"] = {
         "decks": len(repairs),
         "of": len(schema),
         "sent back unchanged": sum(row["text"] == broken[row["brief"], row["repeat"]]["text"] for row in repairs),
-        "all rules": groups.interval(repairs, "brief", all_rules).as_dict(),
+        "form and numbers": groups.interval(repairs, "brief", form_and_numbers).as_dict(),
         "another reply instead": float(np.mean(list(asked_anew.values()))),
         "repair against another reply": groups.difference(after, asked_anew).verdict(),
         "numbers kept before": float(np.mean(list(groups.means(broken.values(), "brief", kept).values()))),
@@ -112,7 +112,7 @@ def measure_slides(rows: list[dict], repairs: list[dict]) -> dict:
     }
     fixed = {(row["brief"], row["repeat"]): row for row in repairs}
     final = [fixed.get((row["brief"], row["repeat"]), row) for row in schema]
-    result["schema and one repair"] = groups.interval(final, "brief", all_rules).as_dict()
+    result["schema and one repair"] = groups.interval(final, "brief", form_and_numbers).as_dict()
     return result
 
 

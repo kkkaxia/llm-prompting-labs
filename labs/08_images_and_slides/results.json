@@ -380,7 +380,7 @@
           "low": 0.6,
           "high": 1.0
         },
-        "all rules": {
+        "form and numbers": {
           "value": 0.55,
           "low": 0.3,
           "high": 0.775
@@ -412,7 +412,7 @@
           "low": 0.8,
           "high": 1.0
         },
-        "all rules": {
+        "form and numbers": {
           "value": 0.8,
           "low": 0.6744,
           "high": 0.925
@@ -434,7 +434,7 @@
         "decks": 8,
         "of": 40,
         "sent back unchanged": 0,
-        "all rules": {
+        "form and numbers": {
           "value": 0.5,
           "low": 0.1,
           "high": 0.9
@@ -478,7 +478,7 @@
           "low": 1.0,
           "high": 1.0
         },
-        "all rules": {
+        "form and numbers": {
           "value": 0.5,
           "low": 0.25,
           "high": 0.75
@@ -510,7 +510,7 @@
           "low": 0.925,
           "high": 1.0
         },
-        "all rules": {
+        "form and numbers": {
           "value": 0.375,
           "low": 0.225,
           "high": 0.5256
@@ -532,7 +532,7 @@
         "decks": 25,
         "of": 40,
         "sent back unchanged": 10,
-        "all rules": {
+        "form and numbers": {
           "value": 0.0,
           "low": 0.0,
           "high": 0.0

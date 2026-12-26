@@ -2,11 +2,12 @@
 
 import copy
 import json
+from pathlib import Path
 
 import pytest
 from pptx import Presentation
 
-from promptlab import slides
+from promptlab import gather, slides
 
 BRIEF = {"id": "x", "title": "Ten trees", "text": "We plant 12 trees at 6:30. It costs 1500 PLN."}
 GOOD = [
@@ -90,3 +91,25 @@ def test_a_repair_shows_the_deck_and_all_complaints(tmp_path):
     assert request.name == {"brief": "garden", "repeat": 0}
     assert request.chat[-2]["content"] == reply(GOOD)
     assert "are missing: 3, 6, 11, 14, 47, 200, 820" in request.chat[-1]["content"]
+
+
+def test_the_listed_inventions_stand_on_slides_that_passed_the_check():
+    """The check compares only the form and the numbers, so these sentences went through. Found by reading."""
+    folder = Path(__file__).parents[1] / "labs" / "08_images_and_slides"
+    found = json.loads((folder / "made_up.json").read_text(encoding="utf-8"))["found"]
+    saved = {(r["brief"], r["repeat"]): r["text"] for r in gather.read("08_slides", "llama3.1") if r["way"] == "schema"}
+    briefs = slides.briefs()
+    passed = {key: text for key, text in saved.items() if not slides.complaints(text, briefs[key[0]])}
+    assert len(passed) == 32 and len({(row["brief"], row["repeat"]) for row in found}) == len(found) == 16
+    for row in found:
+        assert row["slides"] in slides.shown(slides.read(passed[row["brief"], row["repeat"]]))
+        assert row["slides"].lower() not in briefs[row["brief"]]["text"].lower()
+
+
+def test_the_attached_slides_hold_the_sentences_quoted_on_the_page():
+    folder = Path(__file__).parents[1] / "labs" / "08_images_and_slides"
+    pages = Presentation(folder / "slides.pptx").slides
+    shown = "\n".join(shape.text_frame.text for page in pages for shape in page.shapes if shape.has_text_frame)
+    page = " ".join((folder / "README.md").read_text(encoding="utf-8").split())
+    for quote in ("Boosts confidence before exams", "Well-rested students perform better"):
+        assert quote in shown and f'"{quote}"' in page
