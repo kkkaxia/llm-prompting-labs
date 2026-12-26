@@ -1,0 +1,11 @@
+{
+  "model": "FLUX.1 schnell, 4 steps, Cloudflare Workers AI",
+  "made on": "2026-12-26",
+  "prompts": {
+    "desk.png": "Style guide. Audience: first-year computer science students. Tone: calm and matter-of-fact. Palette: navy blue #1F3A5F, cream #FFF6E5 background, one orange accent #F28C28. Flat vector illustration of a tidy desk in the evening: an open weekly planner, a small stack of books, an alarm clock and a made bed in the background, no people, no text.",
+    "logo_flat.png": "Flat vector logo, two colors, navy blue and orange, thick simple shapes. Logo of a student science club: a capital letter P next to a terminal cursor, centered composition, plain background, only one letter, no other text.",
+    "logo_line.png": "Thin line art logo, single continuous black line on white. Logo of a student science club: a capital letter P next to a terminal cursor, centered composition, plain background, only one letter, no other text.",
+    "logo_pixel.png": "Pixel art logo, 8-bit retro computer style, green on black. Logo of a student science club: a capital letter P next to a terminal cursor, centered composition, plain background, only one letter, no other text.",
+    "logo_badge.png": "Round embroidered badge logo, textile texture, dark red and cream. Logo of a student science club: a capital letter P next to a terminal cursor, centered composition, plain background, only one letter, no other text."
+  }
+}

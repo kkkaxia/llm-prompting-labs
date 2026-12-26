@@ -1,0 +1,16 @@
+| plain instruction | {9:families/plain instruction/right/value|%} | {9:families/plain instruction/right|ci} | {9:families/plain instruction/tokens in|f} |
+| DSPy, no examples | {9:families/DSPy, no examples/right/value|%} | {9:families/DSPy, no examples/right|ci} | {9:families/DSPy, no examples/tokens in|f} |
+| plain, 1 random example of each category | {9:families/plain, 1 example of each/right/value|%} | {9:families/plain, 1 example of each/right|ci} | {9:families/plain, 1 example of each/tokens in|f} |
+| DSPy, 8 random examples | {9:families/8 random examples/right/value|%} | {9:families/8 random examples/right|ci} | {9:families/8 random examples/tokens in|f} |
+| DSPy, random search | {9:families/random search/right/value|%} | {9:families/random search/right|ci} | {9:families/random search/tokens in|f} |
+| DSPy, MIPROv2 | {9:families/MIPROv2/right/value|%} | {9:families/MIPROv2/right|ci} | {9:families/MIPROv2/tokens in|f} |
+**Most of the gain comes from examples, not from the search.** Eight random ones already add {9:differences/8 random examples against DSPy, no examples/value|p} points (95% interval {9:differences/8 random examples against DSPy, no examples|ci}).
+**The searches add {9:differences/random search against 8 random examples/value|p} and {9:differences/MIPROv2 against 8 random examples/value|p} points on average, and this is not settled.** Every search was done four times, each time on another half of the labelled commands.
+Compared with random examples from the same half, random search gave a result from {9:by division, against 8 random examples/random search/smallest|p} point lower to {9:by division, against 8 random examples/random search/largest|p} points higher, and MIPROv2 from {9:by division, against 8 random examples/MIPROv2/smallest|p} lower to {9:by division, against 8 random examples/MIPROv2/largest|p} higher.
+**Neither search beats the plain prompt** with one random example of every category: the differences of {9:differences/random search against plain, 1 example of each/value|p} and {9:differences/MIPROv2 against plain, 1 example of each/value|p} points in its favour are within noise.
+It is ahead of random examples by {9:differences/plain, 1 example of each against 8 random examples/value|p} points ({9:differences/plain, 1 example of each against 8 random examples|ci}).
+Each search tried twelve prompts on {9:tried/questions in the search|f} commands and kept the one with the highest score.
+All 96 prompts were later asked about {9:tried/questions on test|f} test commands.
+The chosen prompts lead the average of their search by {9:tried/average lead in the search|p} points during the search and by {9:tried/average lead on test|p} on the test commands.
+The first of them is the worst of all found prompts, {9:arms/MIPROv2 0/value|%} on the test commands.
+The second gets {9:arms/MIPROv2 2/value|%}, not far from the others, probably because the examples that follow carry most of the information.

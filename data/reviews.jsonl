@@ -1,0 +1,60 @@
+{"id": "r01", "text": "The delivery man carried the bookcase up to the fourth floor, although he did not have to.", "topic": "delivery", "sentiment": "positive", "urgent": false, "hard": false}
+{"id": "r02", "text": "Very quick shipping, I ordered in the evening and had it the next afternoon.", "topic": "delivery", "sentiment": "positive", "urgent": false, "hard": false}
+{"id": "r03", "text": "I moved the delivery to Saturday with one click, and it came on Saturday morning. Perfect.", "topic": "delivery", "sentiment": "positive", "urgent": false, "hard": false}
+{"id": "r04", "text": "The parcel arrived on the fourth day, as written on the page.", "topic": "delivery", "sentiment": "neutral", "urgent": false, "hard": false}
+{"id": "r05", "text": "I picked the order up from a parcel machine. It was there on the date from the message.", "topic": "delivery", "sentiment": "neutral", "urgent": false, "hard": false}
+{"id": "r06", "text": "I waited eleven days for the parcel, although the page said two.", "topic": "delivery", "sentiment": "negative", "urgent": false, "hard": false}
+{"id": "r07", "text": "Three of the five books came. The other two are still on their way, with no date.", "topic": "delivery", "sentiment": "negative", "urgent": false, "hard": false}
+{"id": "r08", "text": "The parcel went to a pick-up point in another town, thirty kilometres from my home.", "topic": "delivery", "sentiment": "negative", "urgent": false, "hard": false}
+{"id": "r09", "text": "My order has been stuck for three weeks. Send my money back or I will go to the consumer office.", "topic": "delivery", "sentiment": "negative", "urgent": true, "hard": false}
+{"id": "r10", "text": "This is the third parcel that got lost. I am closing my account and never buying here again.", "topic": "delivery", "sentiment": "negative", "urgent": true, "hard": false}
+{"id": "r11", "text": "Two days shipping, they said. On day nine I started to admire their sense of humour.", "topic": "delivery", "sentiment": "negative", "urgent": false, "hard": true}
+{"id": "r12", "text": "The lamp itself is lovely, but the delivery was a disaster: wrong address, two missed dates.", "topic": "delivery", "sentiment": "negative", "urgent": false, "hard": true}
+{"id": "r13", "text": "I expected the worst after reading about delays before the holidays, yet the parcel was here in two days.", "topic": "delivery", "sentiment": "positive", "urgent": false, "hard": true}
+{"id": "r14", "text": "The parcel was a day late, but the shop wrote to me about it in advance, so no harm done.", "topic": "delivery", "sentiment": "neutral", "urgent": false, "hard": true}
+{"id": "r15", "text": "The backpack is light, has many pockets and still looks new after a year.", "topic": "product", "sentiment": "positive", "urgent": false, "hard": false}
+{"id": "r16", "text": "Best headphones I have owned, clear sound and the battery lasts for days.", "topic": "product", "sentiment": "positive", "urgent": false, "hard": false}
+{"id": "r17", "text": "The kettle is quiet and boils water really fast. I recommend it.", "topic": "product", "sentiment": "positive", "urgent": false, "hard": false}
+{"id": "r18", "text": "Beautiful blanket, soft and warm, the colour is exactly like in the photo.", "topic": "product", "sentiment": "positive", "urgent": false, "hard": false}
+{"id": "r19", "text": "The mug holds 300 ml and is white. It is a mug.", "topic": "product", "sentiment": "neutral", "urgent": false, "hard": false}
+{"id": "r20", "text": "The shoes are the size given in the table. I have not worn them outside yet.", "topic": "product", "sentiment": "neutral", "urgent": false, "hard": false}
+{"id": "r21", "text": "A standard cable, one metre long, it works like the old one.", "topic": "product", "sentiment": "neutral", "urgent": false, "hard": false}
+{"id": "r22", "text": "The zip of the jacket broke after two weeks.", "topic": "product", "sentiment": "negative", "urgent": false, "hard": false}
+{"id": "r23", "text": "The colour is completely different from the photo and the material feels cheap.", "topic": "product", "sentiment": "negative", "urgent": false, "hard": false}
+{"id": "r24", "text": "The keyboard has two keys that do not work. Poor quality.", "topic": "product", "sentiment": "negative", "urgent": false, "hard": false}
+{"id": "r25", "text": "The charger got so hot that it melted the socket. This is dangerous, somebody will get hurt.", "topic": "product", "sentiment": "negative", "urgent": true, "hard": false}
+{"id": "r26", "text": "The chair collapsed under my son on the first day. I want a full refund.", "topic": "product", "sentiment": "negative", "urgent": true, "hard": false}
+{"id": "r27", "text": "If you need a paperweight, this phone is perfect. For calls I would look elsewhere.", "topic": "product", "sentiment": "negative", "urgent": false, "hard": true}
+{"id": "r28", "text": "Sturdy, pretty and well packed. A pity that it stopped working after an hour.", "topic": "product", "sentiment": "negative", "urgent": false, "hard": true}
+{"id": "r29", "text": "I wanted to hate it because of the price, but this pan has made my old one unemployed.", "topic": "product", "sentiment": "positive", "urgent": false, "hard": true}
+{"id": "r30", "text": "The sound is better than I expected and the battery is worse, so all in all it evens out.", "topic": "product", "sentiment": "neutral", "urgent": false, "hard": true}
+{"id": "r31", "text": "The lady on the phone explained everything patiently and solved my problem in five minutes.", "topic": "service", "sentiment": "positive", "urgent": false, "hard": false}
+{"id": "r32", "text": "I could not put the shelf together, and a man from the shop showed me how to do it in a video call.", "topic": "service", "sentiment": "positive", "urgent": false, "hard": false}
+{"id": "r33", "text": "The staff exchanged the wrong size without any fuss. Very kind people.", "topic": "service", "sentiment": "positive", "urgent": false, "hard": false}
+{"id": "r34", "text": "I asked in the chat about the opening hours and was told that they are on the page.", "topic": "service", "sentiment": "neutral", "urgent": false, "hard": false}
+{"id": "r35", "text": "The hotline answered after a few minutes and took down my request. I am waiting for the reply.", "topic": "service", "sentiment": "neutral", "urgent": false, "hard": false}
+{"id": "r36", "text": "Every person at the help desk told me something else, and in the end I know nothing.", "topic": "service", "sentiment": "negative", "urgent": false, "hard": false}
+{"id": "r37", "text": "The consultant was rude and hung up on me.", "topic": "service", "sentiment": "negative", "urgent": false, "hard": false}
+{"id": "r38", "text": "Your support has ignored my complaint for a month. If I hear nothing by Friday, my lawyer will write to you.", "topic": "service", "sentiment": "negative", "urgent": true, "hard": false}
+{"id": "r39", "text": "After the way your consultant shouted at me, I am leaving for another shop for good.", "topic": "service", "sentiment": "negative", "urgent": true, "hard": false}
+{"id": "r40", "text": "The chat assistant thanked me for my patience six times. I ran out of it after the second.", "topic": "service", "sentiment": "negative", "urgent": false, "hard": true}
+{"id": "r41", "text": "My complaint was refused at first, but then the manager called, apologised and sorted it all out. Respect.", "topic": "service", "sentiment": "positive", "urgent": false, "hard": true}
+{"id": "r42", "text": "The hotline music is really nice. I know, because I listened to it for fifty minutes and nobody picked up.", "topic": "service", "sentiment": "negative", "urgent": false, "hard": true}
+{"id": "r43", "text": "Paying by phone took a few seconds and the receipt came at once. Very convenient.", "topic": "payment", "sentiment": "positive", "urgent": false, "hard": false}
+{"id": "r44", "text": "I love that I can pay in three parts without extra cost.", "topic": "payment", "sentiment": "positive", "urgent": false, "hard": false}
+{"id": "r45", "text": "I paid by bank transfer. The payment was booked on the next working day.", "topic": "payment", "sentiment": "neutral", "urgent": false, "hard": false}
+{"id": "r46", "text": "The shop accepts cards and transfers. I chose the card.", "topic": "payment", "sentiment": "neutral", "urgent": false, "hard": false}
+{"id": "r47", "text": "I chose to pay on delivery, and a fee of 15 zloty appeared at the very end.", "topic": "payment", "sentiment": "negative", "urgent": false, "hard": false}
+{"id": "r48", "text": "The discount code did not work and I paid the full price.", "topic": "payment", "sentiment": "negative", "urgent": false, "hard": false}
+{"id": "r49", "text": "The shop cancelled my order but has kept my 240 zloty. I want them back today.", "topic": "payment", "sentiment": "negative", "urgent": true, "hard": false}
+{"id": "r50", "text": "There are payments on my card that I never made in your shop. Block this and give me my money back.", "topic": "payment", "sentiment": "negative", "urgent": true, "hard": false}
+{"id": "r51", "text": "Funny how taking the money lasted one second, and the invoice has been on its way for two weeks.", "topic": "payment", "sentiment": "negative", "urgent": false, "hard": true}
+{"id": "r52", "text": "The first payment failed, the second one went through, and the failed one came back on its own the same day.", "topic": "payment", "sentiment": "neutral", "urgent": false, "hard": true}
+{"id": "r53", "text": "Your newsletter with repair tips is excellent, I read every issue.", "topic": "other", "sentiment": "positive", "urgent": false, "hard": false}
+{"id": "r54", "text": "It is great that the shop plants trees with every hundredth order.", "topic": "other", "sentiment": "positive", "urgent": false, "hard": false}
+{"id": "r55", "text": "I would like to know if you plan to open a shop in the mountains.", "topic": "other", "sentiment": "neutral", "urgent": false, "hard": false}
+{"id": "r56", "text": "I found your page through a search engine. I am writing because the form asked for a review.", "topic": "other", "sentiment": "neutral", "urgent": false, "hard": false}
+{"id": "r57", "text": "The page is so slow on my phone that browsing it is a torment.", "topic": "other", "sentiment": "negative", "urgent": false, "hard": false}
+{"id": "r58", "text": "The advertising of your shop pops up everywhere and it is really annoying.", "topic": "other", "sentiment": "negative", "urgent": false, "hard": false}
+{"id": "r59", "text": "I bought nothing in the end, but the size guide on your page saved me from a bad choice elsewhere. Thank you!", "topic": "other", "sentiment": "positive", "urgent": false, "hard": true}
+{"id": "r60", "text": "The new page is a real work of art: beautiful, and nobody knows what it is for or where the search box is.", "topic": "other", "sentiment": "negative", "urgent": false, "hard": true}

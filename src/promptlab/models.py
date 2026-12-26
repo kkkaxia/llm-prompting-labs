@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import os
 import time
 from collections.abc import Callable, Sequence
@@ -24,6 +25,9 @@ class Settings:
     top_p: float = 1.0
     top_k: int = 0  # 0 means no limit
     seed: int = 0
+    schema: str = ""  # only Ollama: "json", or a JSON schema as text, that the reply is forced to follow
+    think: bool | None = None  # only for models that can reason before the answer
+    context: int = 0  # only Ollama: tokens for the question and the reply together, 0 leaves its own default
 
 
 # What Ollama uses when a script sets nothing: https://docs.ollama.com/modelfile, read on 2026-12-24.
@@ -38,6 +42,7 @@ class Answer:
     finished: bool  # False when the token limit cut the answer
     seconds: float | None = None
     load_seconds: float = 0.0  # part of `seconds` spent on putting the weights into memory
+    thinking: str = ""  # reasoning that the program keeps apart from the answer
 
 
 class Model(Protocol):
@@ -122,6 +127,8 @@ class OllamaModel:
             reply = self.client.chat(
                 model=self.name,
                 messages=chat,
+                format=json.loads(settings.schema) if settings.schema.startswith("{") else settings.schema or None,
+                think=settings.think,
                 options={
                     "temperature": settings.temperature,
                     "top_p": settings.top_p,
@@ -129,7 +136,8 @@ class OllamaModel:
                     "repeat_penalty": 1.0,
                     "seed": settings.seed + i,
                     "num_predict": settings.max_tokens,
-                },
+                }
+                | ({"num_ctx": settings.context} if settings.context else {}),
             )
             answers.append(
                 Answer(
@@ -139,6 +147,7 @@ class OllamaModel:
                     reply.done_reason != "length",
                     time.perf_counter() - start,
                     (reply.load_duration or 0) / 1e9,
+                    reply.message.thinking or "",
                 )
             )
         return answers

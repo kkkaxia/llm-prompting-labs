@@ -1,0 +1,637 @@
+{
+  "first token": {
+    "no limit": {
+      "draws": 3000,
+      "draws outside the limit": 0,
+      "distance": 0.0515,
+      "distance by luck": 0.0491,
+      "questions further than luck allows": 2
+    },
+    "top-k 5": {
+      "draws": 3000,
+      "draws outside the limit": 0,
+      "distance": 0.0297,
+      "distance by luck": 0.0321,
+      "questions further than luck allows": 0
+    },
+    "top-p 0.5": {
+      "draws": 3000,
+      "draws outside the limit": 0,
+      "distance": 0.0144,
+      "distance by luck": 0.0154,
+      "questions further than luck allows": 0
+    },
+    "top-p 0.8": {
+      "draws": 3000,
+      "draws outside the limit": 0,
+      "distance": 0.0252,
+      "distance by luck": 0.0253,
+      "questions further than luck allows": 1
+    },
+    "top-p 0.8, temperature 0.5": {
+      "draws": 3000,
+      "draws outside the limit": 0,
+      "distance": 0.0185,
+      "distance by luck": 0.0208,
+      "questions further than luck allows": 0,
+      "if the temperature came first": {
+        "share of draws outside": 0.0,
+        "draws outside its own limit": 161
+      }
+    },
+    "top-p 0.8, temperature 1.5": {
+      "draws": 3000,
+      "draws outside the limit": 0,
+      "distance": 0.0333,
+      "distance by luck": 0.027,
+      "questions further than luck allows": 1,
+      "if the temperature came first": {
+        "share of draws outside": 0.1094,
+        "draws outside its own limit": 5
+      }
+    },
+    "comparisons": {
+      "all": 60,
+      "further than luck allows": 4
+    },
+    "questions": 10,
+    "largest change of a chance when the question is repeated": 0.0113
+  },
+  "limits": {
+    "0.7, no limit": {
+      "right": {
+        "value": 0.635,
+        "low": 0.55,
+        "high": 0.715
+      },
+      "cut by the limit": 0.085
+    },
+    "0.7, top-p 0.9": {
+      "right": {
+        "value": 0.61,
+        "low": 0.525,
+        "high": 0.69
+      },
+      "cut by the limit": 0.1,
+      "against no limit": {
+        "value": -0.025,
+        "low": -0.1,
+        "high": 0.045,
+        "within noise": true,
+        "on the edge": false
+      }
+    },
+    "0.7, top-k 40": {
+      "right": {
+        "value": 0.635,
+        "low": 0.555,
+        "high": 0.71
+      },
+      "cut by the limit": 0.095,
+      "against no limit": {
+        "value": 0.0,
+        "low": -0.07,
+        "high": 0.075,
+        "within noise": true,
+        "on the edge": false
+      }
+    },
+    "1.5, no limit": {
+      "right": {
+        "value": 0.015,
+        "low": 0.0,
+        "high": 0.035
+      },
+      "cut by the limit": 0.685
+    },
+    "1.5, top-p 0.9": {
+      "right": {
+        "value": 0.595,
+        "low": 0.51,
+        "high": 0.675
+      },
+      "cut by the limit": 0.075,
+      "against no limit": {
+        "value": 0.58,
+        "low": 0.495,
+        "high": 0.66,
+        "within noise": false,
+        "on the edge": false
+      },
+      "against 0.7": {
+        "value": -0.04,
+        "low": -0.11,
+        "high": 0.03,
+        "within noise": true,
+        "on the edge": false
+      }
+    },
+    "1.5, top-k 40": {
+      "right": {
+        "value": 0.11,
+        "low": 0.06,
+        "high": 0.1601
+      },
+      "cut by the limit": 0.21,
+      "against no limit": {
+        "value": 0.095,
+        "low": 0.045,
+        "high": 0.15,
+        "within noise": false,
+        "on the edge": false
+      },
+      "against 0.7": {
+        "value": -0.525,
+        "low": -0.61,
+        "high": -0.44,
+        "within noise": false,
+        "on the edge": false
+      }
+    }
+  },
+  "seed": {
+    "questions": 100,
+    "right at first": 60,
+    "again at once": {
+      "same text": 92,
+      "same answer": 96,
+      "right": 60
+    },
+    "again later": {
+      "same text": 100,
+      "same answer": 100,
+      "right": 60
+    },
+    "four at a time": {
+      "same text": 57,
+      "same answer": 87,
+      "right": 61
+    },
+    "another seed": {
+      "same text": 0,
+      "same answer": 55,
+      "right": 63
+    }
+  },
+  "reasoning": {
+    "arms": {
+      "no reasoning": {
+        "right": {
+          "value": 0.1,
+          "low": 0.0333,
+          "high": 0.1833
+        },
+        "tokens out": 7.8,
+        "median tokens out": 6.0
+      },
+      "steps in the reply": {
+        "right": {
+          "value": 0.575,
+          "low": 0.4583,
+          "high": 0.6917
+        },
+        "tokens out": 97.2583,
+        "median tokens out": 87.5,
+        "against no reasoning": {
+          "value": 0.475,
+          "low": 0.3583,
+          "high": 0.5917,
+          "within noise": false,
+          "on the edge": false
+        }
+      },
+      "hidden reasoning": {
+        "right": {
+          "value": 0.85,
+          "low": 0.7583,
+          "high": 0.925
+        },
+        "tokens out": 521.3333,
+        "median tokens out": 315.5,
+        "against no reasoning": {
+          "value": 0.75,
+          "low": 0.6417,
+          "high": 0.85,
+          "within noise": false,
+          "on the edge": false
+        }
+      }
+    },
+    "budget": {
+      "64": {
+        "no reasoning": {
+          "finished": 1.0,
+          "right": {
+            "value": 0.1,
+            "low": 0.0333,
+            "high": 0.1833
+          }
+        },
+        "steps in the reply": {
+          "finished": 0.2917,
+          "right": {
+            "value": 0.0917,
+            "low": 0.025,
+            "high": 0.1667
+          }
+        },
+        "hidden reasoning": {
+          "finished": 0.0,
+          "right": {
+            "value": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        },
+        "hidden reasoning against steps": {
+          "value": -0.0917,
+          "low": -0.1667,
+          "high": -0.025,
+          "within noise": false,
+          "on the edge": false
+        }
+      },
+      "128": {
+        "no reasoning": {
+          "finished": 1.0,
+          "right": {
+            "value": 0.1,
+            "low": 0.0333,
+            "high": 0.1833
+          }
+        },
+        "steps in the reply": {
+          "finished": 0.725,
+          "right": {
+            "value": 0.3667,
+            "low": 0.2583,
+            "high": 0.4833
+          }
+        },
+        "hidden reasoning": {
+          "finished": 0.0667,
+          "right": {
+            "value": 0.0667,
+            "low": 0.0167,
+            "high": 0.125
+          }
+        },
+        "hidden reasoning against steps": {
+          "value": -0.3,
+          "low": -0.4167,
+          "high": -0.1917,
+          "within noise": false,
+          "on the edge": false
+        }
+      },
+      "256": {
+        "no reasoning": {
+          "finished": 1.0,
+          "right": {
+            "value": 0.1,
+            "low": 0.0333,
+            "high": 0.1833
+          }
+        },
+        "steps in the reply": {
+          "finished": 1.0,
+          "right": {
+            "value": 0.575,
+            "low": 0.4583,
+            "high": 0.6917
+          }
+        },
+        "hidden reasoning": {
+          "finished": 0.3667,
+          "right": {
+            "value": 0.35,
+            "low": 0.2333,
+            "high": 0.4667
+          }
+        },
+        "hidden reasoning against steps": {
+          "value": -0.225,
+          "low": -0.35,
+          "high": -0.1,
+          "within noise": false,
+          "on the edge": false
+        }
+      },
+      "512": {
+        "no reasoning": {
+          "finished": 1.0,
+          "right": {
+            "value": 0.1,
+            "low": 0.0333,
+            "high": 0.1833
+          }
+        },
+        "steps in the reply": {
+          "finished": 1.0,
+          "right": {
+            "value": 0.575,
+            "low": 0.4583,
+            "high": 0.6917
+          }
+        },
+        "hidden reasoning": {
+          "finished": 0.725,
+          "right": {
+            "value": 0.6833,
+            "low": 0.5667,
+            "high": 0.7917
+          }
+        },
+        "hidden reasoning against steps": {
+          "value": 0.1083,
+          "low": -0.0167,
+          "high": 0.2417,
+          "within noise": true,
+          "on the edge": false
+        }
+      },
+      "1024": {
+        "no reasoning": {
+          "finished": 1.0,
+          "right": {
+            "value": 0.1,
+            "low": 0.0333,
+            "high": 0.1833
+          }
+        },
+        "steps in the reply": {
+          "finished": 1.0,
+          "right": {
+            "value": 0.575,
+            "low": 0.4583,
+            "high": 0.6917
+          }
+        },
+        "hidden reasoning": {
+          "finished": 0.8917,
+          "right": {
+            "value": 0.8333,
+            "low": 0.75,
+            "high": 0.9083
+          }
+        },
+        "hidden reasoning against steps": {
+          "value": 0.2583,
+          "low": 0.1333,
+          "high": 0.3833,
+          "within noise": false,
+          "on the edge": false
+        }
+      },
+      "2048": {
+        "no reasoning": {
+          "finished": 1.0,
+          "right": {
+            "value": 0.1,
+            "low": 0.0333,
+            "high": 0.1833
+          }
+        },
+        "steps in the reply": {
+          "finished": 1.0,
+          "right": {
+            "value": 0.575,
+            "low": 0.4583,
+            "high": 0.6917
+          }
+        },
+        "hidden reasoning": {
+          "finished": 0.9583,
+          "right": {
+            "value": 0.8417,
+            "low": 0.7583,
+            "high": 0.925
+          }
+        },
+        "hidden reasoning against steps": {
+          "value": 0.2667,
+          "low": 0.1417,
+          "high": 0.3917,
+          "within noise": false,
+          "on the edge": false
+        }
+      },
+      "3000": {
+        "no reasoning": {
+          "finished": 1.0,
+          "right": {
+            "value": 0.1,
+            "low": 0.0333,
+            "high": 0.1833
+          }
+        },
+        "steps in the reply": {
+          "finished": 1.0,
+          "right": {
+            "value": 0.575,
+            "low": 0.4583,
+            "high": 0.6917
+          }
+        },
+        "hidden reasoning": {
+          "finished": 1.0,
+          "right": {
+            "value": 0.85,
+            "low": 0.7583,
+            "high": 0.925
+          }
+        },
+        "hidden reasoning against steps": {
+          "value": 0.275,
+          "low": 0.15,
+          "high": 0.4,
+          "within noise": false,
+          "on the edge": false
+        }
+      }
+    },
+    "hidden reasoning against steps": {
+      "value": 0.275,
+      "low": 0.15,
+      "high": 0.4,
+      "within noise": false,
+      "on the edge": false
+    },
+    "really asked with a limit": {
+      "limit": 512,
+      "questions": 60,
+      "finished": 45,
+      "finished in the count": 44,
+      "same outcome": 59,
+      "cut": 15,
+      "cut and without any answer": 15,
+      "right": 42
+    }
+  },
+  "JSON": {
+    "qwen2.5:0.5b": {
+      "asked in the prompt": {
+        "is JSON": 0.0133,
+        "is JSON without the code fence": 1.0,
+        "fits the schema": {
+          "value": 0.0133,
+          "low": 0.0033,
+          "high": 0.0267
+        },
+        "right category": {
+          "value": 0.6167,
+          "low": 0.5333,
+          "high": 0.6968
+        },
+        "right number of words": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "both right": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      },
+      "JSON mode": {
+        "is JSON": 1.0,
+        "is JSON without the code fence": 1.0,
+        "fits the schema": {
+          "value": 0.0333,
+          "low": 0.0133,
+          "high": 0.0567
+        },
+        "right category": {
+          "value": 0.5933,
+          "low": 0.51,
+          "high": 0.6767
+        },
+        "right number of words": {
+          "value": 0.0033,
+          "low": 0.0,
+          "high": 0.01
+        },
+        "both right": {
+          "value": 0.0033,
+          "low": 0.0,
+          "high": 0.01
+        }
+      },
+      "schema": {
+        "is JSON": 1.0,
+        "is JSON without the code fence": 1.0,
+        "fits the schema": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "right category": {
+          "value": 0.7333,
+          "low": 0.6567,
+          "high": 0.8033
+        },
+        "right number of words": {
+          "value": 0.0667,
+          "low": 0.04,
+          "high": 0.0967
+        },
+        "both right": {
+          "value": 0.06,
+          "low": 0.0333,
+          "high": 0.09
+        }
+      },
+      "schema against the prompt, right category": {
+        "value": 0.1167,
+        "low": 0.06,
+        "high": 0.1733,
+        "within noise": false,
+        "on the edge": false
+      },
+      "always the most common number of words": 0.22
+    },
+    "qwen2.5:1.5b": {
+      "asked in the prompt": {
+        "is JSON": 0.0033,
+        "is JSON without the code fence": 1.0,
+        "fits the schema": {
+          "value": 0.9867,
+          "low": 0.97,
+          "high": 1.0
+        },
+        "right category": {
+          "value": 0.93,
+          "low": 0.88,
+          "high": 0.9733
+        },
+        "right number of words": {
+          "value": 0.1067,
+          "low": 0.0699,
+          "high": 0.1467
+        },
+        "both right": {
+          "value": 0.1067,
+          "low": 0.0699,
+          "high": 0.1467
+        }
+      },
+      "JSON mode": {
+        "is JSON": 1.0,
+        "is JSON without the code fence": 1.0,
+        "fits the schema": {
+          "value": 0.9967,
+          "low": 0.99,
+          "high": 1.0
+        },
+        "right category": {
+          "value": 0.9433,
+          "low": 0.8967,
+          "high": 0.9833
+        },
+        "right number of words": {
+          "value": 0.1033,
+          "low": 0.0667,
+          "high": 0.1433
+        },
+        "both right": {
+          "value": 0.1,
+          "low": 0.0667,
+          "high": 0.1367
+        }
+      },
+      "schema": {
+        "is JSON": 1.0,
+        "is JSON without the code fence": 1.0,
+        "fits the schema": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "right category": {
+          "value": 0.95,
+          "low": 0.9067,
+          "high": 0.9833
+        },
+        "right number of words": {
+          "value": 0.14,
+          "low": 0.0933,
+          "high": 0.19
+        },
+        "both right": {
+          "value": 0.1367,
+          "low": 0.09,
+          "high": 0.1867
+        }
+      },
+      "schema against the prompt, right category": {
+        "value": 0.02,
+        "low": -0.0,
+        "high": 0.0433,
+        "within noise": true,
+        "on the edge": true
+      },
+      "always the most common number of words": 0.22
+    }
+  }
+}

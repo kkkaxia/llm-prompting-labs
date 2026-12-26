@@ -106,7 +106,86 @@ def ways(ax, results: dict) -> None:
     ax.figure.subplots_adjust(left=0.04, right=0.96, top=0.88, bottom=0.11)
 
 
-CARDS = {"01_temperature": temperature, "02_models": models, "03_tokens": tokens, "04_prompts": ways}
+def sampling(ax, results: dict) -> None:
+    rows = [
+        ("no limit", "1.5, no limit", kz.QUIET),
+        ("top-k 40", "1.5, top-k 40", kz.SERIES[1]),
+        ("top-p 0.9", "1.5, top-p 0.9", kz.SERIES[0]),
+    ]
+    bars(ax, [(label, results["limits"][name]["right"]["value"], color) for label, name, color in rows])
+    ax.set_title("Qwen2.5 1.5B in Ollama: problems solved at 1.5", loc="left", fontsize=14, color=kz.MUTED)
+    ax.figure.subplots_adjust(left=0.2, right=0.97, top=0.88, bottom=0.04)
+
+
+def voting(ax, results: dict) -> None:
+    found = results["results"]["qwen2.5:1.5b"]
+    for place, name in enumerate(("problems", "traps")):
+        for shift, voters, color in ((-0.2, "1", kz.QUIET), (0.2, "5", kz.SERIES[0])):
+            value = found[name]["right"][voters]["value"]
+            ax.bar(place + shift, value * 100, 0.36, color=color)
+            ax.text(
+                place + shift,
+                value * 100 + 2,
+                f"{report.whole(value)}%",
+                ha="center",
+                fontsize=18,
+                fontweight="semibold",
+            )
+            ax.text(place + shift, 3, "one" if voters == "1" else "vote\nof five", ha="center", fontsize=13,
+                    color=kz.INK if voters == "1" else kz.PAPER)  # fmt: skip
+    ax.set_xticks(range(2), ["word problems", "trap problems"], fontsize=15, color=kz.INK)
+    ax.set(ylim=(0, 100), yticks=[])
+    ax.spines["left"].set_visible(False)
+    ax.set_title("right answers of Qwen2.5 1.5B", loc="left", fontsize=14, color=kz.MUTED)
+    ax.figure.subplots_adjust(left=0.05, right=0.95, top=0.88, bottom=0.12)
+
+
+def database(ax, results: dict) -> None:
+    arms = results["results"]["llama3.1"]["after an error"]["arms"]
+    rows = [
+        ("told that\nit failed", arms["told that it failed"]["right"]["value"], kz.QUIET),
+        ("asked again", arms["asked again"]["right"]["value"], kz.QUIET),
+        ("shown the\nmessage", arms["shown the message"]["right"]["value"], kz.SERIES[0]),
+    ]
+    bars(ax, rows)
+    ax.set_title("refused queries repaired by Llama 3.1 8B", loc="left", fontsize=14, color=kz.MUTED)
+    ax.figure.subplots_adjust(left=0.22, right=0.97, top=0.88, bottom=0.04)
+
+
+def optimizer(ax, results: dict) -> None:
+    rows = [
+        ("plain, no\nexamples", "plain instruction", kz.QUIET),
+        ("DSPy, 8 random\nexamples", "8 random examples", kz.QUIET),
+        ("DSPy\nMIPROv2", "MIPROv2", kz.SERIES[1]),
+        ("plain, 1 random\nof each category", "plain, 1 example of each", kz.SERIES[0]),
+    ]
+    bars(ax, [(label, results["families"][name]["right"]["value"], color) for label, name, color in rows])
+    ax.set_title("Polish commands sorted right", loc="left", fontsize=14, color=kz.MUTED)
+    ax.figure.subplots_adjust(left=0.24, right=0.97, top=0.88, bottom=0.04)
+
+
+def bars(ax, rows: list[tuple[str, float, str]]) -> None:
+    """Horizontal bars for shares, each with its percentage at the end."""
+    for place, (_, value, color) in enumerate(rows):
+        ax.barh(place, value * 100, 0.62, color=color)
+        ax.text(
+            value * 100 + 2, place, f"{report.whole(value)}%", va="center_baseline", fontsize=17, fontweight="semibold"
+        )
+    ax.set_yticks(range(len(rows)), [row[0] for row in rows], fontsize=13, color=kz.INK, va="center")
+    ax.set(xlim=(0, 130 * max(row[1] for row in rows)), ylim=(len(rows) - 0.5, -0.5), xticks=[])
+    ax.spines["bottom"].set_visible(False)
+
+
+CARDS = {
+    "01_temperature": temperature,
+    "02_models": models,
+    "03_tokens": tokens,
+    "04_prompts": ways,
+    "05_sampling": sampling,
+    "06_voting": voting,
+    "07_text_to_sql": database,
+    "09_prompt_optimizer": optimizer,
+}
 
 
 def main() -> None:

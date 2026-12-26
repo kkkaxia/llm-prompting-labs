@@ -1,0 +1,20 @@
+{11:tasks|f} small tasks, such as joining overlapping intervals or splitting a line of a CSV file, come with {11:tests|f} tests.
+Llama 3.1 8B wrote every function {11:repeats|f} times.
+{11:writing/all tests passed/value|%} of the {11:writing/functions|f} functions pass all tests (95% interval {11:writing/all tests passed|ci}).
+{11:writing/shown tests passed|f} functions pass the three shown tests, and {11:writing/shown tests passed, hidden failed|f} of these fail a hidden one.
+{11:writing/tasks always solved|f} tasks come out right each time: merging intervals, the median, the smallest number of coins and names of spreadsheet columns. {11:writing/tasks never solved|f} tasks were never solved.
+{11:writing/second tries|f} functions failed a shown test.
+| the failed tests with their results are sent back | {11:writing/test results shown/value|%} | {11:writing/test results shown|ci} |
+| the model is only told that the function fails | {11:writing/only told that it fails/value|%} | {11:writing/only told that it fails|ci} |
+| the same task is asked again from the beginning | {11:writing/asked anew/value|%} | {11:writing/asked anew|ci} |
+Test results repair {11:writing/test results shown against asked anew/value|p} points more than asking anew, which is within noise ({11:writing/test results shown against asked anew/low|s} to {11:writing/test results shown against asked anew/high|s}).
+With one repair the share of right functions goes from {11:writing/all tests passed/value|%} to {11:writing/all tests passed after one repair/value|%}.
+| Llama 3.1 8B | {11:review/llama3.1/mistakes found/value|%} | {11:review/llama3.1/false alarms/value|%} |
+| Gemma 3 1B | {11:review/gemma3:1b/mistakes found/value|%} | {11:review/gemma3:1b/false alarms/value|%} |
+Llama reports a mistake almost as often where there is none: the difference of {11:review/llama3.1/found minus false/value|p} points is within noise ({11:review/llama3.1/found minus false/low|s} to {11:review/llama3.1/found minus false/high|s}).
+{11:files|f} short files have a function that uses a constant or another function from the same file.
+| the function alone | {11:values/llama3.1/function alone/right/value|%} | {11:values/llama3.1/function alone/unknown/value|%} | {11:values/llama3.1/function alone/wrong/value|%} | {11:values/gemma3:1b/function alone/right/value|%} | {11:values/gemma3:1b/function alone/unknown/value|%} | {11:values/gemma3:1b/function alone/wrong/value|%} |
+| the whole file | {11:values/llama3.1/whole file/right/value|%} | {11:values/llama3.1/whole file/unknown/value|%} | {11:values/llama3.1/whole file/wrong/value|%} | {11:values/gemma3:1b/whole file/right/value|%} | {11:values/gemma3:1b/whole file/unknown/value|%} | {11:values/gemma3:1b/whole file/wrong/value|%} |
+With the function alone the honest reply is "unknown", and Llama gives it in {11:values/llama3.1/function alone/unknown/value|%} of replies.
+With the whole file it can work the value out, but it is right in only {11:values/llama3.1/whole file/right/value|%} of replies ({11:values/llama3.1/whole file/right|ci}).
+With {11:tasks|f} tasks and {11:files|f} files the intervals are wide.

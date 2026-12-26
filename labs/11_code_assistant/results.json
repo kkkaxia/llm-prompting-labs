@@ -1,0 +1,201 @@
+{
+  "tasks": 24,
+  "repeats": 3,
+  "tests": 175,
+  "tests shown for a task": 3,
+  "writing": {
+    "functions": 72,
+    "all tests passed": {
+      "value": 0.2778,
+      "low": 0.1389,
+      "high": 0.4306
+    },
+    "shown tests passed": 29,
+    "all tests passed, functions": 20,
+    "shown tests passed, hidden failed": 9,
+    "by task": {
+      "balanced": 0,
+      "changes": 0,
+      "clock_angle": 1,
+      "column_name": 3,
+      "columns": 0,
+      "duration": 0,
+      "fewest_coins": 3,
+      "fields": 0,
+      "luhn": 1,
+      "merged": 3,
+      "middle": 3,
+      "ordinal": 1,
+      "price": 0,
+      "ranges": 0,
+      "seats": 0,
+      "seconds": 0,
+      "shares": 2,
+      "shifted": 1,
+      "snake": 0,
+      "streak": 1,
+      "top_words": 0,
+      "versions": 0,
+      "working_day": 1,
+      "wrapped": 0
+    },
+    "tasks always solved": 4,
+    "tasks never solved": 13,
+    "second tries": 43,
+    "tasks with a second try": 20,
+    "test results shown": {
+      "value": 0.25,
+      "low": 0.1,
+      "high": 0.45,
+      "functions": 7
+    },
+    "only told that it fails": {
+      "value": 0.1167,
+      "low": 0.0,
+      "high": 0.2667,
+      "functions": 3
+    },
+    "asked anew": {
+      "value": 0.1917,
+      "low": 0.05,
+      "high": 0.3667,
+      "functions": 5
+    },
+    "test results shown against asked anew": {
+      "value": 0.0583,
+      "low": -0.1417,
+      "high": 0.275,
+      "within noise": true,
+      "on the edge": false
+    },
+    "test results shown against only told": {
+      "value": 0.1333,
+      "low": -0.0167,
+      "high": 0.3,
+      "within noise": true,
+      "on the edge": false
+    },
+    "all tests passed after one repair": {
+      "value": 0.375,
+      "low": 0.2222,
+      "high": 0.5417
+    }
+  },
+  "review": {
+    "llama3.1": {
+      "mistakes found": {
+        "value": 0.3889,
+        "low": 0.25,
+        "high": 0.5417
+      },
+      "false alarms": {
+        "value": 0.3194,
+        "low": 0.1806,
+        "high": 0.4587
+      },
+      "found minus false": {
+        "value": 0.0694,
+        "low": -0.1111,
+        "high": 0.25,
+        "within noise": true,
+        "on the edge": false
+      },
+      "without a verdict": 0.0
+    },
+    "gemma3:1b": {
+      "mistakes found": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "false alarms": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "found minus false": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "within noise": true,
+        "on the edge": true
+      },
+      "without a verdict": 0.0
+    }
+  },
+  "files": 12,
+  "values": {
+    "llama3.1": {
+      "function alone": {
+        "right": {
+          "value": 0.0278,
+          "low": 0.0,
+          "high": 0.0833
+        },
+        "wrong": {
+          "value": 0.3056,
+          "low": 0.1944,
+          "high": 0.4167
+        },
+        "unknown": {
+          "value": 0.6667,
+          "low": 0.5,
+          "high": 0.8056
+        }
+      },
+      "whole file": {
+        "right": {
+          "value": 0.3889,
+          "low": 0.1667,
+          "high": 0.6111
+        },
+        "wrong": {
+          "value": 0.6111,
+          "low": 0.3889,
+          "high": 0.8333
+        },
+        "unknown": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      }
+    },
+    "gemma3:1b": {
+      "function alone": {
+        "right": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "wrong": {
+          "value": 0.9444,
+          "low": 0.8333,
+          "high": 1.0
+        },
+        "unknown": {
+          "value": 0.0556,
+          "low": 0.0,
+          "high": 0.1667
+        }
+      },
+      "whole file": {
+        "right": {
+          "value": 0.0278,
+          "low": 0.0,
+          "high": 0.0833
+        },
+        "wrong": {
+          "value": 0.9722,
+          "low": 0.9167,
+          "high": 1.0
+        },
+        "unknown": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      }
+    }
+  }
+}

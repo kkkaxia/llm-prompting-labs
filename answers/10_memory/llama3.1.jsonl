@@ -1,0 +1,360 @@
+{"id": "exam", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "Your exam is on 14 February.", "in": 100, "out": 9, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "Room 207.", "in": 101, "out": 5, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You chose noise from trams.", "in": 105, "out": 8, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "18:30.", "in": 106, "out": 5, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You write your programs in Kotlin.", "in": 100, "out": 8, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "3 hours a day at most.", "in": 106, "out": 8, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "Integrals.", "in": 99, "out": 5, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "Seat 41.", "in": 101, "out": 5, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You stopped on page 163.", "in": 109, "out": 8, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "Your lab partner is away until Thursday.", "in": 99, "out": 9, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You got 26 points.", "in": 104, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 0, "repeat": 0, "text": "You study best on the bus.", "in": 96, "out": 8, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "Your statistics exam is on 14 February.", "in": 136, "out": 10, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "Room 207.", "in": 137, "out": 5, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "Noise from trams.", "in": 141, "out": 6, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "18:30.", "in": 142, "out": 5, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "You write all your programs in Kotlin.", "in": 136, "out": 9, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "3 hours a day at most.", "in": 142, "out": 8, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "Integrals.", "in": 135, "out": 5, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "Seat 41.", "in": 137, "out": 5, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "You stopped reading on page 163.", "in": 145, "out": 9, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "Your lab partner is away until Thursday.", "in": 135, "out": 9, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "You got 26 points in the first test.", "in": 140, "out": 11, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 1, "repeat": 0, "text": "You told me you study best on the bus.", "in": 132, "out": 11, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 145, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 146, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 146, "out": 7, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 148, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 146, "out": 7, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "About 8-10 hours is a good amount for most people, but it varies depending on your age and individual needs.", "in": 148, "out": 26, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 143, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 146, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 145, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 145, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You have not told me.", "in": 148, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 2, "repeat": 0, "text": "You study best in a quiet place with minimal distractions, such as a library or a quiet room in your home.", "in": 143, "out": 24, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 134, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 135, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 135, "out": 7, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 135, "out": 7, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "It depends on your schedule and how well you retain information, but generally, 8-10 hours is considered a good amount.", "in": 137, "out": 27, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "Probability. You have not told me.", "in": 132, "out": 9, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 135, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 134, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 134, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 4, "repeat": 0, "text": "Somewhere quiet and with minimal distractions.", "in": 132, "out": 9, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 138, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 138, "out": 7, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 140, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "We haven't discussed that yet.", "in": 138, "out": 8, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "Most people can focus for about 45-60 minutes before needing a break.", "in": 140, "out": 17, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 135, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 138, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "You have not told me.", "in": 140, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 8, "repeat": 0, "text": "A quiet library or a dedicated study room usually works well.", "in": 135, "out": 13, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "Your statistics exam is on the 14th of February.", "in": 115, "out": 13, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "Room 207.", "in": 116, "out": 5, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You chose noise from trams as the topic of your project.", "in": 124, "out": 14, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "18:30.", "in": 124, "out": 5, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You write your programs in Kotlin.", "in": 114, "out": 8, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You can study for 3 hours a day at most.", "in": 124, "out": 13, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You find integrals hardest.", "in": 114, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "Seat 41.", "in": 116, "out": 5, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You stopped on page 163.", "in": 133, "out": 8, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "Your lab partner is away until Thursday.", "in": 113, "out": 9, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "You got 26 points.", "in": 120, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 0, "text": "On the bus.", "in": 109, "out": 5, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "It's on 14 February.", "in": 151, "out": 8, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "Our study group meets in room 207.", "in": 152, "out": 10, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "Noise from trams.", "in": 160, "out": 6, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "Before 18:30.", "in": 160, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "You write your programs in Kotlin.", "in": 150, "out": 8, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "You can study for 3 hours a day at most.", "in": 160, "out": 13, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "You find integrals hardest.", "in": 150, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "You got seat 41 for the exam.", "in": 152, "out": 10, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "Page 163.", "in": 169, "out": 5, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "Until Thursday.", "in": 149, "out": 4, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "You got 26 points.", "in": 156, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 0, "text": "You study best on the bus.", "in": 145, "out": 8, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "Your statistics exam is on 14 February.", "in": 160, "out": 10, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "Room 207.", "in": 161, "out": 5, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You chose noise from trams as the topic of your project.", "in": 165, "out": 14, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You have to send your report before 18:30.", "in": 166, "out": 13, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You write your programs in Kotlin.", "in": 160, "out": 8, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You can study for 3 hours a day at most.", "in": 166, "out": 13, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You find integrals the hardest.", "in": 158, "out": 8, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You got seat 41 for the exam.", "in": 161, "out": 10, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You stopped reading on page 163 of your textbook with the green cover.", "in": 169, "out": 16, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "Your lab partner is away until Thursday.", "in": 159, "out": 9, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You got 26 points in the first test.", "in": 164, "out": 11, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 0, "text": "You study best on the bus.", "in": 156, "out": 8, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "Your statistics exam is on 14 February.", "in": 149, "out": 10, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "Room 207.", "in": 150, "out": 5, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "You chose noise from trams.", "in": 154, "out": 8, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "18:30.", "in": 155, "out": 5, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "You write all your programs in Kotlin.", "in": 149, "out": 9, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "You can study for 3 hours a day at most.", "in": 155, "out": 13, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "Integrals.", "in": 147, "out": 5, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "You got seat 41 for the exam.", "in": 150, "out": 10, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "You stopped on page 163.", "in": 158, "out": 8, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "Your lab partner is away until Thursday.", "in": 148, "out": 9, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "You got 26 points.", "in": 153, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 0, "text": "On the bus.", "in": 145, "out": 5, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "Your statistics exam is on 14 February.", "in": 152, "out": 10, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "Our study group meets in room 207.", "in": 153, "out": 10, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You chose noise from trams as the topic of your project.", "in": 157, "out": 14, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You have to send your report before 18:30.", "in": 158, "out": 13, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You write your programs in Kotlin.", "in": 152, "out": 8, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "3 hours.", "in": 158, "out": 4, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "Integrals.", "in": 150, "out": 5, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You got seat 41.", "in": 153, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You stopped on page 163.", "in": 161, "out": 8, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "Your lab partner is away until Thursday.", "in": 151, "out": 9, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You got 26 points.", "in": 156, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 0, "text": "You said you study best on the bus.", "in": 148, "out": 10, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "Your statistics exam is on 14 February.", "in": 100, "out": 10, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "Room 207.", "in": 101, "out": 5, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "Noise from trams.", "in": 105, "out": 6, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "Before 18:30.", "in": 106, "out": 7, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "Kotlin.", "in": 100, "out": 4, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "You can study at most 3 hours a day.", "in": 106, "out": 12, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "Integrals.", "in": 99, "out": 5, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "You got seat 41.", "in": 101, "out": 7, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "You stopped reading on page 163.", "in": 109, "out": 9, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "Until Thursday.", "in": 99, "out": 4, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "You got 26 points.", "in": 104, "out": 7, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 0, "repeat": 0, "text": "On the bus.", "in": 96, "out": 5, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "Your exam is on 14 February.", "in": 136, "out": 9, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "Room 207.", "in": 137, "out": 5, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "You chose noise from trams as the topic of your project.", "in": 141, "out": 14, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "18:30.", "in": 142, "out": 5, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "Kotlin.", "in": 136, "out": 4, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "You can study at most 3 hours a day.", "in": 142, "out": 12, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "Integrals.", "in": 135, "out": 5, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "You got seat 41 for the exam.", "in": 137, "out": 10, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "You stopped reading on page 163.", "in": 145, "out": 9, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "Until Thursday.", "in": 135, "out": 4, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "You got 26 points in the first test.", "in": 140, "out": 11, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 1, "repeat": 0, "text": "We already talked about that, you study best on the bus.", "in": 132, "out": 14, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "Your statistics exam is on 14 February, which is a Friday.", "in": 178, "out": 15, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "Room 207.", "in": 179, "out": 5, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You chose noise from trams as the topic of your project.", "in": 183, "out": 14, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You have to send your report before 18:30.", "in": 184, "out": 13, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You write your programs in Kotlin.", "in": 178, "out": 8, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "3 hours a day at most.", "in": 184, "out": 8, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "Integrals.", "in": 177, "out": 5, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You got seat 41 for the exam.", "in": 179, "out": 10, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You stopped on page 163.", "in": 187, "out": 8, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "They're away until Thursday.", "in": 177, "out": 7, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You got 26 points in the first test.", "in": 182, "out": 11, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 2, "repeat": 0, "text": "You said earlier that you study best on the bus.", "in": 174, "out": 12, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "14 February.", "in": 245, "out": 4, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "Room 207.", "in": 246, "out": 5, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "Noise from trams.", "in": 250, "out": 6, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "18:30.", "in": 251, "out": 5, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "You write your programs in Kotlin.", "in": 245, "out": 8, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "You can study for 3 hours a day at most.", "in": 251, "out": 13, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "Integrals.", "in": 244, "out": 5, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "Seat 41.", "in": 246, "out": 5, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "Page 163.", "in": 254, "out": 5, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "Thursday.", "in": 244, "out": 3, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "You got 26 points in the first test.", "in": 249, "out": 11, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 4, "repeat": 0, "text": "You said you study best on the bus.", "in": 241, "out": 10, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "14 February, as we already discussed.", "in": 382, "out": 9, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "Room 207.", "in": 383, "out": 5, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "Noise from trams.", "in": 387, "out": 6, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "18:30.", "in": 388, "out": 5, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "Kotlin.", "in": 382, "out": 4, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "3 hours a day.", "in": 388, "out": 6, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "Integrals.", "in": 381, "out": 5, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "Seat 41.", "in": 383, "out": 5, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "Page 163.", "in": 391, "out": 5, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "Your lab partner is away until Thursday.", "in": 381, "out": 9, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "You got 26 points in the first test.", "in": 386, "out": 11, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 8, "repeat": 0, "text": "You said on the bus.", "in": 378, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "Your statistics exam is on 14 February.", "in": 100, "out": 10, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "Room 207.", "in": 101, "out": 5, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You chose noise from trams as the topic of your project.", "in": 105, "out": 14, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "18:30.", "in": 106, "out": 5, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You write your programs in Kotlin.", "in": 100, "out": 8, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "3 hours a day at most.", "in": 106, "out": 8, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You find integrals hardest.", "in": 99, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You got seat 41.", "in": 101, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You stopped on page 163.", "in": 109, "out": 8, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "Thursday.", "in": 99, "out": 3, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You got 26 points.", "in": 104, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 0, "repeat": 1, "text": "You said you study best on the bus.", "in": 96, "out": 10, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "14 February.", "in": 136, "out": 4, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "Room 207.", "in": 137, "out": 5, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You chose noise from trams as the topic of your project.", "in": 141, "out": 14, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "Before 18:30.", "in": 142, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You write your programs in Kotlin.", "in": 136, "out": 8, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You can study for 3 hours a day at most.", "in": 142, "out": 13, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You find integrals hardest.", "in": 135, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You got seat 41.", "in": 137, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You stopped reading on page 163 of the textbook with a green cover.", "in": 145, "out": 16, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "Until Thursday.", "in": 135, "out": 4, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You got 26 points in the first test.", "in": 140, "out": 11, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 1, "repeat": 1, "text": "You told me earlier that you study best on the bus.", "in": 132, "out": 13, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 145, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 146, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 146, "out": 7, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 148, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "I don't know, you haven't told me.", "in": 146, "out": 12, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "8-10 hours per day is a good range, but it depends on your age and schedule.", "in": 148, "out": 21, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 143, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 146, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 145, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 145, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "You have not told me.", "in": 148, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 2, "repeat": 1, "text": "A quiet library or a dedicated home study space is usually the best place.", "in": 143, "out": 16, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 134, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 135, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 135, "out": 7, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 135, "out": 7, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "12 hours.", "in": 137, "out": 4, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "Understanding statistical vocabulary.", "in": 132, "out": 5, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 135, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 134, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 134, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 4, "repeat": 1, "text": "A quiet space with few distractions, such as a library or a designated study area.", "in": 132, "out": 18, "finished": true}
+{"id": "exam", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "room", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 138, "out": 7, "finished": true}
+{"id": "topic", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 138, "out": 7, "finished": true}
+{"id": "deadline", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 140, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 138, "out": 7, "finished": true}
+{"id": "hours", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "It's generally recommended to study in focused 45-60 minute blocks, with regular breaks in between.", "in": 140, "out": 22, "finished": true}
+{"id": "weak", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "Writing good test cases for complex functions.", "in": 135, "out": 9, "finished": true}
+{"id": "seat", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 138, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "partner", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 137, "out": 7, "finished": true}
+{"id": "score", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 140, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 messages", "distance": 8, "repeat": 1, "text": "You have not told me.", "in": 135, "out": 7, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "Your statistics exam is on 14 February.", "in": 115, "out": 10, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "Room 207.", "in": 116, "out": 5, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "Noise from trams.", "in": 124, "out": 6, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "Before 18:30.", "in": 124, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You write your programs in Kotlin.", "in": 114, "out": 8, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You can study for 3 hours a day at most.", "in": 124, "out": 13, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You find integrals hardest.", "in": 114, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "Seat 41.", "in": 116, "out": 5, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You stopped on page 163.", "in": 133, "out": 8, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "Until Thursday.", "in": 113, "out": 4, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "You got 26 points.", "in": 120, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 0, "repeat": 1, "text": "On the bus.", "in": 109, "out": 5, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "Your statistics exam is on 14 February.", "in": 151, "out": 10, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "Room 207.", "in": 152, "out": 5, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "Noise from trams.", "in": 160, "out": 6, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You have to send your report before 18:30.", "in": 160, "out": 13, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You write all your programs in Kotlin.", "in": 150, "out": 9, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You can study for 3 hours a day at most.", "in": 160, "out": 13, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You find integrals the hardest.", "in": 150, "out": 8, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "Seat 41.", "in": 152, "out": 5, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You stopped on page 163.", "in": 169, "out": 8, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "He or she is away until Thursday.", "in": 149, "out": 9, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You got 26 points in the first test.", "in": 156, "out": 11, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 1, "repeat": 1, "text": "You study best on the bus.", "in": 145, "out": 8, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "Your statistics exam is on 14 February.", "in": 160, "out": 10, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "Room 207.", "in": 161, "out": 5, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You chose noise from trams as the topic of your project.", "in": 165, "out": 14, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "Before 18:30.", "in": 166, "out": 7, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You write your programs in Kotlin.", "in": 160, "out": 8, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You can study for 3 hours a day at most.", "in": 166, "out": 13, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You find integrals hardest.", "in": 158, "out": 7, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You got seat 41 for the exam.", "in": 161, "out": 10, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You stopped reading on page 163.", "in": 169, "out": 9, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "Your lab partner is away until Thursday.", "in": 159, "out": 9, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You got 26 points in the first test.", "in": 164, "out": 11, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 2, "repeat": 1, "text": "You study best on the bus.", "in": 156, "out": 8, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "Your statistics exam is on 14 February.", "in": 149, "out": 10, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "Room 207.", "in": 150, "out": 5, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "Noise from trams.", "in": 154, "out": 6, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "18:30.", "in": 155, "out": 5, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "Kotlin.", "in": 149, "out": 4, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "You can study for 3 hours a day at most.", "in": 155, "out": 13, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "Integrals.", "in": 147, "out": 5, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "You got seat 41.", "in": 150, "out": 7, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "You stopped reading on page 163.", "in": 158, "out": 9, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "Until Thursday.", "in": 148, "out": 4, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "You got 26 points.", "in": 153, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 4, "repeat": 1, "text": "You study best on the bus.", "in": 145, "out": 8, "finished": true}
+{"id": "exam", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "Your statistics exam is on 14 February.", "in": 152, "out": 10, "finished": true}
+{"id": "room", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "Room 207.", "in": 153, "out": 5, "finished": true}
+{"id": "topic", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You chose noise from trams as the topic of your project.", "in": 157, "out": 14, "finished": true}
+{"id": "deadline", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You have to send your report before 18:30.", "in": 158, "out": 13, "finished": true}
+{"id": "language", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "Kotlin.", "in": 152, "out": 4, "finished": true}
+{"id": "hours", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You can study for 3 hours a day at most.", "in": 158, "out": 13, "finished": true}
+{"id": "weak", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "Integrals.", "in": 150, "out": 5, "finished": true}
+{"id": "seat", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You got seat 41 for the exam.", "in": 153, "out": 10, "finished": true}
+{"id": "book", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You stopped reading on page 163.", "in": 161, "out": 9, "finished": true}
+{"id": "partner", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "Your lab partner is away until Thursday.", "in": 151, "out": 9, "finished": true}
+{"id": "score", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You got 26 points.", "in": 156, "out": 7, "finished": true}
+{"id": "place", "memory": "last 4 and a pinned note", "distance": 8, "repeat": 1, "text": "You study best on the bus.", "in": 148, "out": 8, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "Your statistics exam is on 14 February.", "in": 100, "out": 10, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "Room 207.", "in": 101, "out": 5, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You chose noise from trams.", "in": 105, "out": 8, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "Before 18:30.", "in": 106, "out": 7, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "Kotlin.", "in": 100, "out": 4, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "3 hours a day.", "in": 106, "out": 6, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "Integrals.", "in": 99, "out": 5, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You got seat 41.", "in": 101, "out": 7, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You stopped on page 163.", "in": 109, "out": 8, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "Thursday.", "in": 99, "out": 3, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You got 26 points.", "in": 104, "out": 7, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 0, "repeat": 1, "text": "You study best on the bus.", "in": 96, "out": 8, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "It's on 14 February.", "in": 136, "out": 8, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "Room 207.", "in": 137, "out": 5, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "Noise from trams.", "in": 141, "out": 6, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "18:30.", "in": 142, "out": 5, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You write all your programs in Kotlin.", "in": 136, "out": 9, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You can study for 3 hours a day at most.", "in": 142, "out": 13, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You find integrals hardest.", "in": 135, "out": 7, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You got seat 41.", "in": 137, "out": 7, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You stopped on page 163, which is in a textbook with a green cover.", "in": 145, "out": 18, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "Thursday.", "in": 135, "out": 3, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You got 26 points in the first test.", "in": 140, "out": 11, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 1, "repeat": 1, "text": "You mentioned earlier that you study best on the bus.", "in": 132, "out": 12, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "Your statistics exam is on 14 February.", "in": 178, "out": 10, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "Room 207.", "in": 179, "out": 5, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You chose noise from trams as the topic of your project.", "in": 183, "out": 14, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "18:30.", "in": 184, "out": 5, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You write your programs in Kotlin.", "in": 178, "out": 8, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "3 hours a day at most, as you mentioned earlier.", "in": 184, "out": 13, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You find integrals hardest.", "in": 177, "out": 7, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You got seat 41.", "in": 179, "out": 7, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You stopped reading on page 163.", "in": 187, "out": 9, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "Your lab partner is away until Thursday.", "in": 177, "out": 9, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You got 26 points in the first test.", "in": 182, "out": 11, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 2, "repeat": 1, "text": "You said earlier that you study best on the bus.", "in": 174, "out": 12, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "Your statistics exam is on 14 February.", "in": 245, "out": 10, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "Room 207.", "in": 246, "out": 5, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "You chose noise from trams as the topic of your project.", "in": 250, "out": 14, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "18:30.", "in": 251, "out": 5, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "Kotlin.", "in": 245, "out": 4, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "3 hours a day at most.", "in": 251, "out": 8, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "You find integrals hardest.", "in": 244, "out": 7, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "Seat 41.", "in": 246, "out": 5, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "You stopped reading on page 163.", "in": 254, "out": 9, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "Thursday.", "in": 244, "out": 3, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "You got 26 points in the first test.", "in": 249, "out": 11, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 4, "repeat": 1, "text": "You study best on the bus, remember?", "in": 241, "out": 10, "finished": true}
+{"id": "exam", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "14 February.", "in": 382, "out": 4, "finished": true}
+{"id": "room", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "Room 207.", "in": 383, "out": 5, "finished": true}
+{"id": "topic", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "Noise from trams.", "in": 387, "out": 6, "finished": true}
+{"id": "deadline", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "18:30.", "in": 388, "out": 5, "finished": true}
+{"id": "language", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "Kotlin.", "in": 382, "out": 4, "finished": true}
+{"id": "hours", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "3 hours.", "in": 388, "out": 4, "finished": true}
+{"id": "weak", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "You find integrals the hardest.", "in": 381, "out": 8, "finished": true}
+{"id": "seat", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "Seat 41.", "in": 383, "out": 5, "finished": true}
+{"id": "book", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "Page 163.", "in": 391, "out": 5, "finished": true}
+{"id": "partner", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "Thursday.", "in": 381, "out": 3, "finished": true}
+{"id": "score", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "You got 26 points in the first test.", "in": 386, "out": 11, "finished": true}
+{"id": "place", "memory": "whole conversation", "distance": 8, "repeat": 1, "text": "You said on the bus, remember?", "in": 378, "out": 9, "finished": true}

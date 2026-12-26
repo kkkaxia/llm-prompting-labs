@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "promptlab"
-version = "1.0.0"
+version = "2.0.0"
 description = "Prompts tested like code: labelled examples, repeats, a baseline and an interval"
 readme = "README.md"
 license = "MIT"
@@ -18,8 +18,20 @@ dependencies = [
 [project.optional-dependencies]
 local = ["accelerate>=1.10", "gguf>=0.17", "transformers>=5.0", "torch>=2.6"]
 tokens = ["huggingface-hub>=1.0", "jinja2>=3.1", "tiktoken>=0.9", "tokenizers>=0.22"]
+optimizer = ["dspy>=3.5", "ollama>=0.6", "optuna>=4"]
 cloud = ["groq>=1.0", "ollama>=0.6"]
-dev = ["groq>=1.0", "ipykernel>=6", "nbmake>=1.5", "ollama>=0.6", "pillow>=11", "pytest>=8", "ruff>=0.9"]
+apps = ["ollama>=0.6", "python-pptx>=1.0", "streamlit>=1.40"]
+dev = [
+  "groq>=1.0",
+  "ipykernel>=6",
+  "nbmake>=1.5",
+  "ollama>=0.6",
+  "pillow>=11",
+  "pytest>=8",
+  "python-pptx>=1.0",
+  "ruff>=0.9",
+  "streamlit>=1.40",
+]
 
 [project.scripts]
 promptlab = "promptlab.__main__:main"

@@ -1,0 +1,21 @@
+{
+  "about": "Sentences on the 32 sets of slides by Llama 3.1 8B that passed the check of form and numbers. The text contradicts them or does not contain them. General remarks and praise are left out. One reading, so another reader may add or drop some.",
+  "found": [
+    {"brief": "garden", "repeat": 1, "slides": "each bed will have its own rainwater collection system", "text": "one barrel of 200 litres"},
+    {"brief": "robots", "repeat": 0, "slides": "9 robots per pair", "text": "9 robots for all pairs together"},
+    {"brief": "robots", "repeat": 2, "slides": "9 robots per pair of pupils", "text": "9 robots for all pairs together"},
+    {"brief": "robots", "repeat": 3, "slides": "No spots left", "text": "18 places, nothing about how many are taken"},
+    {"brief": "bakery", "repeat": 0, "slides": "Increased production on weekends", "text": "420 loaves on Saturdays, nothing about Sundays"},
+    {"brief": "bakery", "repeat": 3, "slides": "More bread for people in need", "text": "nothing about more bread for them on Saturdays"},
+    {"brief": "bikes", "repeat": 0, "slides": "rain affects counter readings", "text": "rain lowers the number of rides, not the work of the counter"},
+    {"brief": "bikes", "repeat": 3, "slides": "Counter adjusts for weather", "text": "the counter only counts"},
+    {"brief": "archive", "repeat": 2, "slides": "respect for individuals' privacy", "text": "faces are not named without a written source, privacy is not mentioned"},
+    {"brief": "archive", "repeat": 3, "slides": "12600 old photographs on glass plates", "text": "most of the pictures are on glass plates, not all"},
+    {"brief": "kayaks", "repeat": 0, "slides": "Trips run weekly", "text": "nothing about how often"},
+    {"brief": "heating", "repeat": 1, "slides": "Went over budget on heating", "text": "only the sum that was paid"},
+    {"brief": "bees", "repeat": 2, "slides": "Bees' hibernation period", "text": "the hives are wrapped and left in peace"},
+    {"brief": "bees", "repeat": 3, "slides": "This project aims to increase local biodiversity", "text": "nothing about the purpose"},
+    {"brief": "exams", "repeat": 0, "slides": "Boosts confidence before exams", "text": "old papers are solved, their effect is not mentioned"},
+    {"brief": "exams", "repeat": 1, "slides": "exam anxiety decreased", "text": "the survey was only about sleep"}
+  ]
+}

@@ -204,7 +204,7 @@ def draw_replies() -> None:
 
 TITLE = (
     "The smaller model sorts worse already at 0.7, long solutions of both fail at 1.5",
-    "95% intervals. Open dots: the smaller model with the limits that Ollama adds by itself.",
+    "95% intervals. Open dots: the smaller model with top-k 40 and top-p 0.9.",
 )
 
 if __name__ == "__main__":

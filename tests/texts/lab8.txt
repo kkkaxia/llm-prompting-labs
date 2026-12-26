@@ -1,0 +1,23 @@
+Two models drew {8:subjects|f} subjects as SVG code, {8:drawings of a subject|f} times each, with the same style given in three ways: in words ("navy blue and cream with one orange accent"), in codes (`#1f3a5f`, `#fff6e5`, `#f28c28`, outline 4), and in codes with one finished drawing of an envelope as an example.
+| Llama 3.1 8B, words | {8:drawings/llama3.1/words/different colours in a series|f} | {8:drawings/llama3.1/words/asked outline/value|%} | {8:drawings/llama3.1/words/shows the subject/value|%} |
+| Llama 3.1 8B, codes | {8:drawings/llama3.1/codes/different colours in a series|f1} | {8:drawings/llama3.1/codes/asked outline/value|%} | {8:drawings/llama3.1/codes/shows the subject/value|%} |
+| Llama 3.1 8B, codes and example | {8:drawings/llama3.1/codes and example/different colours in a series|f} | {8:drawings/llama3.1/codes and example/asked outline/value|%} | {8:drawings/llama3.1/codes and example/shows the subject/value|%} |
+| Gemma 3 1B, words | {8:drawings/gemma3:1b/words/different colours in a series|f} | {8:drawings/gemma3:1b/words/asked outline/value|%} | {8:drawings/gemma3:1b/words/shows the subject/value|%} |
+| Gemma 3 1B, codes | {8:drawings/gemma3:1b/codes/different colours in a series|f1} | {8:drawings/gemma3:1b/codes/asked outline/value|%} | {8:drawings/gemma3:1b/codes/shows the subject/value|%} |
+| Gemma 3 1B, codes and example | {8:drawings/gemma3:1b/codes and example/different colours in a series|f} | {8:drawings/gemma3:1b/codes and example/asked outline/value|%} | {8:drawings/gemma3:1b/codes and example/shows the subject/value|%} |
+Llama uses {8:drawings/llama3.1/words/different colours in a series|f} colours in a series, and {8:drawings/llama3.1/codes/different colours in a series|f1} when it is given codes.
+Gemma follows the colour codes at once, but draws the asked outline only after it has seen an example: {8:drawings/gemma3:1b/codes and example/asked outline/value|%} of drawings instead of {8:drawings/gemma3:1b/codes/asked outline/value|%}.
+Llama gets the parts right in {8:drawings/llama3.1/codes and example/shows the subject/value|%} of drawings at best (95% interval {8:drawings/llama3.1/codes and example/shows the subject|ci}).
+This is {8:drawings/llama3.1/codes and example against codes/shows the subject/value|p} points more than with codes alone ({8:drawings/llama3.1/codes and example against codes/shows the subject|ci}).
+Against the style in words the gain of {8:drawings/llama3.1/codes and example against words/shows the subject/value|p} points is within noise.
+Ten short texts with six or seven numbers each were turned into {8:texts|f} sets of five slides, {8:decks of a text|f} times.
+| Llama 3.1 8B, form described | {8:slides/llama3.1/described/proper JSON/value|%} | {8:slides/llama3.1/described/no number missing/value|%} | {8:slides/llama3.1/described/no number invented/value|%} | {8:slides/llama3.1/described/form and numbers/value|%} |
+| Llama 3.1 8B, form forced by a schema | {8:slides/llama3.1/schema/proper JSON/value|%} | {8:slides/llama3.1/schema/no number missing/value|%} | {8:slides/llama3.1/schema/no number invented/value|%} | {8:slides/llama3.1/schema/form and numbers/value|%} |
+| Gemma 3 1B, form described | {8:slides/gemma3:1b/described/proper JSON/value|%} | {8:slides/gemma3:1b/described/no number missing/value|%} | {8:slides/gemma3:1b/described/no number invented/value|%} | {8:slides/gemma3:1b/described/form and numbers/value|%} |
+| Gemma 3 1B, form forced by a schema | {8:slides/gemma3:1b/schema/proper JSON/value|%} | {8:slides/gemma3:1b/schema/no number missing/value|%} | {8:slides/gemma3:1b/schema/no number invented/value|%} | {8:slides/gemma3:1b/schema/form and numbers/value|%} |
+For Llama the share of sets with the right form and numbers grows by {8:slides/llama3.1/schema against described/value|p} points ({8:slides/llama3.1/schema against described|ci}).
+For Gemma nothing is gained: {8:slides/gemma3:1b/described/asked form/value|%} of its sets have the right form without a schema, and it loses numbers from the text either way.
+Llama corrected half of its {8:slides/llama3.1/repair/decks|f} bad sets, which is not more than another reply to the same text would give.
+Gemma corrected none of {8:slides/gemma3:1b/repair/decks|f} and sent {8:slides/gemma3:1b/repair/sent back unchanged|f} of them back without a change.
+It looks right, but an image model does not keep to the codes. {8:picture of a desk/near the codes/navy|%} of its pixels are near the navy of the prompt and {8:picture of a desk/near the codes/cream|%} near the cream.
+Pixels that an eye could hardly tell from one of the codes make up {8:picture of a desk/hardly different from the codes|%}.

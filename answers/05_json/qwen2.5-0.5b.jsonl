@@ -1,0 +1,900 @@
+{"form": "asked in the prompt", "id": "massive-10090", "repeat": 0, "text": "```json\n{\n  \"category\": \"cooking\",\n  \"words\": \"tuna\"\n}\n```", "in": 88, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10090", "repeat": 1, "text": "```json\n{\n  \"category\": \"cook\",\n  \"words\": \"tuna\"\n}\n```", "in": 88, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10090", "repeat": 2, "text": "```json\n{\n  \"category\": \"recipe\",\n  \"words\": \"tuna\"\n}\n```", "in": 88, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10081", "repeat": 0, "text": "```json\n{\n  \"category\": \"recipes\",\n  \"words\": \"cook, meatballs\"\n}\n```", "in": 88, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10081", "repeat": 1, "text": "```json\n{\n  \"category\": \"cooking\",\n  \"words\": \"meatballs\"\n}\n```", "in": 88, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10081", "repeat": 2, "text": "```json\n{\n  \"category\": \"cooking\",\n  \"words\": \"meatballs, cook\"\n}\n```", "in": 88, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-17119", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"check, any, mail, from, amazon\"\n}\n```", "in": 86, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-17119", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"check any mail from amazon\"\n}\n```", "in": 86, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-17119", "repeat": 2, "text": "```json\n{\n  \"category\": \"mail\",\n  \"words\": \"Amazon, mail\"\n}\n```", "in": 86, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-9977", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"search, internet, videos, cooking, italian, foods\"\n}\n```", "in": 95, "out": 31, "finished": true}
+{"form": "asked in the prompt", "id": "massive-9977", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"search, internet, youtube, videos, cooking, italian, foods\"\n}\n```", "in": 95, "out": 33, "finished": true}
+{"form": "asked in the prompt", "id": "massive-9977", "repeat": 2, "text": "```json\n{\n  \"category\": \"cook\",\n  \"words\": \"search the internet, display suitable youtube videos, cooking italian foods\"\n}\n```", "in": 95, "out": 32, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10078", "repeat": 0, "text": "```json\n{\n  \"category\": \"cook\",\n  \"words\": \"supper\"\n}\n```", "in": 87, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10078", "repeat": 1, "text": "```json\n{\n  \"category\": \"cooking\",\n  \"words\": \"supper\"\n}\n```", "in": 87, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10078", "repeat": 2, "text": "```json\n{\n  \"category\": \"cook\",\n  \"words\": \"supper\"\n}\n```", "in": 87, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12430", "repeat": 0, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"train, arrival, time, new, york\"\n}\n```", "in": 90, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12430", "repeat": 1, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"train, arrival, time, New York\"\n}\n```", "in": 90, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12430", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"train, arrival, time, new york\"\n}\n```", "in": 90, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7316", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"do i have any appointments\"\n}\n```", "in": 86, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7316", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"do i have any appointments\"\n}\n```", "in": 86, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7316", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"do i have any appointments\"\n}\n```", "in": 86, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12162", "repeat": 0, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"book, train ticket\"\n}\n```", "in": 87, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12162", "repeat": 1, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"book, train ticket\"\n}\n```", "in": 87, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12162", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"can you book a train ticket\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16375", "repeat": 0, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"compose an email to bob\"\n}\n```", "in": 86, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16375", "repeat": 1, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"compose, an, email, to, bob\"\n}\n```", "in": 86, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16375", "repeat": 2, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"compose, an, email, to, bob\"\n}\n```", "in": 86, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7666", "repeat": 0, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"meeting, tom, three, tomorrow\"\n}\n```", "in": 94, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7666", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"meeting, tom, tomorrow\"\n}\n```", "in": 94, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7666", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"meeting, tom, three, tomorrow\"\n}\n```", "in": 94, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10909", "repeat": 0, "text": "```json\n{\n  \"category\": \"lists\",\n  \"words\": \"oly\"\n}\n```", "in": 88, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10909", "repeat": 1, "text": "```json\n{\n  \"category\": \"lists\",\n  \"words\": \"lyst, my, to, me\"\n}\n```", "in": 88, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10909", "repeat": 2, "text": "```json\n{\n  \"category\": \"lists\",\n  \"words\": \"oly\"\n}\n```", "in": 88, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12722", "repeat": 0, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"train, ticket, Boston\"\n}\n```", "in": 88, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12722", "repeat": 1, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"order a train ticket to boston\"\n}\n```", "in": 88, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12722", "repeat": 2, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"train, ticket, Boston\"\n}\n```", "in": 88, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12383", "repeat": 0, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"find, taxi, book\"\n}\n```", "in": 86, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12383", "repeat": 1, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"find, taxi, book\"\n}\n```", "in": 86, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12383", "repeat": 2, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"find, taxi, book\"\n}\n```", "in": 86, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16883", "repeat": 0, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"send an email to jerry ask what time will he be home tonight\"\n}\n```", "in": 95, "out": 34, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16883", "repeat": 1, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"send, an, email, to, jerry, ask, what, time, will, he, be, home, tonight\"\n}\n```", "in": 95, "out": 46, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16883", "repeat": 2, "text": "```\n{\n  \"category\": \"email\",\n  \"words\": \"send an email\"\n}\n```", "in": 95, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10501", "repeat": 0, "text": "```json\n{\n  \"category\": \"grocery\",\n  \"words\": \"add, broccoli, to, my, grocery, list\"\n}\n```", "in": 87, "out": 32, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10501", "repeat": 1, "text": "```json\n{\n  \"category\": \"grocery\",\n  \"words\": \"add, broccoli, grocery, list\"\n}\n```", "in": 87, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10501", "repeat": 2, "text": "```json\n{\n  \"category\": \"grocery\",\n  \"words\": \"grocery, broccoli, add, to, my, grocery, list\"\n}\n```", "in": 87, "out": 35, "finished": true}
+{"form": "asked in the prompt", "id": "massive-8366", "repeat": 0, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"make, march, eighteen, a, repeating, appointment, for, pearl's, birthday\"\n}\n```", "in": 91, "out": 38, "finished": true}
+{"form": "asked in the prompt", "id": "massive-8366", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"make, march, eighteen, a, repeating, appointment, for, pearl's, birthday\"\n}\n```", "in": 91, "out": 38, "finished": true}
+{"form": "asked in the prompt", "id": "massive-8366", "repeat": 2, "text": "```json\n{\n  \"category\": \"calendar\",\n  \"words\": \"make, march, eighteen, a, repeating, appointment, pearl's, birthday\"\n}\n```", "in": 91, "out": 36, "finished": true}
+{"form": "asked in the prompt", "id": "massive-6937", "repeat": 0, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"noon to get lunch with boss\"\n}\n```", "in": 90, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-6937", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"set reminder for noon to get lunch with boss\"\n}\n```", "in": 90, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-6937", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"set reminder, noon, to, get, lunch, with, boss\"\n}\n```", "in": 90, "out": 34, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7232", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"events next week\"\n}\n```", "in": 87, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7232", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"events next week\"\n}\n```", "in": 87, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7232", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"events next week\"\n}\n```", "in": 87, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10570", "repeat": 0, "text": "```json\n{\n  \"category\": \"lists\",\n  \"words\": \"check, my, to do list\"\n}\n```", "in": 86, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10570", "repeat": 1, "text": "```json\n{\n  \"category\": \"lists\",\n  \"words\": \"check, my, to do list\"\n}\n```", "in": 86, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10570", "repeat": 2, "text": "```json\n{\n  \"category\": \"list\",\n  \"words\": \"check, my, to do, list\"\n}\n```", "in": 86, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10055", "repeat": 0, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"fried chicken\"\n}\n```", "in": 88, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10055", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"fried chicken\"\n}\n```", "in": 88, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10055", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"what's the recipe for fried chicken\"\n}\n```", "in": 88, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10226", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"let me know the recipe for preparing pasta\"\n}\n```", "in": 89, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10226", "repeat": 1, "text": "```json\n{\n  \"category\": \"recipe\",\n  \"words\": \"preparing pasta\"\n}\n```", "in": 89, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10226", "repeat": 2, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"pasta\"\n}\n```", "in": 89, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12446", "repeat": 0, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"can you tell me the times the train leaves for chicago\"\n}\n```", "in": 92, "out": 31, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12446", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"can you tell me the times the train leaves for chicago\"\n}\n```", "in": 92, "out": 31, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12446", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"can you tell me the times the train leaves for chicago\"\n}\n```", "in": 92, "out": 31, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1593", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"from world news\"\n}\n```", "in": 86, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1593", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"world news\"\n}\n```", "in": 86, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1593", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"world news\"\n}\n```", "in": 86, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-2870", "repeat": 0, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"ally tell me my alarms\"\n}\n```", "in": 87, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-2870", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"olyll\"\n}\n```", "in": 87, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-2870", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"ally tell me my alarms\"\n}\n```", "in": 87, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5721", "repeat": 0, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"tomorrows, weather, this, area\"\n}\n```", "in": 90, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5721", "repeat": 1, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"tomorrows, weather, in, this, area\"\n}\n```", "in": 90, "out": 31, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5721", "repeat": 2, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"show me tomorrows weather in this area\"\n}\n```", "in": 90, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5321", "repeat": 0, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"show, weather\"\n}\n```", "in": 83, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5321", "repeat": 1, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"show weather\"\n}\n```", "in": 83, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5321", "repeat": 2, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"show, weather\"\n}\n```", "in": 83, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-15911", "repeat": 0, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"prepare, email, susan\"\n}\n```", "in": 86, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-15911", "repeat": 1, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"prepare, email, susan\"\n}\n```", "in": 86, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-15911", "repeat": 2, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"prepare, email, susan\"\n}\n```", "in": 86, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12244", "repeat": 0, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"book, taxi, go, movies, at, one\"\n}\n```", "in": 91, "out": 31, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12244", "repeat": 1, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"book, a, taxi, go, to, the, movies, at, one\"\n}\n```", "in": 91, "out": 37, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12244", "repeat": 2, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"book, taxi, to, go, to, movies\"\n}\n```", "in": 91, "out": 31, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7539", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"do i have anything going on\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7539", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"do i have anything going on\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7539", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"do i have anything going on\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-6801", "repeat": 0, "text": "```json\n{\n  \"category\": \"calendar\",\n  \"words\": \"show me my meetings this friday\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-6801", "repeat": 1, "text": "```json\n{\n  \"category\": \"calendar\",\n  \"words\": \"meetings, this, friday\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-6801", "repeat": 2, "text": "```json\n{\n  \"category\": \"calendar\",\n  \"words\": \"show me my meetings this friday\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10045", "repeat": 0, "text": "```json\n{\n  \"category\": \"recipe\",\n  \"words\": \"recipe, homemade, chicken noodle soup\"\n}\n```", "in": 93, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10045", "repeat": 1, "text": "```json\n{\n  \"category\": \"recipes\",\n  \"words\": \"recipe, homemade, chicken noodle soup\"\n}\n```", "in": 93, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10045", "repeat": 2, "text": "```json\n{\n  \"category\": \"recipe\",\n  \"words\": \"can you give me a recipe for homemade chicken noodle soup\"\n}\n```", "in": 93, "out": 32, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5016", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"share market ups and downs\"\n}\n```", "in": 91, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5016", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"share market ups and downs\"\n}\n```", "in": 91, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5016", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"share market ups and downs\"\n}\n```", "in": 91, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-2921", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"c. n. n. website\"\n}\n```", "in": 95, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-2921", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"c. n. n.\"\n}\n```", "in": 95, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-2921", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"c.n. n.\"\n}\n```", "in": 95, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-588", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"new news for today\"\n}\n```", "in": 87, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-588", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"new news\"\n}\n```", "in": 87, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-588", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"new, news, for, today\"\n}\n```", "in": 87, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4319", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"i need to get up at ten tomorrow\"\n}\n```", "in": 89, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4319", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"get up, tomorrow\"\n}\n```", "in": 89, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4319", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"i need to get up at ten tomorrow\"\n}\n```", "in": 89, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12150", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"olyt\"\n}\n```", "in": 94, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12150", "repeat": 1, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"oly, book, me, a, ticket, to, paris, on, eurostar, this, weekend\"\n}\n```", "in": 94, "out": 42, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12150", "repeat": 2, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"olly, book, me, a, ticket, to, paris, eurostar, this, weekend\"\n}\n```", "in": 94, "out": 41, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4492", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"latest crime statistics\"\n}\n```", "in": 90, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4492", "repeat": 1, "text": "```\n{\n  \"category\": \"news\",\n  \"words\": \"latest crime statistics\"\n}\n```", "in": 90, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4492", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"latest crime statistics\"\n}\n```", "in": 90, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10016", "repeat": 0, "text": "```json\n{\n  \"category\": \"calender\",\n  \"words\": \"thanksgiving, turkey, cooking, procedure, five\"\n}\n```", "in": 91, "out": 31, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10016", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"thanksgiving turkey, cooking, procedure, in, five\"\n}\n```", "in": 91, "out": 31, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10016", "repeat": 2, "text": "```json\n{\n  \"category\": \"list\",\n  \"words\": \"thanksgiving turkey cooking procedure in five sentences\"\n}\n```", "in": 91, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7461", "repeat": 0, "text": "```json\n{\n  \"category\": \"calendar\",\n  \"words\": \"invite, people, to, the, calendar\"\n}\n```", "in": 87, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7461", "repeat": 1, "text": "```json\n{\n  \"category\": \"calendar\",\n  \"words\": \"invite people to the calendar event\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7461", "repeat": 2, "text": "```json\n{\n  \"category\": \"calendar\",\n  \"words\": \"invite people to the calendar event\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1160", "repeat": 0, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"how cold will it get, each night this week\"\n}\n```", "in": 90, "out": 30, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1160", "repeat": 1, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"how cold will it get\"\n}\n```", "in": 90, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1160", "repeat": 2, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"how cold will it get each night this week\"\n}\n```", "in": 90, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-63", "repeat": 0, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"alarms\"\n}\n```", "in": 86, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-63", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"alarms\"\n}\n```", "in": 86, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-63", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"alarms\"\n}\n```", "in": 86, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4851", "repeat": 0, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"is, my, alarm, set\"\n}\n```", "in": 85, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4851", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": 3\n}\n```", "in": 85, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4851", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"is, my, alarm, set\"\n}\n```", "in": 85, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4712", "repeat": 0, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"do not wake, me, up, tomorrow\"\n}\n```", "in": 87, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4712", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"do not wake\"\n}\n```", "in": 87, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4712", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"do not wake me up, tomorrow\"\n}\n```", "in": 87, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-279", "repeat": 0, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"forecast, berlin\"\n}\n```", "in": 88, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-279", "repeat": 1, "text": "```json\n{\n  \"category\": \"forecast\",\n  \"words\": \"berlin, forecast\"\n}\n```", "in": 88, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-279", "repeat": 2, "text": "```json\n{\n  \"category\": \"forecast\",\n  \"words\": \"berlin\"\n}\n```", "in": 88, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-366", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"latest news\"\n}\n```", "in": 87, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-366", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"latest news\"\n}\n```", "in": 87, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-366", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"latest\"\n}\n```", "in": 87, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12437", "repeat": 0, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"commute, time, theater\"\n}\n```", "in": 89, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12437", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"commute time, theater\"\n}", "in": 89, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12437", "repeat": 2, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"commute, time, theater\"\n}\n```", "in": 89, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-6865", "repeat": 0, "text": "```json\n{\n  \"category\": \"notification\",\n  \"words\": \"set up, notification, about, tomorrow, meeting, at, ten\"\n}\n```", "in": 91, "out": 34, "finished": true}
+{"form": "asked in the prompt", "id": "massive-6865", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"set up, notification, about, tomorrow, meeting, ten\"\n}\n```", "in": 91, "out": 32, "finished": true}
+{"form": "asked in the prompt", "id": "massive-6865", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"set up, notification, about, tomorrow, meeting, at, ten\"\n}\n```", "in": 91, "out": 34, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10815", "repeat": 0, "text": "```json\n{\n  \"category\": \"shopping\",\n  \"words\": \"toothpaste, shopping, list\"\n}\n```", "in": 88, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10815", "repeat": 1, "text": "```json\n{\n  \"category\": \"shopping\",\n  \"words\": \"add toothpaste, shopping, list\"\n}\n```", "in": 88, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10815", "repeat": 2, "text": "```json\n{\n  \"category\": \"shopping\",\n  \"words\": \"add toothpaste, shopping list\"\n}\n```", "in": 88, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4921", "repeat": 0, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"turn off my first alarm\"\n}\n```", "in": 86, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4921", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"turn off my first alarm\"\n}\n```", "in": 86, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4921", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"turn off my first alarm\"\n}\n```", "in": 86, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12608", "repeat": 0, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"schedule, taxi, pickup, for, monday, at, noon\"\n}\n```", "in": 88, "out": 33, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12608", "repeat": 1, "text": "```json\n{\"category\": \"transport\", \"words\": \"schedule, taxi, pickup, monday, noon\"}\n```", "in": 88, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12608", "repeat": 2, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"pickup, taxi, Monday, noon\"\n}\n```", "in": 88, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1617", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"politics\"\n}\n```", "in": 91, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1617", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"politics, alert\"\n}\n```", "in": 91, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1617", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"politics\"\n}\n```", "in": 91, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1913", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"wake me up\"\n}\n```", "in": 87, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1913", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"wake, me, up, at, five, am\"\n}\n```", "in": 87, "out": 31, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1913", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"wake, me, up, at, five, am\"\n}\n```", "in": 87, "out": 31, "finished": true}
+{"form": "asked in the prompt", "id": "massive-862", "repeat": 0, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"settings\"\n}\n```", "in": 83, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-862", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"settings\"\n}\n```", "in": 83, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-862", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"settings\"\n}\n```", "in": 83, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-15777", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"new\"\n}\n```", "in": 88, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-15777", "repeat": 1, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"email\"\n}\n```", "in": 88, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-15777", "repeat": 2, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"new, emails\"\n}\n```", "in": 88, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7609", "repeat": 0, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"remove, meeting, reminder, for, tuesday\"\n}\n```", "in": 87, "out": 30, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7609", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"remove meeting reminder for tuesday\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7609", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"remove meeting reminder for tuesday\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-951", "repeat": 0, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"new york\"\n}\n```", "in": 91, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-951", "repeat": 1, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"new york\"\n}\n```", "in": 91, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-951", "repeat": 2, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"weather like, new york\"\n}\n```", "in": 91, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-14648", "repeat": 0, "text": "```json\n{\n  \"category\": \"recipe\",\n  \"words\": \"please\"\n}\n```", "in": 83, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-14648", "repeat": 1, "text": "```json\n{\n  \"category\": \"recipe\",\n  \"words\": \"recipe please\"\n}\n```", "in": 83, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-14648", "repeat": 2, "text": "```json\n{\n  \"category\": \"recipe\",\n  \"words\": \"recipe please\"\n}\n```", "in": 83, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-2638", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"trump\"\n}", "in": 86, "out": 18, "finished": true}
+{"form": "asked in the prompt", "id": "massive-2638", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"trump news\"\n}\n```", "in": 86, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-2638", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"trump\"\n}\n```", "in": 86, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-832", "repeat": 0, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"tomorrow\"\n}\n```", "in": 90, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-832", "repeat": 1, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"predetermined, weather, for, tomorrow\"\n}\n```", "in": 90, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-832", "repeat": 2, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"tomorrows\"\n}\n```", "in": 90, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4355", "repeat": 0, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"where, i, am\"\n}\n```", "in": 88, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4355", "repeat": 1, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"where, i, am\"\n}\n```", "in": 88, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4355", "repeat": 2, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"weather, where, i, am\"\n}\n```", "in": 88, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12159", "repeat": 0, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"uber, for\"\n}\n```", "in": 88, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12159", "repeat": 1, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"book, uber\"\n}\n```", "in": 88, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12159", "repeat": 2, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"uber\"\n}\n```", "in": 88, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-178", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"international\"\n}\n```", "in": 85, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-178", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"international news\"\n}\n```", "in": 85, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-178", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"international news\"\n}\n```", "in": 85, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10786", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"clear my activities list for today\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10786", "repeat": 1, "text": "```json\n{\n  \"category\": \"lists\",\n  \"words\": \"clear my activities list for today\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10786", "repeat": 2, "text": "```json\n{\n  \"category\": \"lists\",\n  \"words\": \"clear my activities list for today\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4391", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"c. n. n.\"\n}\n```", "in": 91, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4391", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"headlines,c. n. n.\"\n}\n```", "in": 91, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4391", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"headlines, c. n. n.\"\n}\n```", "in": 91, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12473", "repeat": 0, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"how, do, i, get, home, from, here\"\n}\n```", "in": 88, "out": 33, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12473", "repeat": 1, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"home, how, get, from, here\"\n}\n```", "in": 88, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12473", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"how, i, get, home, from, here\"\n}\n```", "in": 88, "out": 31, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10645", "repeat": 0, "text": "```json\n{\n  \"category\": \"shopping\",\n  \"words\": \"red wine, shopping list\"\n}\n```", "in": 88, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10645", "repeat": 1, "text": "```json\n{\n  \"category\": \"shopping\",\n  \"words\": \"add red wine, shopping list\"\n}\n```", "in": 88, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10645", "repeat": 2, "text": "```json\n{\n  \"category\": \"shopping\",\n  \"words\": \"add red wine to my shopping list\"\n}\n```", "in": 88, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-399", "repeat": 0, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"remove the first alarm\"\n}\n```", "in": 85, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-399", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": 1\n}\n```", "in": 85, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-399", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"remove\"\n}\n```", "in": 85, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16729", "repeat": 0, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"respond, to, my, email, from, bob, letting, them, know, i, ll, see, them, tomorrow\"\n}\n```", "in": 95, "out": 47, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16729", "repeat": 1, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"respond to my email from bob letting them know i'll see them tomorrow\"\n}\n```", "in": 95, "out": 34, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16729", "repeat": 2, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"respond to my, i'll see them, tomorrow\"\n}\n```", "in": 95, "out": 30, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4017", "repeat": 0, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"removerecid\"\n}\n```", "in": 87, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4017", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"get rid of my current alarms\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4017", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"current, alarms\"\n}\n```", "in": 87, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10709", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"add this to the list\"\n}\n```", "in": 86, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10709", "repeat": 1, "text": "```json\n{\n  \"category\": \"lists\",\n  \"words\": \"add this to the list\"\n}\n```", "in": 86, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10709", "repeat": 2, "text": "```json\n{\n  \"category\": \"lists\",\n  \"words\": \"add this to the list\"\n}\n```", "in": 86, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16529", "repeat": 0, "text": "```json\n{\n  \"category\": \"calendar\",\n  \"words\": \"check mom's number\"\n}\n```", "in": 85, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16529", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"check mom's number\"\n}\n```", "in": 85, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16529", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"check, mom's\"\n}\n```", "in": 85, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10019", "repeat": 0, "text": "```json\n{\n  \"category\": \"cook\",\n  \"words\": \"bake, twelve, oatmeal, cookies\"\n}\n```", "in": 92, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10019", "repeat": 1, "text": "```json\n{\n  \"category\": \"cook\",\n  \"words\": \"bake, twelve, oatmeal\"\n}\n```", "in": 92, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10019", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"bake, twelve, oatmeal, cookies\"\n}\n```", "in": 92, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5722", "repeat": 0, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"seven day forecast for this week\"\n}\n```", "in": 89, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5722", "repeat": 1, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"forecast, this, week\"\n}\n```", "in": 89, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5722", "repeat": 2, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"seven day forecast for this week\"\n}\n```", "in": 89, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5930", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"breaking news from the huffington post\"\n}\n```", "in": 90, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5930", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"huffington post\"\n}\n```", "in": 90, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5930", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"huffington post\"\n}\n```", "in": 90, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16914", "repeat": 0, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": 4\n}\n```", "in": 88, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16914", "repeat": 1, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"do i have emails from this sender\"\n}\n```", "in": 88, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16914", "repeat": 2, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"do i have emails from this sender\"\n}\n```", "in": 88, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10679", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"what is on my to do list today\"\n}\n```", "in": 89, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10679", "repeat": 1, "text": "```json\n{\n  \"category\": \"list\",\n  \"words\": \"on, my, to, do, list, today\"\n}\n```", "in": 89, "out": 31, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10679", "repeat": 2, "text": "```json\n{\n  \"category\": \"list\",\n  \"words\": \"command\"\n}\n```", "in": 89, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-11146", "repeat": 0, "text": "```json\n{\n  \"category\": \"calendar\",\n  \"words\": \"add business contacts to contact list\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-11146", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"add business contacts to contact list\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-11146", "repeat": 2, "text": "```json\n{\n  \"category\": \"contact\",\n  \"words\": \"add,business,contacts,contact,list\"\n}\n```", "in": 87, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12856", "repeat": 0, "text": "```json\n{\n  \"category\": \"directions\",\n  \"words\": 5\n}\n```", "in": 83, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12856", "repeat": 1, "text": "```json\n{\n  \"category\": \"directions\",\n  \"words\": \"please\"\n}\n```", "in": 83, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12856", "repeat": 2, "text": "```json\n{\n  \"category\": \"directions\",\n  \"words\": \"directions please\"\n}\n```", "in": 83, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7503", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"where in d. c. is that meeting at one p. m. on friday\"\n}\n```", "in": 98, "out": 37, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7503", "repeat": 1, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"d. c. is that meeting at one p. m. on friday\"\n}\n```", "in": 98, "out": 35, "finished": true}
+{"form": "asked in the prompt", "id": "massive-7503", "repeat": 2, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": 14\n}\n```", "in": 98, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10757", "repeat": 0, "text": "```json\n{\n  \"category\": \"shopping\",\n  \"words\": \"shopping list\"\n}\n```", "in": 88, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10757", "repeat": 1, "text": "```json\n{\n  \"category\": \"shopping\",\n  \"words\": \"shopping list\"\n}\n```", "in": 88, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10757", "repeat": 2, "text": "```json\n{\n  \"category\": \"shopping\",\n  \"words\": \"shopping list\"\n}\n```", "in": 88, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4400", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"trending, articles, new york times\"\n}\n```", "in": 91, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4400", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"trending, articles, new york times\"\n}\n```", "in": 91, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-4400", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"trending, articles, new york times\"\n}\n```", "in": 91, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-3338", "repeat": 0, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"largo\"\n}\n```", "in": 85, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-3338", "repeat": 1, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"largo\"\n}\n```", "in": 85, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-3338", "repeat": 2, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"Largo\"\n}\n```", "in": 85, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-319", "repeat": 0, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"barcelona, two, days\"\n}\n```", "in": 92, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-319", "repeat": 1, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"tell me, the, weather, in, barcelona, in, two, days, from, now\"\n}\n```", "in": 92, "out": 40, "finished": true}
+{"form": "asked in the prompt", "id": "massive-319", "repeat": 2, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"weather in barcelona in two days from now\"\n}\n```", "in": 92, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5122", "repeat": 0, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"default alarm is set\"\n}\n```", "in": 87, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5122", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"default\"\n}\n```", "in": 87, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5122", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"default alarm is set\"\n}\n```", "in": 87, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16221", "repeat": 0, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"pull up kate's email and write that i will let her know\"\n}\n```", "in": 95, "out": 34, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16221", "repeat": 1, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"pull up kate's email and write that i will let her know\"\n}\n```", "in": 95, "out": 34, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16221", "repeat": 2, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"pull up kate's email and write that i will let her know\"\n}\n```", "in": 95, "out": 34, "finished": true}
+{"form": "asked in the prompt", "id": "massive-8100", "repeat": 0, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"my,appointments,to,reschedule\"\n}\n```", "in": 87, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-8100", "repeat": 1, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"appointment, reschedule\"\n}\n```", "in": 87, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-8100", "repeat": 2, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"my,appointments,to,reschedule\"\n}\n```", "in": 87, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-11250", "repeat": 0, "text": "```json\n{\n  \"category\": \"grocery\",\n  \"words\": \"grocery, list, to, me\"\n}\n```", "in": 88, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-11250", "repeat": 1, "text": "```json\n{\n  \"category\": \"grocery\",\n  \"words\": \"grocery, list\"\n}\n```", "in": 88, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-11250", "repeat": 2, "text": "```json\n{\n  \"category\": \"list\",\n  \"words\": \"grocery, list\"\n}\n```", "in": 88, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-15213", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"trending, now\"\n}\n```", "in": 86, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-15213", "repeat": 1, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"trending, now\"\n}\n```", "in": 86, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-15213", "repeat": 2, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"trending\"\n}\n```", "in": 86, "out": 22, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1904", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"get me match highlights\"\n}\n```", "in": 85, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1904", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"get me match highlights\"\n}", "in": 85, "out": 20, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1904", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"get me match highlights\"\n}\n```", "in": 85, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-2098", "repeat": 0, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"world, these, days\"\n}\n```", "in": 90, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-2098", "repeat": 1, "text": "```json\n{\n  \"category\": \"world\",\n  \"words\": \"in the world these days\"\n}\n```", "in": 90, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-2098", "repeat": 2, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"what's going on in the world these days\"\n}\n```", "in": 90, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-8853", "repeat": 0, "text": "{\n  \"category\": \"clear\",\n  \"words\": \"my next activity\"\n}", "in": 85, "out": 19, "finished": true}
+{"form": "asked in the prompt", "id": "massive-8853", "repeat": 1, "text": "```json\n{\n  \"category\": \"clear\",\n  \"words\": \"my next activity\"\n}\n```", "in": 85, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-8853", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"clear my next activity\"\n}\n```", "in": 85, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-8916", "repeat": 0, "text": "```json\n{\n  \"category\": \"calendar\",\n  \"words\": \"my schedule, day\"\n}\n```", "in": 88, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-8916", "repeat": 1, "text": "```json\n{\n  \"category\": \"calendar\",\n  \"words\": \"my schedule for the day\"\n}\n```", "in": 88, "out": 25, "finished": true}
+{"form": "asked in the prompt", "id": "massive-8916", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"what is my schedule for the day\"\n}\n```", "in": 88, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1264", "repeat": 0, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"is, my, alarm, set, for, tomorrow, morning\"\n}\n```", "in": 88, "out": 33, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1264", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"is my alarm set for tomorrow morning\"\n}\n```", "in": 88, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1264", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"my, alarm, set, for, tomorrow, morning\"\n}\n```", "in": 88, "out": 31, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12366", "repeat": 0, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"is there a\"\n}\n```", "in": 93, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12366", "repeat": 1, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"is there a connecting train from london to paris and what time\"\n}\n```", "in": 93, "out": 32, "finished": true}
+{"form": "asked in the prompt", "id": "massive-12366", "repeat": 2, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"is there a connecting train from london to paris and what time\"\n}\n```", "in": 93, "out": 32, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5475", "repeat": 0, "text": "```json\n{\n  \"category\": \"news\",\n  \"words\": \"i need you to get me up at six am\"\n}\n```", "in": 91, "out": 30, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5475", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"get me up\"\n}\n```", "in": 91, "out": 23, "finished": true}
+{"form": "asked in the prompt", "id": "massive-5475", "repeat": 2, "text": "```json\n{\n  \"category\": \"transport\",\n  \"words\": \"up, at, six, am\"\n}\n```", "in": 91, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-2611", "repeat": 0, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"forecast\"\n}\n```", "in": 84, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-2611", "repeat": 1, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"forecast\"\n}\n```", "in": 84, "out": 21, "finished": true}
+{"form": "asked in the prompt", "id": "massive-2611", "repeat": 2, "text": "```json\n{\n  \"category\": \"weather\",\n  \"words\": \"current, weather forecast\"\n}\n```", "in": 84, "out": 24, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1719", "repeat": 0, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"set alarm, monday, morning, six am\"\n}\n```", "in": 89, "out": 29, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1719", "repeat": 1, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"set alarm, only, monday, morning, six, am\"\n}\n```", "in": 89, "out": 32, "finished": true}
+{"form": "asked in the prompt", "id": "massive-1719", "repeat": 2, "text": "```json\n{\n  \"category\": \"alarm\",\n  \"words\": \"set alarm of only monday morning six am\"\n}\n```", "in": 89, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16038", "repeat": 0, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"hey, has, john, sent, me, any, email, lately\"\n}\n```", "in": 89, "out": 35, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16038", "repeat": 1, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"hey, has, john, sent, me, any, email, lately\"\n}\n```", "in": 89, "out": 35, "finished": true}
+{"form": "asked in the prompt", "id": "massive-16038", "repeat": 2, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"hey, has, john, sent, me, any, email, lately\"\n}\n```", "in": 89, "out": 35, "finished": true}
+{"form": "asked in the prompt", "id": "massive-17113", "repeat": 0, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"create, email, to, yulia\"\n}\n```", "in": 86, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-17113", "repeat": 1, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"create, email, to, yulia\"\n}\n```", "in": 86, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-17113", "repeat": 2, "text": "```json\n{\n  \"category\": \"email\",\n  \"words\": \"create, email, to, yulia\"\n}\n```", "in": 86, "out": 28, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10038", "repeat": 0, "text": "```json\n{\n  \"category\": \"cooking\",\n  \"words\": \"good, ideas, cooking\"\n}\n```", "in": 87, "out": 26, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10038", "repeat": 1, "text": "```json\n{\n  \"category\": \"cook\",\n  \"words\": \"good, ideas, for, cooking\"\n}\n```", "in": 87, "out": 27, "finished": true}
+{"form": "asked in the prompt", "id": "massive-10038", "repeat": 2, "text": "```json\n{\n  \"category\": \"cook\",\n  \"words\": \"good, ideas, cooking\"\n}\n```", "in": 87, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-10090", "repeat": 0, "text": "{\n  \"category\": \"recipe\",\n  \"words\": \"tuna\"\n}", "in": 88, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-10090", "repeat": 1, "text": "{\n  \"category\": \"recipes\",\n  \"words\": \"tuna\"\n}", "in": 88, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-10090", "repeat": 2, "text": "{\n  \"category\": \"recipe\",\n  \"words\": \"tuna\"\n}", "in": 88, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-10081", "repeat": 0, "text": "{\n  \"category\": \"cook\",\n  \"words\": \"meatballs\"\n}", "in": 88, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-10081", "repeat": 1, "text": "{\n  \"category\": \"cooking\",\n  \"words\": \"meatballs\"\n}", "in": 88, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-10081", "repeat": 2, "text": "{\n  \"category\": \"cook\",\n  \"words\": \"meatballs\"\n}", "in": 88, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-17119", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"check any mail from amazon\"\n}", "in": 86, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-17119", "repeat": 1, "text": "{\n  \"category\": \"mail\",\n  \"words\": \"any mail from amazon\"\n}", "in": 86, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-17119", "repeat": 2, "text": "{\n  \"category\": \"mail\",\n  \"words\": \"amazon, any\"\n}", "in": 86, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-9977", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"search, internet, videos, suitable, cook, italian, cooking, youtube\"\n}", "in": 95, "out": 31, "finished": true}
+{"form": "JSON mode", "id": "massive-9977", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"search, internet, youtube, cooking, italian, videos\"\n}", "in": 95, "out": 27, "finished": true}
+{"form": "JSON mode", "id": "massive-9977", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"search internet, display suitable youtube videos, cooking italian foods\"\n}", "in": 95, "out": 27, "finished": true}
+{"form": "JSON mode", "id": "massive-10078", "repeat": 0, "text": "{\n  \"category\": \"cooking\",\n  \"words\": \"supper\"\n}", "in": 87, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-10078", "repeat": 1, "text": "{\n  \"category\": \"cook\",\n  \"words\": \"supper\"\n}", "in": 87, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-10078", "repeat": 2, "text": "{\n  \"category\": \"cook\",\n  \"words\": \"supper\"\n}", "in": 87, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-12430", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"new york train\"\n}", "in": 90, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-12430", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"train, arrival, time, new york\"\n}", "in": 90, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-12430", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"train, arrival, time, new york\"\n}", "in": 90, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-7316", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"appointments\"\n}", "in": 86, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-7316", "repeat": 1, "text": "{\n  \"category\": \"alarmed\",\n  \"words\": \"appointments\"\n}", "in": 86, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-7316", "repeat": 2, "text": "{\n  \"category\": \"calendar\",\n  \"words\": \"do i have any appointments\"\n}", "in": 86, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-12162", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"train ticket\"\n}", "in": 87, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-12162", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"train ticket\"\n}", "in": 87, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-12162", "repeat": 2, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"book, train, ticket\"\n}", "in": 87, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-16375", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": \"compose, an, email, to, bob\"\n}", "in": 86, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-16375", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": \"compose, an, email, to, bob\"\n}", "in": 86, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-16375", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": \"compose an email to bob\"\n}", "in": 86, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-7666", "repeat": 0, "text": "{\n  \"category\": \"transient\",\n  \"words\": \"you\",\n  \"count\": 1\n}", "in": 94, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-7666", "repeat": 1, "text": "{\n  \"category\": \"transcribe\",\n  \"words\": \"will you mark that i have a meeting with tom at three tomorrow\"\n}", "in": 94, "out": 30, "finished": true}
+{"form": "JSON mode", "id": "massive-7666", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"will you mark that i have a meeting with tom at three tomorrow\"\n}", "in": 94, "out": 29, "finished": true}
+{"form": "JSON mode", "id": "massive-10909", "repeat": 0, "text": "{\"category\": \"lists\", \"words\": \"read my lists to me\"}", "in": 88, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-10909", "repeat": 1, "text": "{\n  \"category\": \"lists\",\n  \"words\": \"my, lists, to, me\"\n}", "in": 88, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-10909", "repeat": 2, "text": "{\n  \"category\": \"lists\",\n  \"words\": \"oly\"\n}", "in": 88, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-12722", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"train, ticket, Boston\"\n}", "in": 88, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-12722", "repeat": 1, "text": "{\n  \"category\": \"notification\",\n  \"words\": \"order a train ticket to boston\"\n}", "in": 88, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-12722", "repeat": 2, "text": "{\n  \"category\": \"travel\",\n  \"words\": \"order a train ticket, to, boston\"\n}", "in": 88, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-12383", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"find a taxi to book\"\n}", "in": 86, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-12383", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"find a taxi to book\"\n}", "in": 86, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-12383", "repeat": 2, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"find, taxi, book\"\n}", "in": 86, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-16883", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": \"send an email to, jerry, ask, what time, will, he, be, home, tonight\"\n}", "in": 95, "out": 38, "finished": true}
+{"form": "JSON mode", "id": "massive-16883", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": \"send, email, to, jerry, ask, what, time, will, he, be, home, tonight\"\n}", "in": 95, "out": 40, "finished": true}
+{"form": "JSON mode", "id": "massive-16883", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": \"send, email, to, jerry, ask, what, time, will, he, be, home, tonight\"\n}", "in": 95, "out": 40, "finished": true}
+{"form": "JSON mode", "id": "massive-10501", "repeat": 0, "text": "{\n  \"category\": \"grocery\",\n  \"words\": \"add broccoli, grocery list\"\n}", "in": 87, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-10501", "repeat": 1, "text": "{\n  \"category\": \"grocery\",\n  \"words\": \"grocery, add, broccoli, to, my, grocery, list\"\n}", "in": 87, "out": 31, "finished": true}
+{"form": "JSON mode", "id": "massive-10501", "repeat": 2, "text": "{\n  \"category\": \"grocery\",\n  \"words\": \"add, broccoli, to, my, grocery, list\"\n}", "in": 87, "out": 28, "finished": true}
+{"form": "JSON mode", "id": "massive-8366", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"make, march, eighteen, a repeating, appointment, pearl's, birthday\"\n}", "in": 91, "out": 31, "finished": true}
+{"form": "JSON mode", "id": "massive-8366", "repeat": 1, "text": "{\n  \"category\": \"calendar\",\n  \"words\": \"make, march, eighteen, a, repeating, appointment, for, pearl, s, birthday\"\n}", "in": 91, "out": 35, "finished": true}
+{"form": "JSON mode", "id": "massive-8366", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"make, march, eighteen, a, repeating, appointment, for, pearl's, birthday\"\n}", "in": 91, "out": 34, "finished": true}
+{"form": "JSON mode", "id": "massive-6937", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"set, reminder, for, noon, to, get, lunch, with, boss\"\n}", "in": 90, "out": 33, "finished": true}
+{"form": "JSON mode", "id": "massive-6937", "repeat": 1, "text": "{ \"category\": \"reminder\", \"words\": \"no noon to get lunch with boss\" }", "in": 90, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-6937", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"set, reminder, for, noon, to, get, lunch, with, boss\"\n}", "in": 90, "out": 33, "finished": true}
+{"form": "JSON mode", "id": "massive-7232", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"events, next, week\"\n}", "in": 87, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-7232", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"events, next, week\"\n}", "in": 87, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-7232", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"events, next week\"\n}", "in": 87, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-10570", "repeat": 0, "text": "{\n  \"category\": \"list\",\n  \"words\": \"check\"\n}", "in": 86, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-10570", "repeat": 1, "text": "{\n  \"category\": \"lists\",\n  \"words\": \"check, my, to, do, list\"\n}", "in": 86, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-10570", "repeat": 2, "text": "{\n  \"category\": \"list\",\n  \"words\": \"my, to do, list\"\n}", "in": 86, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-10055", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"what's the recipe for fried chicken\"\n}", "in": 88, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-10055", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"fried chicken\"\n}", "in": 88, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-10055", "repeat": 2, "text": "{\n  \"category\": \"recipe\",\n  \"words\": \"fried chicken\"\n}", "in": 88, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-10226", "repeat": 0, "text": "{\n  \"category\": \"recipe\",\n  \"words\": \"pasta, cooking\"\n}", "in": 89, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-10226", "repeat": 1, "text": "{\n  \"category\": \"recipe\",\n  \"words\": \"pasta\"\n}", "in": 89, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-10226", "repeat": 2, "text": "{\n  \"category\": \"recipe\",\n  \"words\": \"pasta\"\n}", "in": 89, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-12446", "repeat": 0, "text": "{\"category\": \"news\", \"words\": \"train, times, chicago\"}", "in": 92, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-12446", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"can you tell me the times the train leaves for chicago\"\n}", "in": 92, "out": 27, "finished": true}
+{"form": "JSON mode", "id": "massive-12446", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"train, chicago, times\"\n}", "in": 92, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-1593", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"set notification from world news\"\n}", "in": 86, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-1593", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"set notification from world news\"\n}", "in": 86, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-1593", "repeat": 2, "text": "{\"category\": \"news\", \"words\": \"world news\"}", "in": 86, "out": 14, "finished": true}
+{"form": "JSON mode", "id": "massive-2870", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"ally, my\"\n}", "in": 87, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-2870", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"oly\"\n}", "in": 87, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-2870", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"ally\"\n}", "in": 87, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-5721", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"show me tomorrows weather in this area\"\n}", "in": 90, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-5721", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"tomorrows, weather, in, this, area\"\n}", "in": 90, "out": 27, "finished": true}
+{"form": "JSON mode", "id": "massive-5721", "repeat": 2, "text": "{\"category\": \"weather\", \"words\": 8}", "in": 90, "out": 13, "finished": true}
+{"form": "JSON mode", "id": "massive-5321", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"show, weather\"\n}", "in": 83, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-5321", "repeat": 1, "text": "{\"category\": \"weather\", \"words\": \"show weather\"}", "in": 83, "out": 14, "finished": true}
+{"form": "JSON mode", "id": "massive-5321", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"weather\"\n}", "in": 83, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-15911", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": \"prepare, email, susan\"\n}", "in": 86, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-15911", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": \"prepare, email, for, susan\"\n}", "in": 86, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-15911", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": \"prepare, email, susan\"\n}", "in": 86, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-12244", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"book, a, taxi, go, to, the, movies, at, one\"\n}", "in": 91, "out": 33, "finished": true}
+{"form": "JSON mode", "id": "massive-12244", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"book a taxi to go to the movies at one\"\n}", "in": 91, "out": 26, "finished": true}
+{"form": "JSON mode", "id": "massive-12244", "repeat": 2, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"book, a, taxi, to, go, to, the, movies, at, one\"\n}", "in": 91, "out": 35, "finished": true}
+{"form": "JSON mode", "id": "massive-7539", "repeat": 0, "text": "{\"category\": \"news\", \"words\": 4}", "in": 87, "out": 13, "finished": true}
+{"form": "JSON mode", "id": "massive-7539", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"do i have anything going on\"\n}", "in": 87, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-7539", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"do i have anything going on\"\n}", "in": 87, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-6801", "repeat": 0, "text": "{\n  \"category\": \"calendar\",\n  \"words\": \"show me my meetings this friday\"\n}", "in": 87, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-6801", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"show, me, my, meetings, this, friday\"\n}", "in": 87, "out": 27, "finished": true}
+{"form": "JSON mode", "id": "massive-6801", "repeat": 2, "text": "{\n  \"category\": \"calendar\",\n  \"words\": \"show me my meetings this friday\"\n}", "in": 87, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-10045", "repeat": 0, "text": "{\n  \"category\": \"recipes\",\n  \"words\": \"homemade, chicken noodle, soup\"\n}", "in": 93, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-10045", "repeat": 1, "text": "{\n  \"category\": \"recipes\",\n  \"words\": \"make, recipe, homemade, chicken noodle soup\"\n}", "in": 93, "out": 26, "finished": true}
+{"form": "JSON mode", "id": "massive-10045", "repeat": 2, "text": "{\n  \"category\": \"recipes\",\n  \"words\": \"can you give me a recipe for homemade chicken noodle soup\"\n}", "in": 93, "out": 28, "finished": true}
+{"form": "JSON mode", "id": "massive-5016", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"share market ups and downs\"\n}", "in": 91, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-5016", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"share market ups and downs\"\n}", "in": 91, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-5016", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"share market ups and downs\"\n}", "in": 91, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-2921", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"c. n. n. website\"\n}", "in": 95, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-2921", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"c. n. n. website\"\n}", "in": 95, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-2921", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"c.n. n. website\"\n}", "in": 95, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-588", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"new news for today\"\n}", "in": 87, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-588", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"new\"\n}", "in": 87, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-588", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"new news\"\n}", "in": 87, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-4319", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"i need to get up, at, ten, tomorrow\"\n}", "in": 89, "out": 27, "finished": true}
+{"form": "JSON mode", "id": "massive-4319", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"get up, ten, tomorrow\"\n}", "in": 89, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-4319", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"get up, ten, tomorrow\"\n}", "in": 89, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-12150", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"oly, book, me, a, ticket, to, paris, on, eurostar, this, weekend\"\n}", "in": 94, "out": 38, "finished": true}
+{"form": "JSON mode", "id": "massive-12150", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"olya, book, me, a, ticket, paris, eurostar, weekend\"\n}", "in": 94, "out": 33, "finished": true}
+{"form": "JSON mode", "id": "massive-12150", "repeat": 2, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"oly, book, me, a, ticket, to, paris, on, eurostar, this, weekend\"\n}", "in": 94, "out": 38, "finished": true}
+{"form": "JSON mode", "id": "massive-4492", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"latest crime statistics\"\n}", "in": 90, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-4492", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"latest crime statistics\"\n}", "in": 90, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-4492", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"latest crime statistics, me area\"\n}", "in": 90, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-10016", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"thanksgiving, turkey, cooking, procedure\"\n}", "in": 91, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-10016", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"thanksgiving turkey cooking procedure in five sentences is what\"\n}", "in": 91, "out": 26, "finished": true}
+{"form": "JSON mode", "id": "massive-10016", "repeat": 2, "text": "{\n  \"category\": \"cooking\",\n  \"words\": \"thanksgiving turkey, cooking, procedure, five\"\n}", "in": 91, "out": 26, "finished": true}
+{"form": "JSON mode", "id": "massive-7461", "repeat": 0, "text": "{\n  \"category\": \"calendar\",\n  \"words\": \"invite, people, to, the, calendar, event\"\n}", "in": 87, "out": 27, "finished": true}
+{"form": "JSON mode", "id": "massive-7461", "repeat": 1, "text": "{\n  \"category\": \"calendar\",\n  \"words\": \"invite people\"\n}", "in": 87, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-7461", "repeat": 2, "text": "{\n  \"category\": \"calendar\",\n  \"words\": \"invite, people, calendar, event\"\n}", "in": 87, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-1160", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"how cold\"\n}", "in": 90, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-1160", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"how cold will it get each night this week\"\n}", "in": 90, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-1160", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"how cold will it get, each night, this week\"\n}", "in": 90, "out": 27, "finished": true}
+{"form": "JSON mode", "id": "massive-63", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"about\"\n}", "in": 86, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-63", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"me, alarms\"\n}", "in": 86, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-63", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"about, my, alarms\"\n}", "in": 86, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-4851", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"is, my, alarm, set\"\n}", "in": 85, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-4851", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"is my alarm set\"\n}", "in": 85, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-4851", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 3\n}", "in": 85, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-4712", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"do not wake me up tomorrow\"\n}", "in": 87, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-4712", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 1\n}", "in": 87, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-4712", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"do not wake me up tomorrow\"\n}", "in": 87, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-279", "repeat": 0, "text": "{\"category\": \"forecast\", \"words\": \"today's forecast for berlin\"}", "in": 88, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-279", "repeat": 1, "text": "{\n  \"category\": \"forecast\",\n  \"words\": \"today's forecast for berlin\"\n}", "in": 88, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-279", "repeat": 2, "text": "{\n  \"category\": \"forecast\",\n  \"words\": \"berlin\"\n}", "in": 88, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-366", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"latest\"\n}", "in": 87, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-366", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"latest news\"\n}", "in": 87, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-366", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"latest\"\n}", "in": 87, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-12437", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"transport, commute time, theater\"\n}", "in": 89, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-12437", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"commute time, theater\"\n}", "in": 89, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-12437", "repeat": 2, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"commute, time, theater\"\n}", "in": 89, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-6865", "repeat": 0, "text": "{\n  \"category\": \"notification\",\n  \"words\": \"setup, notification, about, tomorrow's, meeting, at, ten\"\n}", "in": 91, "out": 30, "finished": true}
+{"form": "JSON mode", "id": "massive-6865", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"set up, notification, about, tomorrow's meeting, at, ten\"\n}", "in": 91, "out": 30, "finished": true}
+{"form": "JSON mode", "id": "massive-6865", "repeat": 2, "text": "{\n  \"category\": \"notification\",\n  \"words\": \"setup\"\n}", "in": 91, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-10815", "repeat": 0, "text": "{\n  \"category\": \"shopping\",\n  \"words\": \"toothpaste, shopping, list\"\n}", "in": 88, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-10815", "repeat": 1, "text": "{\n  \"category\": \"shopping\",\n  \"words\": \"toothpaste, shopping, list\"\n}", "in": 88, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-10815", "repeat": 2, "text": "{\n  \"category\": \"shopping\",\n  \"words\": \"toothpaste, shopping, list\"\n}", "in": 88, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-4921", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"turn off my first alarm\"\n}", "in": 86, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-4921", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"turn off, my, first\"\n}", "in": 86, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-4921", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"turn off my first alarm\"\n}", "in": 86, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-12608", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"taxi pickup, monday, noon\"\n}", "in": 88, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-12608", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"schedule, taxi, pickup, for, monday, at, noon\"\n}", "in": 88, "out": 29, "finished": true}
+{"form": "JSON mode", "id": "massive-12608", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"schedule, taxi, pickup\"\n}", "in": 88, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-1617", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"politics, alert\"\n}", "in": 91, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-1617", "repeat": 1, "text": "{ \"category\": \"news\", \"words\": \"politics\" }", "in": 91, "out": 16, "finished": true}
+{"form": "JSON mode", "id": "massive-1617", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"politics, alert\"\n}", "in": 91, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-1913", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"wake, me, up, at, five, am\"\n}", "in": 87, "out": 27, "finished": true}
+{"form": "JSON mode", "id": "massive-1913", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"wake, me, up, at, five, am\"\n}", "in": 87, "out": 27, "finished": true}
+{"form": "JSON mode", "id": "massive-1913", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"wake, me, up, at, five, am\"\n}", "in": 87, "out": 27, "finished": true}
+{"form": "JSON mode", "id": "massive-862", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"settings\"\n}", "in": 83, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-862", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"settings\"\n}", "in": 83, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-862", "repeat": 2, "text": "{\"category\": \"alarm\", \"words\": \"settings\"}", "in": 83, "out": 13, "finished": true}
+{"form": "JSON mode", "id": "massive-15777", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": \"new\"\n}", "in": 88, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-15777", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": \"have, new, emails\"\n}", "in": 88, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-15777", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": \"new\"\n}", "in": 88, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-7609", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"remove meeting reminder for tuesday\"\n}", "in": 87, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-7609", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"remove meeting reminder for tuesday\"\n}", "in": 87, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-7609", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"remove meeting reminder for tuesday\"\n}", "in": 87, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-951", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"new york\"\n}", "in": 91, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-951", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"new york\"\n}", "in": 91, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-951", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"new york\"\n}", "in": 91, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-14648", "repeat": 0, "text": "{\n  \"category\": \"recipe\",\n  \"words\": \"please\"\n}", "in": 83, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-14648", "repeat": 1, "text": "{\n  \"category\": \"recipe\",\n  \"words\": \"recipe please\"\n}", "in": 83, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-14648", "repeat": 2, "text": "{\n  \"category\": \"recipe\",\n  \"words\": \"recipe please\"\n}", "in": 83, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-2638", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"trump news\"\n}", "in": 86, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-2638", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"Trump\"\n}", "in": 86, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-2638", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"Trump\"\n}", "in": 86, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-832", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"tomorrow\"\n}", "in": 90, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-832", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"what\"\n}", "in": 90, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-832", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"will be the predicted weather for tomorrow\"\n}", "in": 90, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-4355", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"where i am, how is the weather\"\n}", "in": 88, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-4355", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"where i am\"\n}", "in": 88, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-4355", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"where, i, am\"\n}", "in": 88, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-12159", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"book uber\"\n}", "in": 88, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-12159", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"uber, for, me\"\n}", "in": 88, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-12159", "repeat": 2, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"can you book an uber for me\"\n}", "in": 88, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-178", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"international news\"\n}", "in": 85, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-178", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"international news\"\n}", "in": 85, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-178", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"international news\"\n}", "in": 85, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-10786", "repeat": 0, "text": "{\"category\": \"news\", \"words\": \"clear my activities list for today\"}", "in": 87, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-10786", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"clear my activities list for today\"\n}", "in": 87, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-10786", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"clear my activities list for today\"\n}", "in": 87, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-4391", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"c. n. n. headlines\"\n}", "in": 91, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-4391", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"headlines, c. n. n.\"\n}", "in": 91, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-4391", "repeat": 2, "text": "{\"category\": \"news\", \"words\": \"c. n. n.\"}", "in": 91, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-12473", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"how, do, i, get, home, from, here\"\n}", "in": 88, "out": 29, "finished": true}
+{"form": "JSON mode", "id": "massive-12473", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"home, from, here\"\n}", "in": 88, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-12473", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"how do i get home from here\"\n}", "in": 88, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-10645", "repeat": 0, "text": "{\n  \"category\": \"shopping\",\n  \"words\": \"add, red, wine, to, shopping, list\"\n}", "in": 88, "out": 27, "finished": true}
+{"form": "JSON mode", "id": "massive-10645", "repeat": 1, "text": "{\n  \"category\": \"shopping\",\n  \"words\": \"add red wine, shopping list\"\n}", "in": 88, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-10645", "repeat": 2, "text": "{\n  \"category\": \"shopping\",\n  \"words\": \"add, red wine, shopping list\"\n}", "in": 88, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-399", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 1\n}", "in": 85, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-399", "repeat": 1, "text": "{\"category\": \"alarm\", \"words\": \"remove the first\"}", "in": 85, "out": 15, "finished": true}
+{"form": "JSON mode", "id": "massive-399", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 1\n}", "in": 85, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-16729", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": \"Bob, i'll see them tomorrow\"\n}", "in": 95, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-16729", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": \"respond, to, my, email, from, bob, letting, them, know, i, ll, see, them, tomorrow\"\n}", "in": 95, "out": 43, "finished": true}
+{"form": "JSON mode", "id": "massive-16729", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": \"respond, to, my, email, from, bob, letting, them, know, i, wll, see, them, tomorrow\"\n}", "in": 95, "out": 44, "finished": true}
+{"form": "JSON mode", "id": "massive-4017", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"get rid of my current alarms\"\n}", "in": 87, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-4017", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"current, alarms\"\n}", "in": 87, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-4017", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"get rid of my current alarms\"\n}", "in": 87, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-10709", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"add this to the list\"\n}", "in": 86, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-10709", "repeat": 1, "text": "{\"category\": \"lists\", \"words\": \"add this to the list\"}", "in": 86, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-10709", "repeat": 2, "text": "{\n  \"category\": \"list\",\n  \"words\": \"add this to the list\"\n}", "in": 86, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-16529", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"check mom's number\"\n}", "in": 85, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-16529", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"check mom's number\"\n}", "in": 85, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-16529", "repeat": 2, "text": "{\"category\": \"alarm\", \"words\": \"check mom's number\"}", "in": 85, "out": 16, "finished": true}
+{"form": "JSON mode", "id": "massive-10019", "repeat": 0, "text": "{\n  \"category\": \"cookbook\",\n  \"words\": \"bake, twelve, oatmeal\"\n}", "in": 92, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-10019", "repeat": 1, "text": "{\n  \"category\": \"cook\",\n  \"words\": \"bake, twelve, oatmeal, cookies\"\n}", "in": 92, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-10019", "repeat": 2, "text": "{\n  \"category\": \"cook\",\n  \"words\": \"bake, twelve, oatmeal, cookies\"\n}", "in": 92, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-5722", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"seven, day, forecast\"\n}", "in": 89, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-5722", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"seven day forecast for this week\"\n}", "in": 89, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-5722", "repeat": 2, "text": "{\"category\": \"weather\", \"words\": \"seven day forecast for this week\"}", "in": 89, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-5930", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"breaking news from the huffington post\"\n}", "in": 90, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-5930", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"breaking news, huffington post\"\n}", "in": 90, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-5930", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"breaking news, huffington post\"\n}", "in": 90, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-16914", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": \"have, emails, from, this, sender\"\n}", "in": 88, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-16914", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": \"do i have emails from this sender\"\n}", "in": 88, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-16914", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": \"do i have emails from this sender\"\n}", "in": 88, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-10679", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"what is on my to do list today\"\n}", "in": 89, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-10679", "repeat": 1, "text": "{\n  \"category\": \"lists\",\n  \"words\": \"what is on my to do list today\"\n}", "in": 89, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-10679", "repeat": 2, "text": "{\n  \"category\": \"lists\",\n  \"words\": \"what\"\n}", "in": 89, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-11146", "repeat": 0, "text": "{\n  \"category\": \"contact\",\n  \"words\": \"business, contacts, list\"\n}", "in": 87, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-11146", "repeat": 1, "text": "{\n  \"category\": \"contact list\",\n  \"words\": \"business, contacts, add, list\"\n}", "in": 87, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-11146", "repeat": 2, "text": "{\n  \"category\": \"contact\",\n  \"words\": \"business, contacts, to, contact, list\"\n}", "in": 87, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-12856", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"directions please\"\n}", "in": 83, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-12856", "repeat": 1, "text": "{\n  \"category\": \"directions\",\n  \"words\": 8\n}", "in": 83, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-12856", "repeat": 2, "text": "{\n  \"category\": \"directions\",\n  \"words\": \"directions please\"\n}", "in": 83, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-7503", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"where in d. c. is that meeting at one p. m. on friday\"\n}", "in": 98, "out": 33, "finished": true}
+{"form": "JSON mode", "id": "massive-7503", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"where in d. c. is that meeting at one p. m. on friday\"\n}", "in": 98, "out": 33, "finished": true}
+{"form": "JSON mode", "id": "massive-7503", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"where in d. c. is that meeting at one p. m. on friday\"\n}", "in": 98, "out": 33, "finished": true}
+{"form": "JSON mode", "id": "massive-10757", "repeat": 0, "text": "{\n  \"category\": \"shopping\",\n  \"words\": \"shopping, list\"\n}", "in": 88, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-10757", "repeat": 1, "text": "{\n  \"category\": \"shopping\",\n  \"words\": \"shopping list\"\n}", "in": 88, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-10757", "repeat": 2, "text": "{\n  \"category\": \"shopping\",\n  \"words\": \"items, on, shopping, list\"\n}", "in": 88, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-4400", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"trending, articles, new york times\"\n}", "in": 91, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-4400", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"trending, articles, new york times\"\n}", "in": 91, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-4400", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"trending, articles, new york times\"\n}", "in": 91, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-3338", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"Largo\"\n}", "in": 85, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-3338", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"largo, weather\"\n}", "in": 85, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-3338", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"report, weather, for, largo\"\n}", "in": 85, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-319", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"barcelona, two days from now\"\n}", "in": 92, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-319", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"weather, barcelona, two, days, now\"\n}", "in": 92, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-319", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"barcelona, two days, from now\"\n}", "in": 92, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-5122", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"default alarm\"\n}", "in": 87, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-5122", "repeat": 1, "text": "{\"category\": \"alarm\", \"words\": \"default alarm is set\"}", "in": 87, "out": 16, "finished": true}
+{"form": "JSON mode", "id": "massive-5122", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"default alarm is set\"\n}", "in": 87, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-16221", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": \"pull up kate's email and write that i will let her know\"\n}", "in": 95, "out": 30, "finished": true}
+{"form": "JSON mode", "id": "massive-16221", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": \"pull up, kate's, email, and write\"\n}", "in": 95, "out": 27, "finished": true}
+{"form": "JSON mode", "id": "massive-16221", "repeat": 2, "text": "{\"category\": \"email\", \"words\": 7}", "in": 95, "out": 13, "finished": true}
+{"form": "JSON mode", "id": "massive-8100", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": \"my,appointments,to,reschedule\"\n}", "in": 87, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-8100", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": \"my,appointments,to,reschedule\"\n}", "in": 87, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-8100", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": \"my, appointments, to, reschedule\"\n}", "in": 87, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-11250", "repeat": 0, "text": "{\"category\": \"grocery\", \"words\": \"grocery, list, to, me\"}", "in": 88, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-11250", "repeat": 1, "text": "{\n  \"category\": \"lists\",\n  \"words\": \"grocery, list\"\n}", "in": 88, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-11250", "repeat": 2, "text": "{\n  \"category\": \"grocery\",\n  \"words\": \"grocery, list, to, me\"\n}", "in": 88, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-15213", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"trending\"\n}", "in": 86, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-15213", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"trending\"\n}", "in": 86, "out": 18, "finished": true}
+{"form": "JSON mode", "id": "massive-15213", "repeat": 2, "text": "{\"category\": \"news\", \"words\": \"trending, now\"}", "in": 86, "out": 16, "finished": true}
+{"form": "JSON mode", "id": "massive-1904", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"get me match highlights\"\n}", "in": 85, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-1904", "repeat": 1, "text": "{\"category\": \"news\", \"words\": 5}", "in": 85, "out": 13, "finished": true}
+{"form": "JSON mode", "id": "massive-1904", "repeat": 2, "text": "{\"category\": \"news\", \"words\": \"get me match highlights\"}", "in": 85, "out": 16, "finished": true}
+{"form": "JSON mode", "id": "massive-2098", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": \"world, days\"\n}", "in": 90, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-2098", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": \"world, days\"\n}", "in": 90, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-2098", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"what's going on in the world these days\"\n}", "in": 90, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-8853", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 1\n}", "in": 85, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-8853", "repeat": 1, "text": "{\n  \"category\": \"clear\",\n  \"words\": \"my next activity\"\n}", "in": 85, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-8853", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"clear my next activity\"\n}", "in": 85, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-8916", "repeat": 0, "text": "{\n  \"category\": \"calendar\",\n  \"words\": \"what is my schedule for the day\"\n}", "in": 88, "out": 23, "finished": true}
+{"form": "JSON mode", "id": "massive-8916", "repeat": 1, "text": "{\n  \"category\": \"schedule\",\n  \"words\": \"day\"\n}", "in": 88, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-8916", "repeat": 2, "text": "{\n  \"category\": \"scheduler\",\n  \"words\": \"my schedule for the day\"\n}", "in": 88, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-1264", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"my, alarm, set, for, tomorrow, morning\"\n}", "in": 88, "out": 27, "finished": true}
+{"form": "JSON mode", "id": "massive-1264", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"my alarm, set, for, tomorrow, morning\"\n}", "in": 88, "out": 26, "finished": true}
+{"form": "JSON mode", "id": "massive-1264", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"is, my, alarm, set, for, tomorrow, morning\"\n}", "in": 88, "out": 29, "finished": true}
+{"form": "JSON mode", "id": "massive-12366", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"is there a connecting train from london to paris and what time\"\n}", "in": 93, "out": 28, "finished": true}
+{"form": "JSON mode", "id": "massive-12366", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": \"is there a connecting train from london to paris and what time\"\n}", "in": 93, "out": 28, "finished": true}
+{"form": "JSON mode", "id": "massive-12366", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"is there a connecting train from london to paris and what time\"\n}", "in": 93, "out": 28, "finished": true}
+{"form": "JSON mode", "id": "massive-5475", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"get me up at six am\"\n}", "in": 91, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-5475", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"get me up, six am\"\n}", "in": 91, "out": 22, "finished": true}
+{"form": "JSON mode", "id": "massive-5475", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": \"up, get\"\n}", "in": 91, "out": 19, "finished": true}
+{"form": "JSON mode", "id": "massive-2611", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"forecast\"\n}", "in": 84, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-2611", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"forecast\"\n}", "in": 84, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-2611", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": \"forecast\"\n}", "in": 84, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-1719", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"set alarm, monday, morning, six am\"\n}", "in": 89, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-1719", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"set, alarm, of, only, monday, morning, six, am\"\n}", "in": 89, "out": 31, "finished": true}
+{"form": "JSON mode", "id": "massive-1719", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": \"set alarm, monday, morning, six am\"\n}", "in": 89, "out": 25, "finished": true}
+{"form": "JSON mode", "id": "massive-16038", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": \"hey, has, john, sent, me, any, email, lately\"\n}", "in": 89, "out": 31, "finished": true}
+{"form": "JSON mode", "id": "massive-16038", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": \"hey, has, john, sent, me, any, email, lately\"\n}", "in": 89, "out": 31, "finished": true}
+{"form": "JSON mode", "id": "massive-16038", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": \"hey, has, john, sent, me, any, email, lately\"\n}", "in": 89, "out": 31, "finished": true}
+{"form": "JSON mode", "id": "massive-17113", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": \"create, email, to, yulia\"\n}", "in": 86, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-17113", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": 4\n}", "in": 86, "out": 17, "finished": true}
+{"form": "JSON mode", "id": "massive-17113", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": \"create, email, to, yulia\"\n}", "in": 86, "out": 24, "finished": true}
+{"form": "JSON mode", "id": "massive-10038", "repeat": 0, "text": "{\n  \"category\": \"cooking\",\n  \"words\": \"ideas, cooking\"\n}", "in": 87, "out": 20, "finished": true}
+{"form": "JSON mode", "id": "massive-10038", "repeat": 1, "text": "{\n  \"category\": \"cook\",\n  \"words\": \"good, ideas, cooking\"\n}", "in": 87, "out": 21, "finished": true}
+{"form": "JSON mode", "id": "massive-10038", "repeat": 2, "text": "{\n  \"category\": \"cooking\",\n  \"words\": \"good, ideas, cooking\"\n}", "in": 87, "out": 22, "finished": true}
+{"form": "schema", "id": "massive-10090", "repeat": 0, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 5\n}", "in": 88, "out": 19, "finished": true}
+{"form": "schema", "id": "massive-10090", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10090", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10081", "repeat": 0, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 8\n}", "in": 88, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10081", "repeat": 1, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 5\n}", "in": 88, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10081", "repeat": 2, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 8\n}", "in": 88, "out": 19, "finished": true}
+{"form": "schema", "id": "massive-17119", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 6\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-17119", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": 4\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-17119", "repeat": 2, "text": "{\"category\": \"news\", \"words\": 4}", "in": 86, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-9977", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 8\n}", "in": 95, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-9977", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 9\n}", "in": 95, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-9977", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 9\n}", "in": 95, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10078", "repeat": 0, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 5\n}", "in": 87, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10078", "repeat": 1, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 4\n}", "in": 87, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10078", "repeat": 2, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 5\n}", "in": 87, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-12430", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 5\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12430", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": 4\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12430", "repeat": 2, "text": "{\n  \"category\": \"transport\",\n  \"words\": 4\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-7316", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 6\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-7316", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 3\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-7316", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 2\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12162", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": 3\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12162", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": 4\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12162", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-16375", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": 5\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-16375", "repeat": 1, "text": "{\"category\": \"email\", \"words\": 5}", "in": 86, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-16375", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": 11\n}", "in": 86, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-7666", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 9\n}", "in": 94, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-7666", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": 4\n}", "in": 94, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-7666", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 12\n}", "in": 94, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10909", "repeat": 0, "text": "{\n  \"category\": \"lists\",\n  \"words\": 11\n}", "in": 88, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10909", "repeat": 1, "text": "{\n  \"category\": \"lists\",\n  \"words\": 8\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10909", "repeat": 2, "text": "{\n  \"category\": \"lists\",\n  \"words\": 7\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12722", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": 5\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12722", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": 6\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12722", "repeat": 2, "text": "{\n  \"category\": \"transport\",\n  \"words\": 5\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12383", "repeat": 0, "text": "{\"category\": \"transport\", \"words\": 10}", "in": 86, "out": 14, "finished": true}
+{"form": "schema", "id": "massive-12383", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": 3\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12383", "repeat": 2, "text": "{\n  \"category\": \"transport\",\n  \"words\": 4\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-16883", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": 16\n}", "in": 95, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-16883", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": 6\n}", "in": 95, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-16883", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": 4\n}", "in": 95, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10501", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 7\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10501", "repeat": 1, "text": "{\n  \"category\": \"lists\",\n  \"words\": 3\n}", "in": 87, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10501", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-8366", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 18\n}", "in": 91, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-8366", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": 15\n}", "in": 91, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-8366", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 10\n}", "in": 91, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-6937", "repeat": 0, "text": "{\"category\": \"news\", \"words\": 10}", "in": 90, "out": 14, "finished": true}
+{"form": "schema", "id": "massive-6937", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 5\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-6937", "repeat": 2, "text": "{\"category\": \"alarm\", \"words\": 5}", "in": 90, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-7232", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-7232", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 7\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-7232", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 3\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10570", "repeat": 0, "text": "{\"category\": \"lists\", \"words\": 7}", "in": 86, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-10570", "repeat": 1, "text": "{\"category\": \"lists\", \"words\": 6}", "in": 86, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-10570", "repeat": 2, "text": "{\n  \"category\": \"lists\",\n  \"words\": 6\n}", "in": 86, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10055", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 10\n}", "in": 88, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10055", "repeat": 1, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 5\n}", "in": 88, "out": 19, "finished": true}
+{"form": "schema", "id": "massive-10055", "repeat": 2, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 5\n}", "in": 88, "out": 19, "finished": true}
+{"form": "schema", "id": "massive-10226", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 7\n}", "in": 89, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10226", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 89, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10226", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 89, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12446", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": 1\n}", "in": 92, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12446", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": 4\n}", "in": 92, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12446", "repeat": 2, "text": "{\n  \"category\": \"transport\",\n  \"words\": 3\n}", "in": 92, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1593", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1593", "repeat": 1, "text": "{\"category\": \"news\", \"words\": 6}", "in": 86, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-1593", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 10\n}", "in": 86, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-2870", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 5\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-2870", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 2\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-2870", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 3\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5721", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": 6\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5721", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": 8\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5721", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": 8\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5321", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": 6\n}", "in": 83, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5321", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": 3\n}", "in": 83, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5321", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": 4\n}", "in": 83, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-15911", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": 5\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-15911", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": 6\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-15911", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": 5\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12244", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": 4\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12244", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": 3\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12244", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 6\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-7539", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-7539", "repeat": 1, "text": "{\"category\": \"news\", \"words\": 1}", "in": 87, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-7539", "repeat": 2, "text": "{\"category\": \"news\", \"words\": 3}", "in": 87, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-6801", "repeat": 0, "text": "{\"category\": \"news\", \"words\": 5}", "in": 87, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-6801", "repeat": 1, "text": "{\n  \"category\": \"calendar\",\n  \"words\": 4\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-6801", "repeat": 2, "text": "{\n  \"category\": \"calendar\",\n  \"words\": 4\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10045", "repeat": 0, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 9\n}", "in": 93, "out": 19, "finished": true}
+{"form": "schema", "id": "massive-10045", "repeat": 1, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 8\n}", "in": 93, "out": 19, "finished": true}
+{"form": "schema", "id": "massive-10045", "repeat": 2, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 5\n}", "in": 93, "out": 19, "finished": true}
+{"form": "schema", "id": "massive-5016", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 9\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5016", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 7\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5016", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 8\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-2921", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 2\n}", "in": 95, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-2921", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 8\n}", "in": 95, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-2921", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 6\n}", "in": 95, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-588", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 7\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-588", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 9\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-588", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4319", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 89, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4319", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 5\n}", "in": 89, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4319", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 10\n}", "in": 89, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-12150", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 13\n}", "in": 94, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-12150", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": 13\n}", "in": 94, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-12150", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 10\n}", "in": 94, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-4492", "repeat": 0, "text": "{\"category\": \"news\", \"words\": 4}", "in": 90, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-4492", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 13\n}", "in": 90, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-4492", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 8\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10016", "repeat": 0, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 13\n}", "in": 91, "out": 20, "finished": true}
+{"form": "schema", "id": "massive-10016", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 15\n}", "in": 91, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10016", "repeat": 2, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 9\n}", "in": 91, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-7461", "repeat": 0, "text": "{\n  \"category\": \"calendar\",\n  \"words\": 4\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-7461", "repeat": 1, "text": "{\n  \"category\": \"calendar\",\n  \"words\": 5\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-7461", "repeat": 2, "text": "{\n  \"category\": \"calendar\",\n  \"words\": 11\n}", "in": 87, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-1160", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": 4\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1160", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": 7\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1160", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": 12\n}", "in": 90, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-63", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 5\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-63", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 5\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-63", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 1\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4851", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 1\n}", "in": 85, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4851", "repeat": 1, "text": "{\"category\": \"alarm\", \"words\": 4}", "in": 85, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-4851", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 3\n}", "in": 85, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4712", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 1\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4712", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 4\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4712", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 3\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-279", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": 7\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-279", "repeat": 1, "text": "{\"category\": \"weather\", \"words\": 6}", "in": 88, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-279", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": 7\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-366", "repeat": 0, "text": "{\"category\": \"news\", \"words\": 4}", "in": 87, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-366", "repeat": 1, "text": "{\"category\": \"news\", \"words\": 1}", "in": 87, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-366", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 1\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12437", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": 5\n}", "in": 89, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12437", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": 3\n}", "in": 89, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12437", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 3\n}", "in": 89, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-6865", "repeat": 0, "text": "{\"category\": \"news\", \"words\": 2}", "in": 91, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-6865", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 6\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-6865", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 7\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10815", "repeat": 0, "text": "{\"category\": \"lists\", \"words\": 5}", "in": 88, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-10815", "repeat": 1, "text": "{\n  \"category\": \"lists\",\n  \"words\": 7\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10815", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 6\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4921", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 1\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4921", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 7\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4921", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 1\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12608", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": 5\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12608", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 8\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12608", "repeat": 2, "text": "{\n  \"category\": \"transport\",\n  \"words\": 5\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1617", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 1\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1617", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 6\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1617", "repeat": 2, "text": "{\"category\": \"news\", \"words\": 2}", "in": 91, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-1913", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 7\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1913", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 6\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1913", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 5\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-862", "repeat": 0, "text": "{\"category\": \"alarm\", \"words\": 3}", "in": 83, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-862", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 4\n}", "in": 83, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-862", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 4\n}", "in": 83, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-15777", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": 3\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-15777", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": 3\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-15777", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 3\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-7609", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 3\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-7609", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 1\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-7609", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 3\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-951", "repeat": 0, "text": "{\"category\": \"weather\", \"words\": 7}", "in": 91, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-951", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": 4\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-951", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": 10\n}", "in": 91, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-14648", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 10\n}", "in": 83, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-14648", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 6\n}", "in": 83, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-14648", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 83, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-2638", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 7\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-2638", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 7\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-2638", "repeat": 2, "text": "{\"category\": \"news\", \"words\": 7}", "in": 86, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-832", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": 8\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-832", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": 5\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-832", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": 7\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4355", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": 17\n}", "in": 88, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-4355", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": 7\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4355", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": 11\n}", "in": 88, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-12159", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": 8\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12159", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": 5\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12159", "repeat": 2, "text": "{\"category\": \"transport\", \"words\": 6}", "in": 88, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-178", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 3\n}", "in": 85, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-178", "repeat": 1, "text": "{\"category\": \"news\", \"words\": 3}", "in": 85, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-178", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 3\n}", "in": 85, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10786", "repeat": 0, "text": "{\"category\": \"lists\", \"words\": 16}", "in": 87, "out": 14, "finished": true}
+{"form": "schema", "id": "massive-10786", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": 12\n}", "in": 87, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10786", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4391", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 5\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4391", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 1\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4391", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 1\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12473", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": 6\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12473", "repeat": 1, "text": "{\"category\": \"transport\", \"words\": 4}", "in": 88, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-12473", "repeat": 2, "text": "{\n  \"category\": \"transport\",\n  \"words\": 4\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10645", "repeat": 0, "text": "{\n  \"category\": \"lists\",\n  \"words\": 5\n}", "in": 88, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10645", "repeat": 1, "text": "{\n  \"category\": \"transport\",\n  \"words\": 5\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10645", "repeat": 2, "text": "{\"category\": \"lists\", \"words\": 6}", "in": 88, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-399", "repeat": 0, "text": "{\"category\": \"alarm\", \"words\": 1}", "in": 85, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-399", "repeat": 1, "text": "{\"category\": \"alarm\", \"words\": 1}", "in": 85, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-399", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 1\n}", "in": 85, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-16729", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": 6\n}", "in": 95, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-16729", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": 8\n}", "in": 95, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-16729", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": 14\n}", "in": 95, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-4017", "repeat": 0, "text": "{\"category\": \"alarm\", \"words\": 3}", "in": 87, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-4017", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 1\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4017", "repeat": 2, "text": "{\"category\": \"alarm\", \"words\": 1}", "in": 87, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-10709", "repeat": 0, "text": "{\n  \"category\": \"lists\",\n  \"words\": 3\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10709", "repeat": 1, "text": "{\"category\": \"lists\", \"words\": 1}", "in": 86, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-10709", "repeat": 2, "text": "{\n  \"category\": \"lists\",\n  \"words\": 1\n}", "in": 86, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-16529", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 5\n}", "in": 85, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-16529", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 5\n}", "in": 85, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-16529", "repeat": 2, "text": "{\"category\": \"alarm\", \"words\": 8}", "in": 85, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-10019", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 12\n}", "in": 92, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10019", "repeat": 1, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 11\n}", "in": 92, "out": 19, "finished": true}
+{"form": "schema", "id": "massive-10019", "repeat": 2, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 12\n}", "in": 92, "out": 19, "finished": true}
+{"form": "schema", "id": "massive-5722", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": 7\n}", "in": 89, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5722", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": 7\n}", "in": 89, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5722", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": 7\n}", "in": 89, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5930", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 10\n}", "in": 90, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-5930", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 6\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5930", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 2\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-16914", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": 2\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-16914", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": 1\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-16914", "repeat": 2, "text": "{\"category\": \"email\", \"words\": 4}", "in": 88, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-10679", "repeat": 0, "text": "{\n  \"category\": \"lists\",\n  \"words\": 8\n}", "in": 89, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10679", "repeat": 1, "text": "{\n  \"category\": \"lists\",\n  \"words\": 5\n}", "in": 89, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10679", "repeat": 2, "text": "{\n  \"category\": \"lists\",\n  \"words\": 10\n}", "in": 89, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-11146", "repeat": 0, "text": "{\"category\": \"news\", \"words\": 4}", "in": 87, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-11146", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 5\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-11146", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 10\n}", "in": 87, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-12856", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 3\n}", "in": 83, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12856", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 5\n}", "in": 83, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12856", "repeat": 2, "text": "{\n  \"category\": \"transport\",\n  \"words\": 5\n}", "in": 83, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-7503", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 12\n}", "in": 98, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-7503", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 10\n}", "in": 98, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-7503", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 9\n}", "in": 98, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10757", "repeat": 0, "text": "{\"category\": \"news\", \"words\": 11}", "in": 88, "out": 14, "finished": true}
+{"form": "schema", "id": "massive-10757", "repeat": 1, "text": "{\n  \"category\": \"lists\",\n  \"words\": 4\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10757", "repeat": 2, "text": "{\n  \"category\": \"lists\",\n  \"words\": 4\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4400", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4400", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 9\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-4400", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 5\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-3338", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": 7\n}", "in": 85, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-3338", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": 8\n}", "in": 85, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-3338", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": 6\n}", "in": 85, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-319", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": 9\n}", "in": 92, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-319", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": 6\n}", "in": 92, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-319", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": 8\n}", "in": 92, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5122", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 1\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5122", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 5\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5122", "repeat": 2, "text": "{\"category\": \"alarm\", \"words\": 4}", "in": 87, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-16221", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": 18\n}", "in": 95, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-16221", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": 7\n}", "in": 95, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-16221", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": 6\n}", "in": 95, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-8100", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": 8\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-8100", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": 7\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-8100", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": 8\n}", "in": 87, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-11250", "repeat": 0, "text": "{\n  \"category\": \"lists\",\n  \"words\": 7\n}", "in": 88, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-11250", "repeat": 1, "text": "{\n  \"category\": \"lists\",\n  \"words\": 4\n}", "in": 88, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-11250", "repeat": 2, "text": "{\n  \"category\": \"lists\",\n  \"words\": 6\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-15213", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 1\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-15213", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 5\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-15213", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 1\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1904", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 3\n}", "in": 85, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1904", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 5\n}", "in": 85, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1904", "repeat": 2, "text": "{\"category\": \"news\", \"words\": 4}", "in": 85, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-2098", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 12\n}", "in": 90, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-2098", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-2098", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 90, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-8853", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 4\n}", "in": 85, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-8853", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 3\n}", "in": 85, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-8853", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": 5\n}", "in": 85, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-8916", "repeat": 0, "text": "{\n  \"category\": \"calendar\",\n  \"words\": 4\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-8916", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 3\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-8916", "repeat": 2, "text": "{\n  \"category\": \"calendar\",\n  \"words\": 3\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1264", "repeat": 0, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 4\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1264", "repeat": 1, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 4\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1264", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 3\n}", "in": 88, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12366", "repeat": 0, "text": "{\n  \"category\": \"transport\",\n  \"words\": 6\n}", "in": 93, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-12366", "repeat": 1, "text": "{\"category\": \"transport\", \"words\": 5}", "in": 93, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-12366", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 6\n}", "in": 93, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5475", "repeat": 0, "text": "{\n  \"category\": \"news\",\n  \"words\": 9\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5475", "repeat": 1, "text": "{\n  \"category\": \"news\",\n  \"words\": 6\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-5475", "repeat": 2, "text": "{\n  \"category\": \"news\",\n  \"words\": 8\n}", "in": 91, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-2611", "repeat": 0, "text": "{\n  \"category\": \"weather\",\n  \"words\": 9\n}", "in": 84, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-2611", "repeat": 1, "text": "{\n  \"category\": \"weather\",\n  \"words\": 7\n}", "in": 84, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-2611", "repeat": 2, "text": "{\n  \"category\": \"weather\",\n  \"words\": 8\n}", "in": 84, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-1719", "repeat": 0, "text": "{\"category\": \"alarm\", \"words\": 6}", "in": 89, "out": 13, "finished": true}
+{"form": "schema", "id": "massive-1719", "repeat": 1, "text": "{ \"category\": \"alarm\", \"words\": 8 }", "in": 89, "out": 14, "finished": true}
+{"form": "schema", "id": "massive-1719", "repeat": 2, "text": "{\n  \"category\": \"alarm\",\n  \"words\": 3\n}", "in": 89, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-16038", "repeat": 0, "text": "{\"category\": \"email\", \"words\": 15}", "in": 89, "out": 14, "finished": true}
+{"form": "schema", "id": "massive-16038", "repeat": 1, "text": "{\"category\": \"email\", \"words\": 19}", "in": 89, "out": 14, "finished": true}
+{"form": "schema", "id": "massive-16038", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": 8\n}", "in": 89, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-17113", "repeat": 0, "text": "{\n  \"category\": \"email\",\n  \"words\": 3\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-17113", "repeat": 1, "text": "{\n  \"category\": \"email\",\n  \"words\": 8\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-17113", "repeat": 2, "text": "{\n  \"category\": \"email\",\n  \"words\": 4\n}", "in": 86, "out": 17, "finished": true}
+{"form": "schema", "id": "massive-10038", "repeat": 0, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 5\n}", "in": 87, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10038", "repeat": 1, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 4\n}", "in": 87, "out": 18, "finished": true}
+{"form": "schema", "id": "massive-10038", "repeat": 2, "text": "{\n  \"category\": \"cooking\",\n  \"words\": 3\n}", "in": 87, "out": 18, "finished": true}

@@ -12,12 +12,12 @@ from pathlib import Path
 
 import pytest
 
-from promptlab import collect, prompts, report
+from promptlab import collect, gather, optimizer, prompts, report, sampling, sql, voting
 from promptlab.local import WEIGHTS
 
 ROOT = Path(__file__).parents[1]
 TEXTS = Path(__file__).parent / "texts"
-RESULTS = {str(i): report.load(path.parent) for i, path in enumerate(sorted(ROOT.glob("labs/*/results.json")), 1)}
+RESULTS = {str(int(path.parent.name[:2])): report.load(path.parent) for path in ROOT.glob("labs/*/results.json")}
 RESULTS["plan"] = {name: len(list(plan())) for name, plan in collect.PLANS.items()}
 HEAT, MODELS, TOKENS, WAYS = (RESULTS[number] for number in "1234")
 SMALL, LARGE, BIELIK = "qwen-0.5b", "qwen-1.5b", "bielik-1.5b"
@@ -32,6 +32,10 @@ PAGES = {
     "labs/02_models/README.md": "lab2.txt",
     "labs/03_tokens/README.md": "lab3.txt",
     "labs/04_prompts/README.md": "lab4.txt",
+    "labs/05_sampling/README.md": "lab5.txt",
+    "labs/06_voting/README.md": "lab6.txt",
+    "labs/07_text_to_sql/README.md": "lab7.txt",
+    "labs/09_prompt_optimizer/README.md": "lab9.txt",
 }
 CONSTANTS = json.loads((TEXTS / "constants.json").read_text(encoding="utf-8"))
 NUMBER = re.compile(r"\d(?:[\d.,]*\d)?")
@@ -221,14 +225,89 @@ def test_verdicts_about_ways_of_asking():
     assert [verdict(repeated[name]["difference"]) for name in SETS[:2]] == ["clear", "edge"]
 
 
+def test_verdicts_about_sampling():
+    limits, reasoning, forms = (RESULTS["5"][name] for name in ("limits", "reasoning", "JSON"))
+    assert [verdict(limits[f"0.7, {name}"]["against no limit"]) for name in ("top-p 0.9", "top-k 40")] == ["noise"] * 2
+    assert verdict(limits["1.5, top-p 0.9"]["against 0.7"]) == "noise"
+    assert {verdict(limits[f"1.5, {name}"]["against no limit"]) for name in ("top-p 0.9", "top-k 40")} == {"clear"}
+    assert verdict(reasoning["hidden reasoning against steps"]) == "clear"
+    assert verdict(reasoning["budget"]["256"]["hidden reasoning against steps"]) == "clear"
+    schema = "schema against the prompt, right category"
+    assert verdict(forms["qwen2.5:0.5b"][schema]) == "clear"
+    assert forms["qwen2.5:1.5b"][schema]["within noise"]
+    for found in forms.values():
+        constant = found["always the most common number of words"]
+        assert all(found[form]["right number of words"]["high"] < constant for form in sampling.FORMS)
+
+
+def test_verdicts_about_voting():
+    qwen, llama = RESULTS["6"]["results"]["qwen2.5:1.5b"], RESULTS["6"]["results"]["llama3.1"]["traps"]
+    assert [verdict(qwen[name]["five against one"]) for name in qwen] == ["clear", "edge", "clear"]
+    assert [verdict(qwen[name]["fifteen against five"]) for name in ("problems", "traps")] == ["edge", "noise"]
+    assert verdict(llama["five against one"]) == "clear"
+    mostly_wrong = {name: verdict(found["by first replies"]["mostly wrong"]["change"]) for name, found in qwen.items()}
+    assert mostly_wrong == {"problems": "clear", "commands pl": "noise", "traps": "noise"}
+    assert verdict(RESULTS["6"]["a larger model instead"]["larger model against five votes"]) == "noise"
+    tokens = RESULTS["6"]["a larger model instead"]
+    assert 9.5 < 5 * tokens["tokens for one small reply"] / tokens["tokens for one large reply"] < 10.5
+    for model in ("qwen2.5:1.5b", "llama3.1"):
+        rows = [row for row in gather.read("06_traps", model) if row["id"].startswith("sisters") and row["temperature"]]
+        for trap in (trap for trap in voting.questions("traps") if trap.kind == "sisters"):
+            replies = [voting.read(row) for row in rows if row["id"] == trap.id]
+            assert voting.chance(replies, trap.tempting, 5) > 0.9
+
+
+def test_verdicts_about_sql():
+    found = RESULTS["7"]["results"]
+    small, large = (found[model]["after an error"]["arms"] for model in ("qwen2.5-coder:1.5b", "llama3.1"))
+    assert [verdict(small[arm]["the message adds"]) for arm in list(sql.ARMS)[:2]] == ["noise", "clear"]
+    assert small["asked again"]["the message adds"]["value"] < 0
+    assert {verdict(large[arm]["the message adds"]) for arm in list(sql.ARMS)[:2]} == {"clear"}
+    # The examples in the text were really written by the models.
+    median, wrong = sql.KNOWN["q16"].sql, "SELECT AVG(price) FROM tools"
+    queries = [sql.find_query(row["text"]) for row in gather.read("07_sql", "qwen2.5-coder:1.5b") if row["id"] == "q16"]
+    assert wrong in [query.rstrip("; ") for query in queries]
+    assert [f"{sql.run(query)[0][0][0]:.2f}" for query in (wrong, median)] == ["467.88", "455.50"]
+    said = {(row["id"], row["text"][:7]) for row in gather.read("07_words", "qwen2.5-coder:1.5b")}
+    assert {("q43", "7 loans"), ("q39", "1743")} <= said
+    assert [sql.run(sql.KNOWN[q].sql)[0][0][0] for q in ("q43", "q39", "q18")] == [37, "2023", "Ladder 4"]
+
+
+def test_verdicts_about_the_optimizer():
+    found, optimised = RESULTS["9"], ("random search", "MIPROv2")
+    verdicts = {name: verdict(gap) for name, gap in found["differences"].items()}
+    assert verdicts["8 random examples against DSPy, no examples"] == "clear"
+    assert verdicts["plain, 1 example of each against 8 random examples"] == "clear"
+    for name in optimised:
+        assert verdicts[f"{name} against plain, 1 example of each"] == "noise"
+        assert found["differences"][f"{name} against plain, 1 example of each"]["value"] < 0
+        gains = found["by division, against 8 random examples"][name]
+        assert gains["smallest"] < 0 < gains["largest"]
+    places = [search["place on test"] for search in found["tried"]["searches"].values()]
+    assert (places.count(1), max(places)) == (3, 4)
+    shown = {name: count for name, count in found["categories among the examples"].items() if name[-1].isdigit()}
+    assert (min(shown.values()), max(shown.values())) == (4, 7)
+    right = {name: arm["value"] for name, arm in found["arms"].items() if name.startswith(optimised)}
+    assert min(right, key=right.get) == "MIPROv2 0"
+    chosen = {p["split"]: p["chat"][0]["content"] for p in optimizer.programs("qwen2.5:0.5b")
+              if p["chosen"] and p["optimizer"] == "MIPROv2"}  # fmt: skip
+    assert "respond with the correct category (email, lists, or news)" in chosen[0]
+    assert "Given the {dataset_description} and the module {module}, construct an instruction" in chosen[2]
+
+
 def test_versions_in_the_table_of_models_are_the_ones_that_answered():
-    for page in ("README.md", "README.pl.md"):
-        text = (ROOT / page).read_text(encoding="utf-8")
-        for name, weights in WEIGHTS.items():
-            plan = "others" if name == BIELIK else "explain"
-            about = json.loads((ROOT / "answers" / plan / f"{name}.about.json").read_text(encoding="utf-8"))
-            assert about["revision"] == weights.revision
-            assert f"huggingface.co/{weights.repo}) | `{weights.revision[:7]}`" in text
-        llama = json.loads((ROOT / "answers" / "others" / "llama3.1.about.json").read_text(encoding="utf-8"))
-        assert f"`{llama['revision'][:12]}`" in text
-        assert "Built with Llama" in text
+    text = (ROOT / "answers" / "README.md").read_text(encoding="utf-8")
+    for name, weights in WEIGHTS.items():
+        plan = "others" if name == BIELIK else "explain"
+        about = json.loads((ROOT / "answers" / plan / f"{name}.about.json").read_text(encoding="utf-8"))
+        assert about["revision"] == weights.revision
+        assert f"huggingface.co/{weights.repo}) | `{weights.revision[:7]}`" in text
+    abouts = [json.loads(path.read_text(encoding="utf-8")) for path in ROOT.glob("answers/*/*.about.json")]
+    served = {about["weights"]: about["revision"] for about in abouts if about["weights"].startswith("ollama")}
+    assert len(served) == 6  # Bielik is the seventh model, it was asked only with transformers
+    for about in abouts:
+        if about["weights"] in served:
+            assert about["revision"] == served[about["weights"]]
+            assert f"`{about['revision'][:16]}`, 4-bit" in text
+    for page in ("README.md", "README.pl.md", "answers/README.md"):
+        assert "Built with Llama" in (ROOT / page).read_text(encoding="utf-8")

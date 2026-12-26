@@ -1,0 +1,573 @@
+{
+  "subjects": 12,
+  "drawings of a subject": 4,
+  "drawings": {
+    "llama3.1": {
+      "words": {
+        "proper SVG": {
+          "value": 0.9583,
+          "low": 0.8958,
+          "high": 1.0
+        },
+        "shows the subject": {
+          "value": 0.3333,
+          "low": 0.125,
+          "high": 0.5625
+        },
+        "only the three colours": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "asked outline": {
+          "value": 0.1667,
+          "low": 0.0625,
+          "high": 0.2708
+        },
+        "different colours in a series": 18.0
+      },
+      "codes": {
+        "proper SVG": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "shows the subject": {
+          "value": 0.25,
+          "low": 0.0625,
+          "high": 0.4792
+        },
+        "only the three colours": {
+          "value": 0.9375,
+          "low": 0.8333,
+          "high": 1.0
+        },
+        "asked outline": {
+          "value": 0.9583,
+          "low": 0.8958,
+          "high": 1.0
+        },
+        "different colours in a series": 3.5
+      },
+      "codes and example": {
+        "proper SVG": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "shows the subject": {
+          "value": 0.3958,
+          "low": 0.1667,
+          "high": 0.6458
+        },
+        "only the three colours": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "asked outline": {
+          "value": 0.9375,
+          "low": 0.8333,
+          "high": 1.0
+        },
+        "different colours in a series": 3.0
+      },
+      "codes against words": {
+        "proper SVG": {
+          "value": 0.0417,
+          "low": 0.0,
+          "high": 0.1042,
+          "within noise": true,
+          "on the edge": true
+        },
+        "shows the subject": {
+          "value": -0.0833,
+          "low": -0.25,
+          "high": 0.0625,
+          "within noise": true,
+          "on the edge": false
+        },
+        "only the three colours": {
+          "value": 0.9375,
+          "low": 0.8333,
+          "high": 1.0,
+          "within noise": false,
+          "on the edge": false
+        },
+        "asked outline": {
+          "value": 0.7917,
+          "low": 0.6875,
+          "high": 0.8958,
+          "within noise": false,
+          "on the edge": false
+        }
+      },
+      "codes and example against codes": {
+        "proper SVG": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "within noise": true,
+          "on the edge": true
+        },
+        "shows the subject": {
+          "value": 0.1458,
+          "low": 0.0208,
+          "high": 0.2917,
+          "within noise": false,
+          "on the edge": false
+        },
+        "only the three colours": {
+          "value": 0.0625,
+          "low": 0.0,
+          "high": 0.1667,
+          "within noise": true,
+          "on the edge": true
+        },
+        "asked outline": {
+          "value": -0.0208,
+          "low": -0.125,
+          "high": 0.0833,
+          "within noise": true,
+          "on the edge": false
+        }
+      },
+      "codes and example against words": {
+        "proper SVG": {
+          "value": 0.0417,
+          "low": 0.0,
+          "high": 0.1042,
+          "within noise": true,
+          "on the edge": true
+        },
+        "shows the subject": {
+          "value": 0.0625,
+          "low": -0.0625,
+          "high": 0.1875,
+          "within noise": true,
+          "on the edge": false
+        },
+        "only the three colours": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "within noise": false,
+          "on the edge": false
+        },
+        "asked outline": {
+          "value": 0.7708,
+          "low": 0.6667,
+          "high": 0.875,
+          "within noise": false,
+          "on the edge": false
+        }
+      }
+    },
+    "gemma3:1b": {
+      "words": {
+        "proper SVG": {
+          "value": 0.9583,
+          "low": 0.875,
+          "high": 1.0
+        },
+        "shows the subject": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "only the three colours": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "asked outline": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "different colours in a series": 7.0
+      },
+      "codes": {
+        "proper SVG": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "shows the subject": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "only the three colours": {
+          "value": 0.9375,
+          "low": 0.875,
+          "high": 1.0
+        },
+        "asked outline": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "different colours in a series": 4.25
+      },
+      "codes and example": {
+        "proper SVG": {
+          "value": 0.9792,
+          "low": 0.9375,
+          "high": 1.0
+        },
+        "shows the subject": {
+          "value": 0.0417,
+          "low": 0.0,
+          "high": 0.125
+        },
+        "only the three colours": {
+          "value": 0.8958,
+          "low": 0.75,
+          "high": 1.0
+        },
+        "asked outline": {
+          "value": 0.7708,
+          "low": 0.5833,
+          "high": 0.9375
+        },
+        "different colours in a series": 4.0
+      },
+      "codes against words": {
+        "proper SVG": {
+          "value": 0.0417,
+          "low": 0.0,
+          "high": 0.125,
+          "within noise": true,
+          "on the edge": true
+        },
+        "shows the subject": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "within noise": true,
+          "on the edge": true
+        },
+        "only the three colours": {
+          "value": 0.9375,
+          "low": 0.875,
+          "high": 1.0,
+          "within noise": false,
+          "on the edge": false
+        },
+        "asked outline": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "within noise": true,
+          "on the edge": true
+        }
+      },
+      "codes and example against codes": {
+        "proper SVG": {
+          "value": -0.0208,
+          "low": -0.0625,
+          "high": 0.0,
+          "within noise": true,
+          "on the edge": true
+        },
+        "shows the subject": {
+          "value": 0.0417,
+          "low": 0.0,
+          "high": 0.125,
+          "within noise": true,
+          "on the edge": true
+        },
+        "only the three colours": {
+          "value": -0.0417,
+          "low": -0.1458,
+          "high": 0.0417,
+          "within noise": true,
+          "on the edge": false
+        },
+        "asked outline": {
+          "value": 0.7708,
+          "low": 0.5833,
+          "high": 0.9375,
+          "within noise": false,
+          "on the edge": false
+        }
+      },
+      "codes and example against words": {
+        "proper SVG": {
+          "value": 0.0208,
+          "low": -0.0625,
+          "high": 0.125,
+          "within noise": true,
+          "on the edge": false
+        },
+        "shows the subject": {
+          "value": 0.0417,
+          "low": 0.0,
+          "high": 0.125,
+          "within noise": true,
+          "on the edge": true
+        },
+        "only the three colours": {
+          "value": 0.8958,
+          "low": 0.75,
+          "high": 1.0,
+          "within noise": false,
+          "on the edge": false
+        },
+        "asked outline": {
+          "value": 0.7708,
+          "low": 0.5833,
+          "high": 0.9375,
+          "within noise": false,
+          "on the edge": false
+        }
+      }
+    }
+  },
+  "subject shown, codes and example": {
+    "llama3.1": {
+      "bar chart": 0.0,
+      "cart": 0.0,
+      "die": 0.0,
+      "face": 1.0,
+      "flag": 1.0,
+      "house": 0.0,
+      "letter T": 0.25,
+      "no entry": 0.25,
+      "snowman": 0.25,
+      "target": 1.0,
+      "traffic light": 0.0,
+      "window": 1.0
+    },
+    "gemma3:1b": {
+      "bar chart": 0.0,
+      "cart": 0.0,
+      "die": 0.0,
+      "face": 0.5,
+      "flag": 0.0,
+      "house": 0.0,
+      "letter T": 0.0,
+      "no entry": 0.0,
+      "snowman": 0.0,
+      "target": 0.0,
+      "traffic light": 0.0,
+      "window": 0.0
+    }
+  },
+  "texts": 10,
+  "decks of a text": 4,
+  "slides": {
+    "llama3.1": {
+      "described": {
+        "proper JSON": {
+          "value": 0.875,
+          "low": 0.75,
+          "high": 1.0
+        },
+        "asked form": {
+          "value": 0.75,
+          "low": 0.6,
+          "high": 0.9
+        },
+        "no number missing": {
+          "value": 0.675,
+          "low": 0.475,
+          "high": 0.85
+        },
+        "no number invented": {
+          "value": 0.825,
+          "low": 0.6,
+          "high": 1.0
+        },
+        "form and numbers": {
+          "value": 0.55,
+          "low": 0.3,
+          "high": 0.775
+        },
+        "numbers kept": {
+          "value": 0.8429,
+          "low": 0.7101,
+          "high": 0.9548
+        }
+      },
+      "schema": {
+        "proper JSON": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "asked form": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "no number missing": {
+          "value": 0.85,
+          "low": 0.725,
+          "high": 0.95
+        },
+        "no number invented": {
+          "value": 0.925,
+          "low": 0.8,
+          "high": 1.0
+        },
+        "form and numbers": {
+          "value": 0.8,
+          "low": 0.6744,
+          "high": 0.925
+        },
+        "numbers kept": {
+          "value": 0.972,
+          "low": 0.9494,
+          "high": 0.9929
+        }
+      },
+      "schema against described": {
+        "value": 0.25,
+        "low": 0.125,
+        "high": 0.375,
+        "within noise": false,
+        "on the edge": false
+      },
+      "repair": {
+        "decks": 8,
+        "of": 40,
+        "sent back unchanged": 0,
+        "form and numbers": {
+          "value": 0.5,
+          "low": 0.1,
+          "high": 0.9
+        },
+        "another reply instead": 0.8,
+        "repair against another reply": {
+          "value": -0.3,
+          "low": -0.7333,
+          "high": 0.1,
+          "within noise": true,
+          "on the edge": false
+        },
+        "numbers kept before": 0.8381,
+        "numbers kept after": 0.9524
+      },
+      "schema and one repair": {
+        "value": 0.9,
+        "low": 0.8,
+        "high": 0.975
+      }
+    },
+    "gemma3:1b": {
+      "described": {
+        "proper JSON": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "asked form": {
+          "value": 0.875,
+          "low": 0.775,
+          "high": 0.975
+        },
+        "no number missing": {
+          "value": 0.55,
+          "low": 0.3,
+          "high": 0.8
+        },
+        "no number invented": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "form and numbers": {
+          "value": 0.5,
+          "low": 0.25,
+          "high": 0.75
+        },
+        "numbers kept": {
+          "value": 0.8702,
+          "low": 0.7809,
+          "high": 0.95
+        }
+      },
+      "schema": {
+        "proper JSON": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "asked form": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "no number missing": {
+          "value": 0.375,
+          "low": 0.225,
+          "high": 0.5256
+        },
+        "no number invented": {
+          "value": 0.975,
+          "low": 0.925,
+          "high": 1.0
+        },
+        "form and numbers": {
+          "value": 0.375,
+          "low": 0.225,
+          "high": 0.5256
+        },
+        "numbers kept": {
+          "value": 0.8542,
+          "low": 0.7738,
+          "high": 0.9214
+        }
+      },
+      "schema against described": {
+        "value": -0.125,
+        "low": -0.275,
+        "high": 0.025,
+        "within noise": true,
+        "on the edge": false
+      },
+      "repair": {
+        "decks": 25,
+        "of": 40,
+        "sent back unchanged": 10,
+        "form and numbers": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "another reply instead": 0.5,
+        "repair against another reply": {
+          "value": -0.5,
+          "low": -0.7008,
+          "high": -0.3,
+          "within noise": false,
+          "on the edge": false
+        },
+        "numbers kept before": 0.794,
+        "numbers kept after": 0.7248
+      },
+      "schema and one repair": {
+        "value": 0.375,
+        "low": 0.225,
+        "high": 0.5256
+      }
+    }
+  },
+  "picture of a desk": {
+    "near the codes": {
+      "navy": 0.2859,
+      "cream": 0.2849,
+      "orange": 0.0026,
+      "other": 0.4266
+    },
+    "hardly different from the codes": 0.0191,
+    "most frequent": {
+      "#1d325c": 0.2592,
+      "#faeccd": 0.2419,
+      "#8194b4": 0.1288,
+      "#d7ccc6": 0.1064
+    }
+  }
+}

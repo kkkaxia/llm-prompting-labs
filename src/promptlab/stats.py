@@ -79,3 +79,17 @@ def difference(second: np.ndarray, first: np.ndarray, draws: int = 4000, seed: i
     if len(second) != len(first):
         raise ValueError("both tables need the same questions")
     return bootstrap(second.mean(axis=1) - first.mean(axis=1), draws, seed)
+
+
+def ratio(part: np.ndarray, whole: np.ndarray, draws: int = 4000, seed: int = 0) -> Interval:
+    """Sum of `part` divided by sum of `whole`, one number in each for a question, with a 95% interval.
+
+    For shares counted among some replies only, for example repaired queries among the refused ones: a question may have
+    many of them or none. The questions are drawn again, as in `bootstrap`.
+    """
+    part, whole = np.asarray(part, dtype=float), np.asarray(whole, dtype=float)
+    rows = np.random.default_rng(seed).integers(len(whole), size=(draws, len(whole)))
+    bottom = whole[rows].sum(axis=1)
+    shares = part[rows].sum(axis=1)[bottom > 0] / bottom[bottom > 0]
+    low, high = np.quantile(shares, [0.025, 0.975])
+    return Interval(float(part.sum() / whole.sum()), float(low), float(high))
