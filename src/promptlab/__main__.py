@@ -6,13 +6,21 @@ import argparse
 import sys
 from pathlib import Path
 
-from promptlab import collect, gather, optimizer, prompts, sampling, sql, voting
+from promptlab import apps_plans, collect, gather, optimizer, prompts, sampling, sql, voting
 from promptlab.local import WEIGHTS, LocalModel
 from promptlab.models import GroqModel, MissingKey, OllamaModel, Settings
 
-# Plans of labs 5, 6, 7 and 9. They need a running Ollama.
-OLLAMA_PLANS = {**sampling.PLANS, **voting.PLANS, **sql.PLANS, **optimizer.PLANS}
-EXTRAS = {"torch": "local", "transformers": "local", "groq": "cloud", "ollama": "cloud", "dspy": "optimizer"}
+# Plans of labs 5 to 12. They need a running Ollama.
+OLLAMA_PLANS = {**sampling.PLANS, **voting.PLANS, **sql.PLANS, **optimizer.PLANS, **apps_plans.PLANS}
+EXTRAS = {
+    "torch": "local",
+    "transformers": "local",
+    "groq": "cloud",
+    "ollama": "cloud",
+    "dspy": "optimizer",
+    "streamlit": "apps",
+    "pptx": "apps",
+}
 
 
 def main() -> None:
@@ -42,7 +50,7 @@ def run() -> None:
     more.add_argument("--seed", type=int, default=0)
     more.add_argument("--batches", type=int, help="stop after so many batches")
     more.add_argument("--batch", type=int, help="questions asked at once")
-    minutes = "labs 5 to 9: stop after so many minutes, the next run goes on from there"
+    minutes = "labs 5 to 12: stop after so many minutes, the next run goes on from there"
     more.add_argument("--minutes", type=float, help=minutes)
     ask = actions.add_parser("ask", help="ask one question")
     ask.add_argument("question")

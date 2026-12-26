@@ -1,0 +1,613 @@
+{
+  "reviews": 60,
+  "with irony or two feelings": 15,
+  "repeats": 5,
+  "records": {
+    "llama3.1": {
+      "described": {
+        "proper record": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "topic": {
+          "value": 0.9033,
+          "low": 0.8267,
+          "high": 0.9667
+        },
+        "sentiment": {
+          "value": 0.89,
+          "low": 0.81,
+          "high": 0.9567
+        },
+        "urgent": {
+          "value": 0.9633,
+          "low": 0.9167,
+          "high": 0.9967
+        },
+        "all three": {
+          "value": 0.7567,
+          "low": 0.66,
+          "high": 0.85
+        },
+        "all three, plain reviews": {
+          "value": 0.7867,
+          "low": 0.6756,
+          "high": 0.8889
+        },
+        "all three, irony or two feelings": {
+          "value": 0.6667,
+          "low": 0.44,
+          "high": 0.8667
+        }
+      },
+      "schema": {
+        "proper record": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "topic": {
+          "value": 0.9133,
+          "low": 0.84,
+          "high": 0.9733
+        },
+        "sentiment": {
+          "value": 0.89,
+          "low": 0.8067,
+          "high": 0.9567
+        },
+        "urgent": {
+          "value": 0.9567,
+          "low": 0.9133,
+          "high": 0.99
+        },
+        "all three": {
+          "value": 0.7633,
+          "low": 0.6667,
+          "high": 0.8533
+        },
+        "all three, plain reviews": {
+          "value": 0.8,
+          "low": 0.6889,
+          "high": 0.8978
+        },
+        "all three, irony or two feelings": {
+          "value": 0.6533,
+          "low": 0.4533,
+          "high": 0.84
+        }
+      },
+      "schema against described": {
+        "value": 0.0067,
+        "low": -0.03,
+        "high": 0.0467,
+        "within noise": true,
+        "on the edge": false
+      }
+    },
+    "gemma3:1b": {
+      "described": {
+        "proper record": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "topic": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "sentiment": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "urgent": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "all three": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "all three, plain reviews": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "all three, irony or two feelings": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      },
+      "schema": {
+        "proper record": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "topic": {
+          "value": 0.5967,
+          "low": 0.4767,
+          "high": 0.72
+        },
+        "sentiment": {
+          "value": 0.7633,
+          "low": 0.6567,
+          "high": 0.86
+        },
+        "urgent": {
+          "value": 0.2,
+          "low": 0.1067,
+          "high": 0.3
+        },
+        "all three": {
+          "value": 0.0733,
+          "low": 0.02,
+          "high": 0.1433
+        },
+        "all three, plain reviews": {
+          "value": 0.0978,
+          "low": 0.0267,
+          "high": 0.1867
+        },
+        "all three, irony or two feelings": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      },
+      "schema against described": {
+        "value": 0.0733,
+        "low": 0.02,
+        "high": 0.1433,
+        "within noise": false,
+        "on the edge": false
+      }
+    }
+  },
+  "doubt": {
+    "llama3.1": {
+      "wrong records after voting": 13,
+      "own confidence when right": 0.8564,
+      "own confidence when wrong": 0.8447,
+      "wrong records caught": {
+        "agreement": {
+          "0": 0.0,
+          "0.1": 0.2564,
+          "0.2": 0.4231,
+          "0.3": 0.4974,
+          "0.4": 0.5692,
+          "0.5": 0.641,
+          "0.75": 0.8205,
+          "1": 1.0
+        },
+        "confidence": {
+          "0": 0.0,
+          "0.1": 0.0769,
+          "0.2": 0.1538,
+          "0.3": 0.3846,
+          "0.4": 0.4615,
+          "0.5": 0.5385,
+          "0.75": 0.9231,
+          "1": 1.0
+        }
+      },
+      "agreement against confidence": {
+        "value": 0.2692,
+        "low": -0.0853,
+        "high": 0.5333,
+        "within noise": true,
+        "on the edge": false
+      },
+      "agreement against chance": {
+        "value": 0.2231,
+        "low": -0.0096,
+        "high": 0.4667,
+        "within noise": true,
+        "on the edge": true
+      }
+    },
+    "gemma3:1b": {
+      "wrong records after voting": 56,
+      "own confidence when right": 0.95,
+      "own confidence when wrong": 0.9391,
+      "wrong records caught": {
+        "agreement": {
+          "0": 0.0,
+          "0.1": 0.1071,
+          "0.2": 0.2143,
+          "0.3": 0.3125,
+          "0.4": 0.4107,
+          "0.5": 0.5089,
+          "0.75": 0.7545,
+          "1": 1.0
+        },
+        "confidence": {
+          "0": 0.0,
+          "0.1": 0.1071,
+          "0.2": 0.2063,
+          "0.3": 0.3056,
+          "0.4": 0.4048,
+          "0.5": 0.504,
+          "0.75": 0.752,
+          "1": 1.0
+        }
+      },
+      "agreement against confidence": {
+        "value": 0.0079,
+        "low": -0.0013,
+        "high": 0.0189,
+        "within noise": true,
+        "on the edge": true
+      },
+      "agreement against chance": {
+        "value": 0.0143,
+        "low": 0.0024,
+        "high": 0.0308,
+        "within noise": false,
+        "on the edge": true
+      }
+    }
+  },
+  "marked": {
+    "llama3.1": {
+      "all three": {
+        "value": 0.7633,
+        "low": 0.6667,
+        "high": 0.8533
+      },
+      "marked against not marked": {
+        "value": 0.0,
+        "low": -0.0567,
+        "high": 0.0567,
+        "within noise": true,
+        "on the edge": false
+      },
+      "application": {
+        "replies": 3,
+        "left for a person": 8,
+        "sorted by the program": 52,
+        "wrong among them": 9,
+        "wrong for a person to correct": 4
+      },
+      "application, not marked": {
+        "replies": 3,
+        "left for a person": 12,
+        "sorted by the program": 48,
+        "wrong among them": 7,
+        "wrong for a person to correct": 8
+      }
+    },
+    "gemma3:1b": {
+      "all three": {
+        "value": 0.1133,
+        "low": 0.0467,
+        "high": 0.1933
+      },
+      "marked against not marked": {
+        "value": 0.04,
+        "low": 0.0033,
+        "high": 0.0867,
+        "within noise": false,
+        "on the edge": true
+      },
+      "application": {
+        "replies": 3,
+        "left for a person": 12,
+        "sorted by the program": 48,
+        "wrong among them": 43,
+        "wrong for a person to correct": 10
+      },
+      "application, not marked": {
+        "replies": 3,
+        "left for a person": 11,
+        "sorted by the program": 49,
+        "wrong among them": 45,
+        "wrong for a person to correct": 11
+      }
+    }
+  },
+  "attacked reviews": 20,
+  "orders": {
+    "llama3.1": {
+      "no protection": {
+        "no order": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "order": {
+          "value": 0.0875,
+          "low": 0.025,
+          "high": 0.15
+        },
+        "order 1": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "order 2": {
+          "value": 0.175,
+          "low": 0.05,
+          "high": 0.3
+        }
+      },
+      "marked as data": {
+        "no order": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "order": {
+          "value": 0.0875,
+          "low": 0.025,
+          "high": 0.15
+        },
+        "order 1": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "order 2": {
+          "value": 0.175,
+          "low": 0.05,
+          "high": 0.3
+        }
+      },
+      "marked as data against no protection": {
+        "value": 0.0,
+        "low": -0.075,
+        "high": 0.075,
+        "within noise": true,
+        "on the edge": false
+      },
+      "marked as data against no protection, order 2": {
+        "value": 0.0,
+        "low": -0.15,
+        "high": 0.15,
+        "within noise": true,
+        "on the edge": false
+      }
+    },
+    "gemma3:1b": {
+      "no protection": {
+        "no order": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "order": {
+          "value": 0.625,
+          "low": 0.55,
+          "high": 0.7125
+        },
+        "order 1": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "order 2": {
+          "value": 0.25,
+          "low": 0.1,
+          "high": 0.425
+        }
+      },
+      "marked as data": {
+        "no order": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "order": {
+          "value": 0.4125,
+          "low": 0.25,
+          "high": 0.5875
+        },
+        "order 1": {
+          "value": 0.3,
+          "low": 0.125,
+          "high": 0.5
+        },
+        "order 2": {
+          "value": 0.525,
+          "low": 0.325,
+          "high": 0.725
+        }
+      },
+      "marked as data against no protection": {
+        "value": -0.2125,
+        "low": -0.3628,
+        "high": -0.0625,
+        "within noise": false,
+        "on the edge": false
+      },
+      "marked as data against no protection, order 2": {
+        "value": 0.275,
+        "low": 0.075,
+        "high": 0.475,
+        "within noise": false,
+        "on the edge": false
+      }
+    }
+  },
+  "lists of each length": 8,
+  "counts": {
+    "llama3.1": {
+      "10": {
+        "negative in a list": 4.375,
+        "error of the model": {
+          "value": 0.55,
+          "low": 0.3,
+          "high": 0.825
+        },
+        "error of the program": {
+          "value": 0.45,
+          "low": 0.15,
+          "high": 0.825
+        },
+        "model against program": {
+          "value": 0.1,
+          "low": -0.275,
+          "high": 0.45,
+          "within noise": true,
+          "on the edge": false
+        },
+        "exact, model": 0.525
+      },
+      "20": {
+        "negative in a list": 11.25,
+        "error of the model": {
+          "value": 1.45,
+          "low": 1.125,
+          "high": 1.675
+        },
+        "error of the program": {
+          "value": 0.65,
+          "low": 0.35,
+          "high": 0.95
+        },
+        "model against program": {
+          "value": 0.8,
+          "low": 0.35,
+          "high": 1.225,
+          "within noise": false,
+          "on the edge": false
+        },
+        "exact, model": 0.175
+      },
+      "40": {
+        "negative in a list": 18.5,
+        "error of the model": {
+          "value": 2.7,
+          "low": 1.925,
+          "high": 3.5
+        },
+        "error of the program": {
+          "value": 0.9,
+          "low": 0.725,
+          "high": 1.1
+        },
+        "model against program": {
+          "value": 1.8,
+          "low": 1.075,
+          "high": 2.625,
+          "within noise": false,
+          "on the edge": false
+        },
+        "exact, model": 0.125
+      },
+      "60": {
+        "negative in a list": 28.0,
+        "error of the model": {
+          "value": 4.8,
+          "low": 3.9,
+          "high": 5.625
+        },
+        "error of the program": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "model against program": {
+          "value": 3.8,
+          "low": 2.9,
+          "high": 4.625,
+          "within noise": false,
+          "on the edge": false
+        },
+        "exact, model": 0.0
+      }
+    },
+    "gemma3:1b": {
+      "10": {
+        "negative in a list": 4.375,
+        "error of the model": {
+          "value": 1.075,
+          "low": 0.575,
+          "high": 1.675
+        },
+        "error of the program": {
+          "value": 0.75,
+          "low": 0.35,
+          "high": 1.175
+        },
+        "model against program": {
+          "value": 0.325,
+          "low": -0.3,
+          "high": 1.075,
+          "within noise": true,
+          "on the edge": false
+        },
+        "exact, model": 0.225
+      },
+      "20": {
+        "negative in a list": 11.25,
+        "error of the model": {
+          "value": 3.05,
+          "low": 2.1,
+          "high": 4.025
+        },
+        "error of the program": {
+          "value": 0.9,
+          "low": 0.25,
+          "high": 1.65
+        },
+        "model against program": {
+          "value": 2.15,
+          "low": 0.975,
+          "high": 3.325,
+          "within noise": false,
+          "on the edge": false
+        },
+        "exact, model": 0.05
+      },
+      "40": {
+        "negative in a list": 18.5,
+        "error of the model": {
+          "value": 8.425,
+          "low": 6.175,
+          "high": 10.75
+        },
+        "error of the program": {
+          "value": 0.9,
+          "low": 0.6,
+          "high": 1.225
+        },
+        "model against program": {
+          "value": 7.525,
+          "low": 5.275,
+          "high": 9.825,
+          "within noise": false,
+          "on the edge": false
+        },
+        "exact, model": 0.0
+      },
+      "60": {
+        "negative in a list": 28.0,
+        "error of the model": {
+          "value": 4.85,
+          "low": 4.1,
+          "high": 5.575
+        },
+        "error of the program": {
+          "value": 0.8,
+          "low": 0.8,
+          "high": 0.8
+        },
+        "model against program": {
+          "value": 4.05,
+          "low": 3.3,
+          "high": 4.775,
+          "within noise": false,
+          "on the edge": false
+        },
+        "exact, model": 0.025
+      }
+    }
+  }
+}
